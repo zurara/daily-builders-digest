@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#0c0c0c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta property="og:title" content="Daily Builders Digest · 2026-11-28 · 周六书籍介绍">
-<meta property="og:description" content="The Telephone · James Gleick · 一部新的电话史">
-<title>The Telephone · 周六书籍介绍 · 2026-11-28</title>
+<meta property="og:title" content="Daily Builders Digest · 2026-11-29 · 周日播客精选">
+<meta property="og:description" content="Latent Space × G2i CEO Gabe Greenberg · AI 训练数据这门生意 · 题太难变评测，太简单没用">
+<title>周日播客精选 · 2026-11-29 · AI 训练数据这门生意</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@
   @media (min-width: 600px) { body { padding: 0 24px 80px; } }
   .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
   .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
-  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(40px, 7vw, 80px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
   .header-title span { color: var(--red); }
   .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
   .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
@@ -43,64 +43,64 @@
   .audio-bar-top strong { color: var(--bg); }
   .audio-bar-top span { color: #666; }
   audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
-  .book-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
-  @media (max-width: 600px) { .book-hero { grid-template-columns: 1fr; } }
-  .book-cover-panel { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-  .book-cover-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 24px; }
-  .book-title-big { font-family: 'Bebas Neue', sans-serif; font-size: clamp(34px, 4.6vw, 58px); line-height: 1; color: var(--bg); margin-bottom: 8px; }
-  .book-subtitle { font-family: 'Inter', sans-serif; font-size: 13px; color: #999; margin-bottom: 20px; line-height: 1.5; }
-  .book-author-line { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
-  .book-meta-panel { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
-  .book-one-liner { font-size: 17px; font-weight: 500; line-height: 1.5; color: var(--ink); }
-  .book-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
-  .book-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
   .stat-item { display: flex; flex-direction: column; gap: 4px; }
   .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
   .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
   .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
   .script-container { margin-top: 32px; }
-  .script-block { margin-bottom: 32px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
   .script-block.lead-block { border-left-color: var(--red); }
   .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
-  .speaker-dayu { color: var(--red); }
+  .speaker-dayu  { color: var(--red); }
   .speaker-xiaowei { color: #555; }
   .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
-  .inline-src { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .06em; margin-top: 10px; }
-  .inline-src a { color: var(--red); text-decoration: none; }
-  .pull-quote { font-family: 'Inter', sans-serif; font-size: clamp(19px, 2.6vw, 26px); font-weight: 300; line-height: 1.45; color: var(--ink); border-left: 3px solid var(--red); padding: 4px 0 4px 22px; margin: 36px 0; }
-  .pull-quote cite { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-style: normal; letter-spacing: .1em; text-transform: uppercase; color: var(--mid); margin-top: 12px; }
-  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); margin: 36px 0; }
-  .pillar { background: var(--bg); padding: 22px 24px; }
-  .pillar-num { font-family: 'Bebas Neue', sans-serif; font-size: 30px; color: var(--red); line-height: 1; margin-bottom: 8px; }
-  .pillar-name { font-weight: 600; font-size: 14px; margin-bottom: 6px; }
-  .pillar-body { font-size: 13px; line-height: 1.6; color: #444; }
-  .pillar-status { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; color: var(--mid); margin-top: 10px; display: block; }
-  .takeaways { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
-  .takeaways-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
-  .takeaways-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
-  .takeaway-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
-  .takeaway-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
-  .angles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--light); border: 1px solid var(--light); margin: 32px 0; }
-  @media (max-width: 540px) { .angles-grid { grid-template-columns: 1fr; } }
-  .angle-card { background: var(--bg); padding: 20px 24px; }
-  .angle-num { font-family: 'JetBrains Mono', monospace; font-size: 22px; color: var(--light); font-weight: 600; margin-bottom: 8px; }
-  .angle-text { font-size: 14px; line-height: 1.55; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
   .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
   .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
-  .sources-note { font-size: 12px; line-height: 1.7; color: var(--mid); margin-bottom: 16px; }
-  .source-link { display: flex; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); gap: 10px; align-items: baseline; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
   .source-link:hover { color: var(--red); }
   .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
   .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
   .builders-intro a { color: var(--red); text-decoration: none; }
-  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 40px 0 0; }
-  .podcast-card { background: var(--ink); color: var(--bg); padding: 28px; margin-bottom: 2px; }
-  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
-  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #aaa; margin-bottom: 4px; }
-  .podcast-card .pc-title { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 17px; line-height: 1.35; margin-bottom: 12px; }
-  .podcast-card .pc-summary { font-size: 13px; line-height: 1.7; color: #ccc; }
-  .podcast-card a { color: var(--red); text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; margin-top: 14px; display: inline-block; border-bottom: 1px solid var(--red); }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
   .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
   .builder-card { background: var(--bg); padding: 20px; }
   .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
@@ -111,562 +111,168 @@
   .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
   .builder-meta a { color: var(--red); text-decoration: none; }
   @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
   .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-  @media (max-width: 540px) { .book-cover-panel { padding: 32px 24px; } .book-meta-panel { padding: 28px 24px; } .takeaways { padding: 24px; } .header { padding: 28px 0 20px; } }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
 </style>
-</head>
 <body>
 
 <header class="header">
-  <div class="header-eyebrow">Daily Builders Digest · 周六书籍介绍</div>
-  <div class="header-title">THE TELEPHONE<span> · 一部新的电话史</span></div>
+  <div class="header-eyebrow">Daily Builders Digest · 周日播客精选</div>
+  <div class="header-title">TOO HARD IS AN EVAL<br><span>TOO EASY IS WORTHLESS</span></div>
   <div class="header-meta">
-    <span>📅 2026-11-28</span>
-    <span>📚 周六书单 第三十期</span>
-    <span>💬 技术史 · 电话 · 垄断 · 网络效应 · AI 的参照</span>
-    <span>🎙 大雨 × 小苇</span>
+    <span>📅 2026-11-29</span>
+    <span>🎙 周日播客精选</span>
+    <span>◇ AI 训练数据这门生意</span>
+    <span>大雨 × 小苇</span>
   </div>
 </header>
 
 <div class="ticker-wrap">
-  <div class="ticker-track">
-    <span class="ticker-item"><span class="dot">●</span>2026-11-10 · Farrar, Straus and Giroux 出版</span>
-    <span class="ticker-item"><span class="dot">●</span>544 页 · 精装 35 美元</span>
-    <span class="ticker-item"><span class="dot">●</span>作者：《混沌》《信息简史》的 James Gleick</span>
-    <span class="ticker-item"><span class="dot">●</span>1975 年曼哈顿电话局大火</span>
-    <span class="ticker-item"><span class="dot">●</span>ahoy → hello</span>
-    <span class="ticker-item"><span class="dot">●</span>1876 年 2 月 14 日：贝尔与 Gray 同日到专利局</span>
-    <span class="ticker-item"><span class="dot">●</span>殡仪馆老板发明自动交换机</span>
-    <span class="ticker-item"><span class="dot">●</span>贝尔系统：近一百年的垄断</span>
-    <span class="ticker-item"><span class="dot">●</span>Kirkus 星级书评 · Book Marks 总评 Rave</span>
-    <span class="ticker-item"><span class="dot">●</span>2026-11-10 · Farrar, Straus and Giroux 出版</span>
-    <span class="ticker-item"><span class="dot">●</span>544 页 · 精装 35 美元</span>
-    <span class="ticker-item"><span class="dot">●</span>作者：《混沌》《信息简史》的 James Gleick</span>
-    <span class="ticker-item"><span class="dot">●</span>1975 年曼哈顿电话局大火</span>
-    <span class="ticker-item"><span class="dot">●</span>ahoy → hello</span>
-    <span class="ticker-item"><span class="dot">●</span>1876 年 2 月 14 日：贝尔与 Gray 同日到专利局</span>
-    <span class="ticker-item"><span class="dot">●</span>殡仪馆老板发明自动交换机</span>
-    <span class="ticker-item"><span class="dot">●</span>贝尔系统：近一百年的垄断</span>
-    <span class="ticker-item"><span class="dot">●</span>Kirkus 星级书评 · Book Marks 总评 Rave</span>
-  </div>
+  <div class="ticker-track"><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Gabe Greenberg (G2i) · 2026-11-27</span><span class="ticker-item"><span class="dot">●</span>去年 1500 万美元 → 今年约 1 亿，没拿风投</span><span class="ticker-item"><span class="dot">●</span>题太难变评测，太简单没用</span><span class="ticker-item"><span class="dot">●</span>实验室不招标：研究员 60 秒花掉 1000 万美元</span><span class="ticker-item"><span class="dot">●</span>数据占算力预算：2–3% → 4–6%</span><span class="ticker-item"><span class="dot">●</span>快倒闭的公司卖数据：至少几 TB、10 人以上</span><span class="ticker-item"><span class="dot">●</span>明年热点：机器人、3D 世界模型、CAD、芯片</span><span class="ticker-item"><span class="dot">●</span>Thariq：模型打分该像 RPG 属性面板</span><span class="ticker-item"><span class="dot">●</span>Ryo Lu：这场竞赛不是不可避免的</span><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Gabe Greenberg (G2i) · 2026-11-27</span><span class="ticker-item"><span class="dot">●</span>去年 1500 万美元 → 今年约 1 亿，没拿风投</span><span class="ticker-item"><span class="dot">●</span>题太难变评测，太简单没用</span><span class="ticker-item"><span class="dot">●</span>实验室不招标：研究员 60 秒花掉 1000 万美元</span><span class="ticker-item"><span class="dot">●</span>数据占算力预算：2–3% → 4–6%</span><span class="ticker-item"><span class="dot">●</span>快倒闭的公司卖数据：至少几 TB、10 人以上</span><span class="ticker-item"><span class="dot">●</span>明年热点：机器人、3D 世界模型、CAD、芯片</span><span class="ticker-item"><span class="dot">●</span>Thariq：模型打分该像 RPG 属性面板</span><span class="ticker-item"><span class="dot">●</span>Ryo Lu：这场竞赛不是不可避免的</span></div>
 </div>
 
 <div class="audio-bar">
   <div class="audio-bar-top">
-    <span class="icon">◉</span>
-    <strong>收听本期</strong>
-    <span>大雨 × 小苇 · 2026-11-28</span>
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· 周日播客精选 · AI 训练数据这门生意</span>
   </div>
-  <audio controls src="episodes/2026-11-28.mp3"></audio>
+  <audio controls src="episodes/2026-11-29.mp3">
+    Your browser does not support the audio element.
+  </audio>
 </div>
 
-<section class="book-hero">
-  <div class="book-cover-panel">
-    <div class="book-cover-label">◈ 本期书籍</div>
-    <div class="book-title-big">THE TELEPHONE</div>
-    <div class="book-subtitle">A New History<br>电话：一部新的历史</div>
-    <div class="book-author-line">JAMES GLEICK</div>
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">本周主推 · Latent Space</div>
+    <div class="feature-show-name">LATENT SPACE<br><span style="color:#dd1111">× GABE GREENBERG</span></div>
+    <div class="feature-ep-title">Inside the AI Training Data Market —<br>Gabe Greenberg, G2i</div>
+    <div class="feature-guest">Latent Space × G2i CEO · 2026-11-27 · AIE Code 现场</div>
   </div>
-  <div class="book-meta-panel">
-    <p class="book-one-liner">《混沌》《信息简史》的作者写了三十多年的一本书：电话怎样被发明、被用户改造、被一家公司垄断近一百年，又怎样成为今天手机、互联网和社交网络的祖先。</p>
-    <div class="book-tags">
-      <span class="tag">非虚构</span>
-      <span class="tag">技术史</span>
-      <span class="tag">电话</span>
-      <span class="tag">AT&amp;T / 贝尔实验室</span>
-      <span class="tag">垄断</span>
-      <span class="tag">社会史</span>
+  <div class="feature-right">
+    <div class="feature-lede">
+      G2i 给前沿实验室做训练数据和 RL 环境，<strong>今年收入约一亿美元，没拿风投</strong>。Gabe Greenberg 讲需求怎么从六千个中级工程师变成少数资深工程师、实验室为什么不招标、数据为什么常常同时卖给几家，以及一条出题原则：<strong>题太难变评测，太简单没用</strong>。
     </div>
-    <div class="book-stats">
-      <div class="stat-item"><span class="stat-label">出版</span><span class="stat-value">FSG · 2026-11-10</span></div>
-      <div class="stat-item"><span class="stat-label">篇幅</span><span class="stat-value">544 页 · 精装 $35</span></div>
-      <div class="stat-item"><span class="stat-label">ISBN</span><span class="stat-value">9780374618940</span></div>
-      <div class="stat-item"><span class="stat-label">评价</span><span class="stat-value">Kirkus 星级 · NYT · Book Marks Rave</span></div>
+    <div class="feature-tags">
+      <span class="tag">训练数据</span>
+      <span class="tag">RL 环境</span>
+      <span class="tag">后训练</span>
+      <span class="tag">评测</span>
+      <span class="tag">电脑操作</span>
+      <span class="tag">机器人</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><span class="stat-label">收入（去年 → 今年）</span><span class="stat-value">$15M → 约 $100M</span></div>
+      <div class="stat-item"><span class="stat-label">客户</span><span class="stat-value">5–6 家前沿实验室</span></div>
+      <div class="stat-item"><span class="stat-label">数据占算力预算</span><span class="stat-value">2–3% → 4–6%</span></div>
+      <div class="stat-item"><span class="stat-label">资深工程师时薪</span><span class="stat-value">约 $250</span></div>
     </div>
   </div>
 </section>
-<p class="section-label">◈ 开场 · 一部新的电话史</p>
-<div class="script-container">
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">周六好，欢迎回到《每日快报》的书籍时间。先讲一件事。1975 年 2 月 27 号，刚过午夜，纽约曼哈顿第二大道一栋老旧的电话交换楼着火了。下曼哈顿大约三百个街区断了电话，大约十七万部电话打不出也打不进。纽约大学、两家医院都联系不上外面。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">断了多久？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">报道说法不一样，哈佛公报说 23 天，《新共和》说六个星期。总之是好几个星期。后来有两个学者去调查附近的居民，问他们这几周怎么过的。人们去排公用电话，雇人送信，担心出了急事找不到人，犹豫要不要不打招呼直接去敲邻居的门，还有人给喜欢的人写起了情书。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这个调查是怎么做的？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">电话修好以后，用电话做的。今天这本书就是从这场火开始的。书名叫《The Telephone: A New History》，直译「电话：一部新的历史」。作者是 James Gleick。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">Gleick，上周好像提过这个名字。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。上周我们讲《Big Math》，封底推荐语里就有他。今天换他当作者。书是 Farrar, Straus and Giroux 出的，11 月 10 号上市，544 页，精装 35 美元。有声书由 Edoardo Ballerini 朗读。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">我们有全书吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">没有。今天的内容依据这几样东西：作者的三篇访谈，分别是 NPR 11 月 14 号的节目文字稿、《新共和》11 月 18 号的问答、Audible 11 月 10 号的问答；哈佛公报 11 月 9 号的介绍；还有五篇书评：Kirkus、《洛杉矶书评》、Reason、《The Week》的书评汇总，以及《American Heritage》一篇批评。凡是我说「书里写」，都来自这些材料的转述或引文。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">为什么选这本？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">书单这周还是空的，按规则我们自己选。理由是：前几个月我们讲了很多 AI 的书，都是在事情正在发生的时候写的，没人知道结局。电话是一项结局已经知道的技术。它从发明到普及、到被一家公司垄断、到被拆分、再到被手机取代，整个过程走完了。Gleick 自己在采访里也一直拿它跟今天的 AI 比。所以这本书可以当一个参照。</p><span class="inline-src">📎 来源: <a href="https://www.npr.org/2026/11/14/nx-s1-6037416/hello-james-gleicks-new-book-compares-the-history-of-the-telephone-to-the-modern-era" target="_blank">Hello? James Gleick&#x27;s new book compares the history of the telephone to the modern era — NPR</a></span><span class="inline-src">📎 来源: <a href="https://news.harvard.edu/gazette/story/2026/11/hello-how-the-telephone-transformed-human-connection-gleick-book/" target="_blank">Hello? How the telephone transformed human connection — Harvard Gazette</a></span>
-  </div>
+
+<div class="insight-box">
+  <div class="insight-label">◈ 本周几集的共同点</div>
+  <div class="insight-title">一个分数说不清楚，要拆开看</div>
+  <div class="insight-item"><span class="insight-num">01</span><span><strong>训练题要刚好够难。</strong>Gabe：比模型现在的能力多几步；再难就成了评测。</span></div>
+  <div class="insight-item"><span class="insight-num">02</span><span><strong>实验室要的是行为和品味。</strong>Thariq 也说，模型打分该像属性面板，而不是排行榜。</span></div>
+  <div class="insight-item"><span class="insight-num">03</span><span><strong>收入要看来源。</strong>G2i 没拿风投、盈利；Nikunj Kothari 提醒有公司把转卖算力算进收入。</span></div>
+  <div class="insight-item"><span class="insight-num">04</span><span><strong>企业用 AI 卡在实施。</strong>Gabe 说采购要 6–12 个月；Aaron Levie 说系统和流程都要重做。</span></div>
 </div>
-<p class="section-label">◈ 作者 · 一本写了三十多年的书</p>
+
 <div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">Gleick 是什么人？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">美国的科学作家，在纽约出生，1976 年从哈佛毕业，学的是英文和语言学，在校报《哈佛深红报》写稿。后来长期为《纽约时报》写科学报道。他 1987 年的第一本书叫《Chaos》，中文版叫《混沌》，讲非线性系统，进了普利策奖和美国国家图书奖的决选名单。后来写过物理学家费曼的传记《Genius》，写过牛顿传，写过《Faster》，讲生活怎样越来越快，还有 2011 年的《The Information》，中文版叫《信息简史》，2016 年的《Time Travel》。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这本电话的书是什么时候开始写的？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">他在《新共和》的采访里说，三十多年前就开始了。那时候还没有手机，也没有互联网，电话是家家都有、谁也不会多想的东西。他当时从 AT&amp;T 在新泽西的档案馆搬回来好几箱资料，那个档案馆现在已经没有了。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">后来为什么停了？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">他原话是：然后一切都开始变了，我就想，这个题目好无聊。互联网来了，作为一个写科技的人，他对新东西更兴奋。一直到五六年前，他才回头重新拾起来。因为他发现，他最初写的那些东西，恰好是今天这个世界的地基。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">他想回答什么问题？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">书里引了 1975 年那两位学者的问题：一项技术、一个发明、一台机器，怎样改变采用它的人？它能不能改变生活方式、重塑社会？Gleick 在 NPR 上说，他最初的想法是：电话这东西大家都习以为常，可它改变了社会、改变了人的心理，而没人意识到这一点。</p><span class="inline-src">📎 来源: <a href="https://newrepublic.com/article/218036/telephone-changed-world" target="_blank">How the Telephone Changed the World — The New Republic</a></span><span class="inline-src">📎 来源: <a href="https://lareviewofbooks.org/article/telephone-new-history-james-gleick-telegraph-pop-culture/" target="_blank">Hanging on the Telephone — Los Angeles Review of Books</a></span>
-  </div>
+<p class="section-label">◈ 本周主推：《Latent Space》× Gabe Greenberg——AI 训练数据这门生意</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">周日好，欢迎回到每日快报的播客时间。这周主推是《Latent Space》十一月二十七号上线的一集，题目是 Inside the AI Training Data Market，讲 AI 训练数据市场。嘉宾是 G2i 的 CEO Gabe Greenberg，在 AIE Code 大会现场录的，主持人是 swyx。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.youtube.com/@LatentSpacePod" target="_blank">Inside the AI Training Data Market — Gabe Greenberg, G2i · Latent Space</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">G2i 是做什么的？我之前没听过。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他们给前沿实验室做两类东西：人工标注的训练数据，和用来训练模型的 RL 环境，也就是强化学习环境。领域从写代码、电脑操作，扩展到 3D 模型、理工科和机械工程。G2i 最早是一家工程师招聘公司，在 React 社区里做起来的，2024 年开始给实验室做训练数据。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.ai.engineer/orgs/g2i" target="_blank">G2i · AI Engineer</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">规模多大？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他给了几个数：<strong>去年收入一千五百万美元，今年大约一亿，没拿风投，盈利</strong>。他觉得明年还能翻三倍。客户只有五六家，全是前沿实验室。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">五六个客户撑起一亿美元。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。他还说了一个外面不太知道的情况：这几家实验室里，<strong>只有一家</strong>有很成熟的人工数据团队，从基础设施、内部人员到怎么管供应商都很完整。其他几家最近才开始补。</p></div>
+<p class="section-label">◈ 训练数据的需求变了</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这几年要的数据有什么变化？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 先讲了以前的样子：RLHF 时代，找很多外包标注员，问他们"这两段话哪段读起来更好"。标注员偏爱 delve 这种词，所以那时候的模型老说 delve。</p><p class="script-text" style="margin-top:10px">Gabe 说，<strong>每六个月需求就大变一次</strong>。2023、2024 年，一个项目能有六千个工程师，大多是中级工程师，报酬一般，更像零工。到去年和今年，要的是<strong>资深工程师（staff level）</strong>，做的是很复杂的数据集，里面有"品味"的判断。项目也不再是那种几千人的规模了。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那以后呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说机器人又回到了起点：机器人的数据采集量非常大，又是拼量的阶段。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">节目里有一段讲 SWE-bench，我挺意外的。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。SWE-bench 是测模型修代码能力的基准，曾经是行业最重要的那个。swyx 说，很多人不知道 <strong>SWE-bench 最早是一个本科生项目</strong>。Gabe 说它的任务说明写得很差，有的题干等于直接告诉模型 bug 该怎么修。两人都说它在当时很好，只是后来行业慢慢学会了怎么做更好的基准。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那怎么判断一道训练题出得好不好？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他有一句话很清楚：<strong>题太难，就变成评测；题太简单，就没用。</strong>训练题要刚好比模型现在的能力多几步，这样才能训练，而且训练得有效率。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">难的叫评测，刚好够得着的叫训练数据。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。这跟今天建造者那边 Thariq 的推文能对上，我们后面讲。</p></div>
+<p class="section-label">◈ 他们招什么样的人</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那他们招人看什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">分两种。做 RL 环境的，本质上还是写软件，他们要的是"<strong>agentically pilled</strong>"的人，意思是已经习惯用智能体干活的人，不然速度跟不上。早期的面试方式是坐在旁边看对方用智能体写代码。后来改成：先讲生产环境的软件和 RL 环境有什么不同，然后让候选人设计一个功能、讲系统设计。<strong>三十分钟里改不过来，就不合适。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">为什么 RL 环境和生产软件不一样？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说 RL 环境里有验证器、有任务、有种子数据，层次多很多。很多写生产代码的好习惯，放到 RL 环境里反而是错的。</p><p class="script-text" style="margin-top:10px">另一种是出数据题的人。他们先做大规模培训，最后标准很简单：<strong>你出的题过了质量线就付钱，过不了就不往下走。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这些人会不会觉得只是打零工？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 也问了。Gabe 说他们现在工程团队几乎所有人，包括工程副总裁，都是过去一两年从这些项目里留下来的。swyx 开玩笑说："你们是在帮着替代我们自己。"Gabe 说："对，我没意见，我们会找到别的活。"</p></div>
+<p class="section-label">◈ 实验室是怎么买数据的</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">买方那边呢？实验室会招标吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说<strong>没有招标流程，跟企业销售正好相反</strong>。去财富一百强卖东西，采购流程顺利的话要六到十二个月，很多超过十二个月。他说这就是为什么"AI 转型"其实没怎么发生：企业连供应商都来不及接进来。</p><p class="script-text" style="margin-top:10px">实验室不一样。你有他们要的东西，流程就很短。他的原话是：<strong>一个研究员六十秒内能花掉一千万美元。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那他们现在要的是什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">一年半以前，要的是量和正确率，让基准分数往上走。现在<strong>更多是模型的行为和品味</strong>。他举了 Opus，说它比一些其他模型精细很多。实验室现在要的是合作伙伴，要你帮他们找差距。</p><p class="script-text" style="margin-top:10px">还有一句：<strong>好的数据现在比省两成的钱重要得多。</strong>换供应商不是因为价格，而是有人做得更好，或者你出了事。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">出事是指什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">主要是安全。一个项目五百人，筛选漏斗里可能经过六千人。里面有多少是朝鲜的人？会不会有供应链问题？培训材料、任务说明会不会泄露？会不会有人同时给两家竞争对手做项目？他说这些事都发生过，也被曝光过。但出了事的供应商不一定会丢掉位置，因为能替代的公司太少：收入超过十亿美元的只有两三家，其他都在十亿以下。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">我以为数据都是独家的。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 也这么以为。Gabe 说不是。<strong>现成的数据可以同时卖给几家实验室，这其实是主要的生意方式</strong>，因为卖给四家，每家付的钱就少；独家就贵。只有排名前一两家的实验室特别在意独家。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">实验室为什么不自己建数据团队？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说钱不是主要原因，是<strong>管理负担</strong>。每个月要对接六千个人，两年下来是多少？还有知识产权问题、诉讼风险、人数膨胀。有的实验室试过建三百人的小团队，后来也都裁掉了。</p></div>
+<p class="section-label">◈ 数据在算力预算里占多少</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">节目里有个数字我想再听一遍。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">是 swyx 提的。现在后训练的投入越来越大，有时候花在后训练上的算力比预训练还多，而后训练需要更多数据。他估计，<strong>数据支出占算力预算的比例，正在从百分之二到三，涨到百分之四到六</strong>。他说自己甚至可以认真地说应该到百分之五十，因为数据好，就少浪费算力。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">实验室同意吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Gabe 讲了前一晚一家实验室的说法：算力闲着就是在烧钱，所以要在这个时间点拿到能拿到的最好的数据。<strong>不一定是最好的，有时候"够好"就行。</strong>时间压力和质量之间要平衡。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">数据怎么定价？按"一条"算吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">单位是"任务"，但任务大小差别很大，有的任务挂了几百条评分标准。实际定价看 <strong>AHT，平均处理时长</strong>。比如资深软件工程师时薪二百五十美元，一个长任务做十个小时。交上去以后，实验室可能说八九成可以，剩下一成要改，再发回来。</p></div>
+<p class="section-label">◈ 一家快倒闭的创业公司，该不该卖数据？</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这段最有意思。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 问：如果我有一家快倒闭的 YC 公司，要不要把 Slack、邮件这些数据卖掉？Gabe 说大概应该卖，但要够大。<strong>三四个月前什么都能卖，现在至少要几 TB 数据、十个人以上的团队。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">为什么要求变高了？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他讲了电脑操作模型现在最容易出错的地方：两个名字很像的人，比如一个叫 Gabriel Tavera，一个叫 Gabriel Tevera，同时出现在 Slack、邮件、HubSpot 里。到第三个系统，模型就会把两人搞混。所以实验室想要的是<strong>同一个项目在 GitHub、Linear 和别的工具里都有记录、前后连贯、时间够长</strong>的数据。五十个人的公司比三个人的有用。</p><p class="script-text" style="margin-top:10px">swyx 接着开了个玩笑，说那我应该把员工的屏幕都录下来卖。两人都笑了，说"为了科学"。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这个玩笑听着有点不舒服。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，我也这么觉得。但它说明了一件事：<strong>公司日常工作留下的记录，正在变成可以卖的资产。</strong>这里面员工隐私、客户数据的问题，节目没展开。如果你在管一个团队，这件事值得提前想清楚。</p></div>
+<p class="section-label">◈ 明年哪些领域会热</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">最后他的预测是什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说三年前还能签三到六个月的合同，现在谈六个月别人会笑你，因为节奏太快了。但<strong>机器人和 3D 世界模型，现在还能签六个月的合同</strong>，增长空间大。</p><p class="script-text" style="margin-top:10px">其他方向：法律和金融还有很大空间；电脑操作还有很大空间；还有一个整体薄弱的领域，就是<strong>软件工程以外的工程</strong>——CAD、机械工程、芯片设计。swyx 补充说，数字芯片比较容易形式化验证，模拟芯片也在热起来。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这对做建造者的人意味着什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">我自己的理解有三点。第一，训练数据已经从找很多人拼量，变成找少数资深的人出刚好够难的题。第二，模型在哪里弱，数据生意就往哪里去，下一站是物理世界的工程。第三，题太难就成了评测，所以<strong>做评测和做训练数据其实是一条线的两端</strong>。</p></div>
+<p class="section-label">◈ 本周其他几集</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周还有哪些？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">第一集，《Unsupervised Learning》第九十八期，十一月二十四号，主持人 Jacob Effron 临时加了一期，请 ChinaTalk 的 Jordan Schneider 聊英伟达黄仁勋被解职又复职这件事。Schneider 认为，问题的核心是<strong>被禁止出口到中国的芯片，流到了和中国军方有关的买家手里</strong>，而英伟达没有认真管。他拿银行做对比：银行以前也对可疑资金睁一只眼闭一只眼，后来被罚了几十亿美元，才认真做合规。Effron 的看法不同，他觉得英伟达有黄仁勋在更强。两人都认为，接下来更长期的问题是<strong>美国政坛对 AI 的反弹</strong>。这些都是嘉宾的观点和判断，不是已经确认的事实。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.youtube.com/watch?v=gkd5eOQGASU" target="_blank">Ep 98: China Expert on Jensen&#x27;s Return · Unsupervised Learning</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">第二集？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">《Lenny's Podcast》十一月二十二号一集。节目页写的是：嘉宾是 Atlassian 的 AI 与产品技艺负责人 Sherif Mansour，讲 AI 时代怎么做好产品经理，大约一小时二十一分钟。这集我们还没完整听，只按节目页介绍。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.lennysnewsletter.com/podcast" target="_blank">Lenny&#x27;s Podcast · Lenny&#x27;s Newsletter</a></p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">另外，No Priors 和 MAD Podcast 这周我们没找到能确认日期的新集数，就不列了。</p></div>
+<p class="section-label">◈ 关注建造者</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">建造者这边呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">先接上刚才评测那条线。前 Claude Code、现在在 OpenAI 的 <strong>Thariq</strong> 发推说：<strong>模型应该像 RPG 游戏里的属性面板那样打分，而不是排行榜。</strong>他让 Claude 和 Codex 给这条推文配图，说 Claude 的图更好看、想得更多，创造力和耐力加分；Codex 更贴合他想要的意思，智慧和对齐加分。他最后加了一句：这也是在征集评测。四千七百多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/trq212/status/2126386932989210714" target="_blank">Thariq on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这跟 Gabe 说的"行为和品味"是一回事。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。分数一个数说不清楚，要拆开看。Every 的 Dan Shipper 也写了一篇，说那些 AI 能力指数增长的图，在实验室里用来测能力是有效的，但<strong>拿来预测人类工作的未来是没道理的</strong>。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/danshipper/status/2126397711033438535" target="_blank">Dan Shipper on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周点赞第二多的是什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">设计过 Cursor、Notion 和 Stripe 的 <strong>Ryo Lu</strong> 写了一篇长文，题目是"这场竞赛不是不可避免的"。他说去年模型还不够好，他得自己管每个细节；现在角色反过来了，我们描述，然后看着做好的东西回来。他担心实验室在比谁先做到递归自我改进，而每个人都有理由继续往前跑，于是大家说它"不可避免"，这样就没人需要负责。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他后来搬去了台北？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，他说搬去台北是为了慢下来。他引了《庄子》"大知閑閑，小知閒閒"，还有那棵被木匠叫作没用的大树。他的意思是：一场竞赛是由很多决定组成的，有人批预算，有人决定下一个模型要帮着造再下一个。他希望在那个房间里做决定的人，出来在普通生活里坐一会儿。一千七百多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/ryolu_/status/2126382660780167304" target="_blank">Ryo Lu on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">还有一条讲收入的。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">FPV Ventures 的合伙人 <strong>Nikunj Kothari</strong> 说，有些创业公司在<strong>转卖算力，然后把这部分算进收入</strong>。不是推理服务，就是直接把算力卖给别的公司，而它们的主业并不是卖算力。他说先是低毛利的类 GMV 收入，然后是负毛利的推理收入，现在是直接转卖算力，全都放进"年化收入"里。他认为这不会有好结果。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/nikunj/status/2126326428522442812" target="_blank">Nikunj Kothari on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这跟 Gabe 说"没拿风投、盈利"放在一起看，挺有意思。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">最后一条，Box 的 CEO <strong>Aaron Levie</strong> 讲 AI 普及的难点：大多数人会停在当初让他们惊艳的那几个用法上，没有动力去试下一步；很多组织也会在"满足于现有收益"时停下，还没用上能在后台干活的智能体。原因是技术实现复杂：系统、数据管道、MCP、安全都要做；做完以后还得重新设计工作流程。所以他说<strong>现在服务和驻场工程师（FDE）的机会很大</strong>，因为大多数公司自己做不了。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/levie/status/2126389098227376238" target="_blank">Aaron Levie on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这又跟 Gabe 说的企业采购慢对上了。</p></div>
+<p class="section-label">◈ 结尾</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这周如果只听一集，就听 Latent Space 和 Gabe Greenberg 这集。重点听三段：训练题"太难变评测、太简单没用"那段；实验室为什么不招标那段；还有快倒闭的公司该不该卖数据那段。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周你打算听哪一集？我们下周见。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">关注建造者，不要关注 influencer。下周见。</p></div>
 </div>
-<p class="section-label">◈ 谁发明了电话 · 这本书没有主角</p>
+
 <div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">电话是贝尔发明的，这个大家都知道。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Gleick 在 NPR 上说，这个说法「有一点是真的」。在贝尔之前，德国有个叫 Philipp Reis 的人，1861 年就在法兰克福物理学会演示过一个叫「Telephon」的装置。Kirkus 的书评提到，书里有一句很有意思的话：1840 年莫尔斯拿到电报专利的时候，专利名义上叫「一项改进」。意思是技术总是从别的技术里长出来的。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那贝尔做了什么？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">1876 年 2 月 14 号，情人节那天，贝尔和另一个发明家 Elisha Gray，碰巧在同一天去了专利局。贝尔交的是专利申请，Gray 交的是一份「预告」，英文叫 caveat，是说我有一个发明快要完成了。贝尔拿到了专利，编号 174,465。后来这被叫做历史上最值钱的专利。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">书里怎么看这件事？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">哈佛公报的总结是：书里说，贝尔的律师有一些在道德上有问题的行为，他才拿到这个专利，而且他自己并不完全明白他申请的是什么。Reason 的书评转述得更直接：贝尔的支持者请了更好、可能也更腐败的律师，专利审查员被说动了，偏向贝尔，还不当地把 Gray 文件的内容透露了出去。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这听起来是在说贝尔偷了别人的东西。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">这一点有争议，我们放到后面的批评部分讲。但 Gleick 在 NPR 上也给了贝尔很大的肯定。他说贝尔论电学不如对手懂，但贝尔有一个看法跟后来的世界完全吻合：每家每户都会有一部他的电话，每家都有一根线连到一个中心局，然后你就能接通你那一带的任何人。Gleick 原话是：「给这个人一点功劳吧。」</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">所以贝尔厉害的地方不是发明，是看到了网络。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。哈佛公报说得更直白：贝尔在造的是一个社交网络。《洛杉矶书评》引了书里一句话：每一个新用户，都给其他所有用户增加价值。这就是今天说的网络效应。书里还有一句：「也许电话与其说是被发明的，不如说是被发现的。」</p><span class="inline-src">📎 来源: <a href="https://www.kirkusreviews.com/book-reviews/james-gleick/the-telephone/" target="_blank">THE TELEPHONE — Kirkus Reviews</a></span><span class="inline-src">📎 来源: <a href="https://reason.com/2026/11/10/the-rise-and-fall-of-ma-bell/" target="_blank">The Rise and Fall of Ma Bell — Reason</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 用户说了算 · 「ahoy」是怎么变成「hello」的</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">电话刚出来的时候，大家知道它是干什么用的吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">不知道。这是书里反复讲的一点。Gleick 在《新共和》上说，几乎所有人都这样想：既然能把声音用电线送过去，那就在音乐厅放一部电话，家里放一部，在家听音乐会；或者在教堂放一部，星期天不用出门就能听布道。也就是说，大家以为它会是广播。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">结果没有。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">音质太差了，没人愿意拿着一个沉甸甸的东西听一整场歌剧。反过来，能直接开口说话、对方能听见，这件事本身让人非常着迷。《洛杉矶书评》提到，挪威早期确实有些电话是拿来听新闻、听天气的，像广播一样。但最后赢的是对话。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">「hello」那个故事是怎么回事？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">NPR 的主持人专门跑到 NPR 大楼食堂角落的一个电话亭里，给 Gleick 打了个电话。接通以后 Gleick 说：你说了 hello，这是第一条规矩。他说 hello 是一个电话词。电话出现之前，这个词并不常用。贝尔和助手 Watson 最早打电话的时候，说的是「ahoy, ahoy」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">像水手打招呼。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。Gleick 说，几年之内，好像上帝发了一份通知，所有人都改说 hello 了。不只是英语，很多国家都说 hello 或者「allo」。主持人说他小时候被父母教着接电话要说「Schmitz 家，我是 Robert」，结果他总是忍不住说回 hello。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">父母没赢。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Gleick 说这正是他最喜欢电话的地方：这项技术像野火一样扩散，任何想控制它怎么用的努力都失败了。规矩是用户定的。他在《新共和》里也说，人们经常比设计者和厂商更聪明，用新技术去做他们没想到的事。今天也一样，发短信、用表情、听播客，都是用户自己发展出来的习惯。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">有没有猜对的人？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">有一个。Audible 的采访者提到，1870 年代伊利诺伊州有个报纸编辑预测：将来每个人床边都有一部电话，日日夜夜往外送新闻、八卦和娱乐。他写：「我们都将这样生活，所有神经都暴露在这个轰鸣世界最细微的震动之下。」Gleick 说，他读到这句话的时候，有一瞬间觉得自己遇到了一个时间旅行者。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这说的就是现在的手机。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。Gleick 的回答是：我们现在不就是这样生活的吗？是电话做到的。</p><span class="inline-src">📎 来源: <a href="https://www.audible.ca/blog/en/james-gleick-the-telephone-interview" target="_blank">How the telephone made the modern world — Audible</a></span><span class="inline-src">📎 来源: <a href="https://www.npr.org/2026/11/14/nx-s1-6037416/hello-james-gleicks-new-book-compares-the-history-of-the-telephone-to-the-modern-era" target="_blank">Hello? James Gleick&#x27;s new book compares the history of the telephone to the modern era — NPR</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 书里的人 · 殡仪馆老板和话务员</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">书里有什么具体的人物？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">波士顿环球报的书评说，书里写的是一大群做梦的人、有天分的业余爱好者和怪人。书评人说她最喜欢的、她猜 Gleick 也最喜欢的，是 Almon Strowger。他是堪萨斯城一个开殡仪馆的。1890 年代，他怀疑本地电话局的接线员把打给他的潜在客户转给了另一家殡仪馆。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那他怎么办？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">他发明了第一台自动电话交换机，不用接线员了。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">为了抢生意，把接线员这个职业干掉了。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">后来是这样。说到接线员，哈佛公报讲了书里的一段：最早的接线员是十几岁的男孩，但很多男孩坐不住、不专心，电话公司就改招年轻女性。这是当时女性能做的少数几种职业之一。Gleick 说，大家普遍决定接线员都是女的，很大一部分原因是希望她们温顺。营销的人假设打电话的是男人，电话那头应该有一个女人为你服务。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">听起来像今天的语音助手。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">哈佛公报的作者也是这么写的，说她们是早期的 Siri。书里引了一个接线员的话，她说自己是「一张会说话的神秘电线网里的人形蜘蛛」。很多人下班的时候眼睛发直，感官过载。Kirkus 还提到，书里讲了电话行业里的种族问题：黑人女性要到二战期间才被雇为接线员，而且公司很不情愿。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">还有别的人吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">有几个名人。马克·吐温是最早在家里装电话的人之一，他吹嘘自己家连到《哈特福德新闻报》的那条线，是世界上第一条私人住宅电话线。他也说过，电话是「世界上最古怪的事——只有一头的对话」。萧伯纳年轻时在伦敦的爱迪生电话公司上过班，他很讨厌电话，说对着它把最私密的事喊得到处都是，就没有分寸可言了。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那时候就有人抱怨新技术。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Reason 的书评引了书里的一句话：有人觉得被赋予了力量，也有人觉得被骚扰、被催促、被逼着、心神不宁。Gleick 在 NPR 上说，当时的人写，我在加速，我是一种新的生物。</p><span class="inline-src">📎 来源: <a href="https://theweek.com/culture-life/books/book-reviews-the-telephone-a-new-history-and-look-at-me" target="_blank">Book reviews: ‘The Telephone: A New History’ — The Week（汇总纽约时报、波士顿环球报、彭博书评）</a></span><span class="inline-src">📎 来源: <a href="https://news.harvard.edu/gazette/story/2026/11/hello-how-the-telephone-transformed-human-connection-gleick-book/" target="_blank">Hello? How the telephone transformed human connection — Harvard Gazette</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 贝尔系统 · 一个统治了将近一百年的垄断</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">后来电话公司是怎么变成垄断的？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Reason 的书评作者是克莱姆森大学的经济学教授 Thomas Hazlett，他把这段讲得很细。贝尔的专利 1893 年前后到期，之后出现了很多独立电话公司，到 1907 年，独立公司的用户数已经追上了贝尔，在中西部和西部还领先。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那贝尔怎么又赢回来了？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">1907 年 AT&amp;T 新总裁 Theodore Vail 提出一个口号：「一个政策，一个系统，普遍服务。」然后是三步：各州给电话公司发独家经营权；1910 年的法律把电话公司交给一个管铁路的委员会去管；1913 年 AT&amp;T 跟司法部达成一个反垄断和解，承诺跟独立公司互联。但结果是独立公司陆续被收购，州的独家经营权挡住了新来的人。1934 年的《通信法》把这个格局固定了下来。一直到 1984 年，AT&amp;T 才被拆分。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">Gleick 怎么评价这个垄断？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">他在 Audible 的采访里说得很平衡。20 世纪大部分时间，贝尔系统是世界上最强大、最打不破的垄断。几乎每家都有一部贝尔的电话，别人不准造、不准卖，所有电话都差不多一个样。结果是，有一段时间美国的电话系统让全世界羡慕。大多数其他国家是政府管电话，管得很差。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">但是？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">但是垄断会变得笨重、自满、退化。贝尔建了世界上最好的企业研究所，可是在计算机出现、互联网的种子刚种下、最需要创新的时候，它没有创新。《洛杉矶书评》也提到，AT&amp;T 压住了传真、答录机，甚至可视电话。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">贝尔实验室不是出了很多东西吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">出了很多。Gleick 在《新共和》上说，任何关心科学的人看贝尔实验室的历史都得承认，不管你多反对垄断，他们基本上是为了科学在办这个实验室。实验室出了十几个诺贝尔奖，跟电话本身没直接关系。最重要的是晶体管，它很快就让全世界都能用了。Kirkus 提到书里一个小细节：贝尔实验室发明火箭筒的人，也发明了答录机。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">跟今天的大公司研究院比呢？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">他说今天微软、谷歌也有自己的研究院，但非常看重利润。他还说，当年跟政府的约定里有一条：电话公司不准进入新兴的计算机行业。还没拆分以前，大家就看出来了，让电话公司把垄断延伸到这个新领域会是坏事。</p><span class="inline-src">📎 来源: <a href="https://reason.com/2026/11/10/the-rise-and-fall-of-ma-bell/" target="_blank">The Rise and Fall of Ma Bell — Reason</a></span><span class="inline-src">📎 来源: <a href="https://www.audible.ca/blog/en/james-gleick-the-telephone-interview" target="_blank">How the telephone made the modern world — Audible</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 关键洞察 · 拿电话看 AI</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">他把这些跟 AI 联系起来了吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">联系得很直接。NPR 主持人说，你写的电话推广过程，发明人失去兴趣，合伙人向金融家投降，金融家又让位给更大的势力，地方官员想分钱，最后打知识产权官司。这听起来像美国资本主义里一个熟悉的章节，现在 AI 也在这样。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">Gleick 怎么回答？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">他说，AI 已经被几家大公司牢牢控制住了，它们要么是垄断，要么想成为垄断。它们从贝尔系统学到的教训是：垄断对公司的主人非常方便。但他说，我们作为用户，有权利得出相反的教训：珍惜技术里那些让我们保留控制权的部分。他又回到 hello 那个话题：我们自己来定规矩，用这些技术来增强我们自己。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">他对现在的 AI 公司是什么态度？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">在《新共和》的采访里说得更重。他说回头看贝尔垄断，人们可能戴着玫瑰色的眼镜。再看现在这些 AI 公司成立得这么快，完全不顾公共利益，几乎毫不掩饰地追求个人利润，为了 Sam Altman 和 Elon Musk 这样想当寡头的人。他说他觉得这「介于令人沮丧和令人恐惧之间」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这是他个人的看法。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对，这是作者在采访里的观点，不是书里的结论。还有一句也是他在采访里说的。他说，在这个通信无处不在的时代，我们确实比以前更紧密地连在一起。但他说，也许我是个天真的人文主义者，我仍然认为，你是在跟一个人说话还是在跟一个机器人说话，这件事很重要，尽管有一整个产业在让我们分不清，劝我们相信这些机器人有个性、在很多场合跟人一样好。他说他不相信，而且认为应该抵抗。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这跟我们一个月前讲的 Sherry Turkle 那本《Artificial Intimacy》是一个意思。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">是。Turkle 说聊天机器人的「原罪」是用第一人称。Gleick 是从另一头来的：电话本来就是为了让两个人连上。现在电话那头可能不是人了。</p><span class="inline-src">📎 来源: <a href="https://newrepublic.com/article/218036/telephone-changed-world" target="_blank">How the Telephone Changed the World — The New Republic</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 批评 · 贝尔到底偷没偷</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这本书有人批评吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">整体评价很高。书评聚合网站 Book Marks 统计了九篇书评，总评是最高一档的 Rave。《纽约时报》的 Alexandra Jacobs 说，这本书让电话这件老物件回到了它在历史上应有的位置，应该成为数字原住民的必读书。Kirkus 给了星级书评。但有三个批评值得讲。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第一个？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第一个最尖锐，来自《American Heritage》杂志的主编 Edwin Grosvenor。先说清楚他的身份：他写过一本贝尔的传记，而且他是贝尔的后代。他的文章标题叫「电话发明的真相」。他说，Gleick 在书里写，贝尔和 Watson 打第一通电话用的装置，「不是他们的，而是 Elisha Gray 的液体送话器，由一个腐败的专利审查员描述给贝尔」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">他怎么反驳？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">几点。第一，贝尔从 1873 年左右就在做各种用液体的送话器，水银、盐水、酸化的水都试过。第二，1875 年 4 月，美国专利局已经给过贝尔一个专利，编号 161,739，图上就画着水银杯，那是在 Gray 写那份预告的十个月之前。第三，说贝尔贿赂审查员的证据，是审查员 Zenas Wilber 1886 年签的最后一份宣誓书。在那之前他签过四份，都说专利局一切正常。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">1886 年发生了什么？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Grosvenor 说，那份宣誓书是在一桩丑闻里出来的。当时有一家叫 Pan-Electric 的公司想推翻贝尔的专利，给了司法部长 Augustus Garland 一成股份，司法部于是起诉要撤销贝尔专利。后来被报纸揭出来，成了克利夫兰政府最大的丑闻。Grosvenor 认为 Wilber 的那份宣誓书很可能是那家公司的律师替他写的，而且从来没有经过交叉质询。他还说，贝尔的专利打了大约六百场官司，一场没输过，包括最高法院。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那到底谁对？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">我们判断不了，也没拿到书看 Gleick 具体怎么写、引了什么。能说的是两点。第一，这个争论很老了，2008 年 Seth Shulman 的《The Telephone Gambit》就提出过贝尔抄 Gray 的说法，Grosvenor 认为 Gleick 是在重复 Shulman。第二，Grosvenor 本人跟这件事有利害关系，他是贝尔的后代和传记作者。听的人要把这两方面都放在心里。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第二个批评呢？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">结尾太薄。《洛杉矶书评》的 Tim Riley 说，读到最后，你等着看大戏：乔布斯怎样把电话变成一台口袋里的信息机器。可是 Gleick 只用了几段话带过，乔布斯只出现了一次。他说这本书最后对眼前这个变化「耸了耸肩」。Reason 的 Hazlett 也说，书对 1984 年 AT&amp;T 拆分、对后来有线电视、卫星、无线带来的竞争着墨很少。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">可他明明一直在说电话跟今天有关。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">这正是矛盾的地方。书里讲的主要是 1870 年代到 1980 年代。跟今天的联系，大部分是他在采访里讲的。第三个批评是 Riley 提的：这个故事大部分以前有人讲过，只是讲得没这么好。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">他自己的回答呢？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">他在采访里的说法是：现在这一代人没有电话亭、忙音这些记忆，但今天的生活方式离不开这段历史，所以值得讲。</p><span class="inline-src">📎 来源: <a href="https://www.americanheritage.com/truth-about-telephone-invention" target="_blank">The Truth About the Telephone Invention — American Heritage</a></span><span class="inline-src">📎 来源: <a href="https://lareviewofbooks.org/article/telephone-new-history-james-gleick-telegraph-pop-culture/" target="_blank">Hanging on the Telephone — Los Angeles Review of Books</a></span><span class="inline-src">📎 来源: <a href="https://bookmarks.reviews/reviews/the-telephone-a-new-history/" target="_blank">Book Marks reviews of The Telephone</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 讨论角度 · 留给你的问题</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">我们自己怎么看？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">我说三点。第一，「用户定规矩」这个说法要小心用。hello 是用户定的，但电话机长什么样、谁能造、多少钱，是贝尔系统定的，定了快一百年。用户赢了礼仪，公司赢了结构。今天的 AI 可能也是这样：大家自己摸索怎么用，但模型由谁训练、放在谁的服务器上，不是用户能决定的。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第二点？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第二，垄断的账要分开算。Gleick 自己就承认，贝尔垄断带来了全世界最好的电话网和贝尔实验室，也带来了几十年不创新。他担心 AI 公司学到的是前一半。但贝尔当年是受管制的垄断，价格有人管，还被禁止进入计算机行业。今天的 AI 公司没有这样一套约束。所以拿贝尔来类比，真正该问的可能是：今天谁来扮演当年那个管制者。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第三点？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第三，波士顿环球报的书评人最后写了一句，说她读完想的不是电话，而是 AI。她说她等着 Gleick 从 Anthropic 的 Claude 身上找出 Claude Shannon 的痕迹，再写一本书。Shannon 是信息论的创始人，在贝尔实验室工作，Gleick 的《信息简史》写过他。从电话到信息论到今天的语言模型，这确实是一条线。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">留几个问题给听众。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第一个：你接电话说的第一句话是什么？你从哪学的？第二个：你最近一次用一个新技术，用法跟它的设计者想的不一样，是什么时候？第三个：如果你所在的城市断网断电话三个星期，你会怎么联系你在乎的人？第四个：你在乎电话那头是人还是机器吗？如果在乎，你怎么分辨？</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">好，看看这几天建造者们在说什么。</p>
-  </div>
-</div>
-<p class="section-label">◈ 关注建造者 · 本周建造者在说什么</p>
-<div class="script-container">
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">数据截至北京时间今天下午一点。这周是美国感恩节，推文不多，挑了四条跟今天的书有关的。第一条是 Sam Altman，六千七百多个赞。他感谢一位叫 Ven 的同事，说 Ven 是最早相信可以用当时的模型去解千禧年大奖难题的人之一。他说聪明的人很多，但聪明又有放对地方的自信、敢在别人觉得不可能的事上一直推，这很少见。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">正好是 Gleick 批评的那家公司。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对，放在一起听。第二条是 Box 的 CEO Aaron Levie，八百多个赞。他说现在是以智能代理为核心、从头建一家服务公司，或者改造老公司的好机会。广告、IT、咨询、金融这些行业，产出一直受员工速度限制，现在交付能力有十倍的放大。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">像接线员被自动交换机取代。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">有点像。第三条是投资人 Nikunj Kothari。他说去年感恩节，他担心忘了给这一年见过很多次的人发消息，然后 Claude 发现 iMessage 和 WhatsApp 的记录其实是电脑上的本地数据库。他就做了一组完全在本地运行、不用 AI 的脚本，帮你找出该联系的人。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">用技术提醒自己去跟人说话。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第四条只有三个赞，但跟今天的书最贴。OpenAI 做 Codex 的 Nan Yu 说：语音聊天就是聊天，发图片也是聊天，下一个指令拿回一个网站，也是聊天。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">「电话」这个词也是这样，一直在被装进新的东西。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">播客推荐是 Latent Space，11 月 25 号这一集，嘉宾是 Thariq Shihipar。他之前在 Anthropic，这一集录完当天宣布加入 OpenAI。他的主题是「工业革命和文艺复兴」：一边是 AI 让软件更便宜、能大规模生产，也产出很多粗糙的东西；另一边是做一个给自己用的、更个人化的东西也变得负担得起了。他说他这一年的一个错，是太想把人从代理的循环里拿出去。很多东西模型觉得做得很完美，但你根本不用，因为你在做的过程中从来没自己用过。他的建议是把人的反馈放回去。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这又回到 Gleick 说的，用法是用的人试出来的。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">好，今天就到这里。这周如果你只做一件事：给一个很久没联系的人打个电话，不发消息，打电话。听听对方第一句说的是不是 hello。下周六见。</p><span class="inline-src">📎 来源: <a href="https://www.youtube.com/watch?v=Qe9d9dWyED0" target="_blank">The Revolution vs The Renaissance — Thariq Shihipar, OpenAI — Latent Space</a></span>
-  </div>
-</div>
 <!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
 <hr class="rule-heavy">
 <p class="section-label">◈ Follow Builders · 今日建造者动态</p>
@@ -675,44 +281,44 @@
   「关注建造者，不要关注 influencer。」——
   以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
   每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
-  数据截至今日 UTC 05:09。
+  数据截至今日 UTC 05:08。
 </p>
 
 <div class="podcast-card">
   <p class="pc-label">🎙 今日播客精选</p>
-  <p class="pc-show">Latent Space · 2026-11-25</p>
-  <p class="pc-title">The Revolution vs The Renaissance — Thariq Shihipar, OpenAI</p>
-  <p class="pc-summary">Thariq Shihipar 此前在 Anthropic，录音当天宣布加入 OpenAI。他说 AI 同时是一场工业革命（软件更便宜、可以大规模生产，也产出很多粗糙的东西）和一场文艺复兴（做个人化的东西变得负担得起）。他这一年的一个错，是太想把人从代理的循环里拿出去：很多东西模型觉得做得很完美，你却不用，因为你在做的过程中没自己用过。他的建议是把人的反馈放回去。</p>
-  <a href="https://www.youtube.com/watch?v=Qe9d9dWyED0" target="_blank">▶ 收听完整节目 →</a>
+  <p class="pc-show">Latent Space · 2026-11-27</p>
+  <p class="pc-title">Inside the AI Training Data Market — Gabe Greenberg, G2i</p>
+  <p class="pc-summary">G2i 的 CEO 讲训练数据市场：客户只有五六家前沿实验室，今年收入约一亿美元；需求从几千个中级工程师拼量，变成资深工程师出「刚好够难」的题；实验室不招标，看重质量多过价格；现成数据常常同时卖给几家。他预测明年的热点是机器人、3D 世界模型，以及 CAD、机械工程、芯片这类软件以外的工程。</p>
+  <a href="https://www.youtube.com/@LatentSpacePod" target="_blank">▶ 收听完整节目 →</a>
 </div>
 
 <div class="builders-grid">
   <div class="builder-card">
     <div class="builder-header">
-      <div class="builder-avatar">SA</div>
+      <div class="builder-avatar">TH</div>
       <div>
-        <div class="builder-name">Sam Altman</div>
-        <div class="builder-handle">@sama · CEO, OpenAI</div>
+        <div class="builder-name">Thariq</div>
+        <div class="builder-handle">@trq212 · OpenAI · 前 Claude Code @Anthropic</div>
       </div>
     </div>
-    <p class="builder-tweet">「Ven 是最早相信可以用我们当时的模型去解千禧年大奖难题的人之一。世界上聪明的人很多，但既聪明、又有放对地方的自信和勇气、在别人觉得不可能的事上一直推下去，这很宝贵，也相当少见。我很感激 OpenAI 有这么多人具备这种组合。」</p>
+    <p class="builder-tweet">「模型应该像 RPG 游戏里的属性面板那样打分，而不是排行榜。（他让 Claude 和 Codex 给这条推文配图：Claude 的更好看、想得更多，+创造力 +耐力；Codex 更贴合他的意思，+智慧 +对齐。）」</p>
     <div class="builder-meta">
-      <span class="builder-likes">❤ 6775</span>
-      <a href="https://x.com/sama/status/2125990371897557278" target="_blank">查看推文 →</a>
+      <span class="builder-likes">❤ 4,791</span>
+      <a href="https://x.com/trq212/status/2126386932989210714" target="_blank">查看推文 →</a>
     </div>
   </div>
   <div class="builder-card">
     <div class="builder-header">
-      <div class="builder-avatar">AL</div>
+      <div class="builder-avatar">RL</div>
       <div>
-        <div class="builder-name">Aaron Levie</div>
-        <div class="builder-handle">@levie · CEO, Box</div>
+        <div class="builder-name">Ryo Lu</div>
+        <div class="builder-handle">@ryolu_ · 设计过 Cursor / Notion / Stripe</div>
       </div>
     </div>
-    <p class="builder-tweet">「现在是以智能代理为核心、从头建服务公司或改造现有服务公司的巨大机会。深厚的领域知识仍然重要，但交付项目的能力有了 10 倍的放大。广告、IT 转型、管理咨询、金融这些一直受员工速度限制的行业都会这样。」</p>
+    <p class="builder-tweet">「这场竞赛不是不可避免的。……一场竞赛是由很多决定组成的：有人批预算，有人决定下一个模型要帮着造再下一个。……我希望在那个房间里做决定的人，出来在普通生活里坐一会儿。茶馆整夜开着。」</p>
     <div class="builder-meta">
-      <span class="builder-likes">❤ 883</span>
-      <a href="https://x.com/levie/status/2125983542475894821" target="_blank">查看推文 →</a>
+      <span class="builder-likes">❤ 1,744</span>
+      <a href="https://x.com/ryolu_/status/2126382660780167304" target="_blank">查看推文 →</a>
     </div>
   </div>
   <div class="builder-card">
@@ -720,65 +326,62 @@
       <div class="builder-avatar">NK</div>
       <div>
         <div class="builder-name">Nikunj Kothari</div>
-        <div class="builder-handle">@nikunj · Partner, FPV Ventures</div>
+        <div class="builder-handle">@nikunj · Partner @FPV Ventures</div>
       </div>
     </div>
-    <p class="builder-tweet">「去年感恩节，我有点担心忘了给这一年一起待过很久的人发消息……然后 Claude 发现 iMessage 和 WhatsApp 是电脑上的本地数据库。一件事接一件事，变成了一个意外有用的项目。如果你也一样担心，可以用这些本地脚本（不用 AI，完全本地）去给你见过的人发消息。」</p>
+    <p class="builder-tweet">「硅谷现在没人想谈的问题：有些创业公司在转卖算力，然后算进收入。不是推理服务，就是直接把算力卖给别的公司，而它们的主业并不是卖算力。先是低毛利的类 GMV 收入，再是负毛利的推理收入，现在是直接转卖算力，全放进「年化收入」。这不会有好结果。」</p>
     <div class="builder-meta">
-      <span class="builder-likes">❤ 23</span>
-      <a href="https://x.com/nikunj/status/2126133563292803100" target="_blank">查看推文 →</a>
+      <span class="builder-likes">❤ 711</span>
+      <a href="https://x.com/nikunj/status/2126326428522442812" target="_blank">查看推文 →</a>
     </div>
   </div>
   <div class="builder-card">
     <div class="builder-header">
-      <div class="builder-avatar">NY</div>
+      <div class="builder-avatar">AL</div>
       <div>
-        <div class="builder-name">Nan Yu</div>
-        <div class="builder-handle">@thenanyu · Codex, OpenAI · 前 Linear</div>
+        <div class="builder-name">Aaron Levie</div>
+        <div class="builder-handle">@levie · CEO @Box</div>
       </div>
     </div>
-    <p class="builder-tweet">「各位……语音聊天就是聊天。往聊天里发图片也是聊天。下指令、拿回一个网站，也是聊天。这些现在在 ChatGPT 里都能做。」</p>
+    <p class="builder-tweet">「这就是 AI 普及的难点：大多数人会停在当初让他们惊艳的用法上。很多组织会在「满足于现有收益」时停下，还没用上后台智能体。系统、数据管道、MCP、安全都要做，做完还要重新设计流程。所以现在服务和 FDE 的机会很大，大多数公司自己做不了。」</p>
     <div class="builder-meta">
-      <span class="builder-likes">❤ 3</span>
-      <a href="https://x.com/thenanyu/status/2126036677642928363" target="_blank">查看推文 →</a>
+      <span class="builder-likes">❤ 232</span>
+      <a href="https://x.com/levie/status/2126389098227376238" target="_blank">查看推文 →</a>
     </div>
   </div>
 </div>
 
-<section class="sources">
-  <div class="sources-label">◈ 来源与说明</div>
-  <p class="sources-note">
-    本期未拿到全书。书的内容依据作者在 NPR、《新共和》、Audible 的三篇访谈，哈佛公报的介绍，以及 Kirkus、《洛杉矶书评》、Reason、The Week 汇总和 American Heritage 的书评。NPR 原站无法直接打开，文字稿取自 NPR 成员台 Spokane Public Radio 的转载。1975 年大火断线时长各家说法不同（23 天到六周），节目中两种都说了。贝尔与 Gray 的专利争议，节目只转述双方说法，未作判断；批评者 Grosvenor 是贝尔的后代和传记作者。Gleick 对 AI 公司的评价来自采访，不是书中原话。本期为 Up Next 空缺时自行选定。
-  </p>
-  <a class="source-link" href="https://www.npr.org/2026/11/14/nx-s1-6037416/hello-james-gleicks-new-book-compares-the-history-of-the-telephone-to-the-modern-era" target="_blank"><span class="src-icon">INTERVIEW</span><span>Hello? James Gleick&#x27;s new book compares the history of the telephone to the modern era — NPR All Things Considered 文字稿，2026-11-14</span></a>
-  <a class="source-link" href="https://newrepublic.com/article/218036/telephone-changed-world" target="_blank"><span class="src-icon">INTERVIEW</span><span>How the Telephone Changed the World — The New Republic 问答，2026-11-18</span></a>
-  <a class="source-link" href="https://www.audible.ca/blog/en/james-gleick-the-telephone-interview" target="_blank"><span class="src-icon">INTERVIEW</span><span>How the telephone made the modern world — Audible 问答，2026-11-10</span></a>
-  <a class="source-link" href="https://news.harvard.edu/gazette/story/2026/11/hello-how-the-telephone-transformed-human-connection-gleick-book/" target="_blank"><span class="src-icon">FEATURE</span><span>Hello? How the telephone transformed human connection — Harvard Gazette，2026-11-09</span></a>
-  <a class="source-link" href="https://www.kirkusreviews.com/book-reviews/james-gleick/the-telephone/" target="_blank"><span class="src-icon">REVIEW</span><span>THE TELEPHONE — Kirkus Reviews（星级）</span></a>
-  <a class="source-link" href="https://lareviewofbooks.org/article/telephone-new-history-james-gleick-telegraph-pop-culture/" target="_blank"><span class="src-icon">REVIEW</span><span>Hanging on the Telephone — Los Angeles Review of Books，Tim Riley，2026-11-12</span></a>
-  <a class="source-link" href="https://reason.com/2026/11/10/the-rise-and-fall-of-ma-bell/" target="_blank"><span class="src-icon">REVIEW</span><span>The Rise and Fall of Ma Bell — Reason，Thomas W. Hazlett</span></a>
-  <a class="source-link" href="https://theweek.com/culture-life/books/book-reviews-the-telephone-a-new-history-and-look-at-me" target="_blank"><span class="src-icon">REVIEW</span><span>Book reviews — The Week（汇总彭博、纽约时报、波士顿环球报），2026-11-24</span></a>
-  <a class="source-link" href="https://www.americanheritage.com/truth-about-telephone-invention" target="_blank"><span class="src-icon">CRITIQUE</span><span>The Truth About the Telephone Invention — American Heritage，Edwin S. Grosvenor</span></a>
-  <a class="source-link" href="https://bookmarks.reviews/reviews/the-telephone-a-new-history/" target="_blank"><span class="src-icon">REVIEWS</span><span>Book Marks 书评汇总（9 篇，总评 Rave）</span></a>
-</section>
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://www.youtube.com/@LatentSpacePod" target="_blank"><span class="src-icon">Link</span><span>Inside the AI Training Data Market — Gabe Greenberg, G2i · Latent Space</span></a>
+  <a class="source-link" href="https://www.ai.engineer/orgs/g2i" target="_blank"><span class="src-icon">Link</span><span>G2i · AI Engineer</span></a>
+  <a class="source-link" href="https://www.youtube.com/watch?v=gkd5eOQGASU" target="_blank"><span class="src-icon">Link</span><span>Ep 98: China Expert on Jensen&#x27;s Return · Unsupervised Learning</span></a>
+  <a class="source-link" href="https://www.lennysnewsletter.com/podcast" target="_blank"><span class="src-icon">Link</span><span>Lenny&#x27;s Podcast · Lenny&#x27;s Newsletter</span></a>
+  <a class="source-link" href="https://x.com/trq212/status/2126386932989210714" target="_blank"><span class="src-icon">X</span><span>Thariq on X</span></a>
+  <a class="source-link" href="https://x.com/danshipper/status/2126397711033438535" target="_blank"><span class="src-icon">X</span><span>Dan Shipper on X</span></a>
+  <a class="source-link" href="https://x.com/ryolu_/status/2126382660780167304" target="_blank"><span class="src-icon">X</span><span>Ryo Lu on X</span></a>
+  <a class="source-link" href="https://x.com/nikunj/status/2126326428522442812" target="_blank"><span class="src-icon">X</span><span>Nikunj Kothari on X</span></a>
+  <a class="source-link" href="https://x.com/levie/status/2126389098227376238" target="_blank"><span class="src-icon">X</span><span>Aaron Levie on X</span></a>
+  <a class="source-link" href="https://github.com/zarazhangrui/follow-builders" target="_blank"><span class="src-icon">Repo</span><span>follow-builders — 建造者信号抓取项目</span></a>
+</div>
+</div>
 
-<footer class="footer">
-  <span>Daily Builders Digest · 2026-11-28</span>
-  <span>周六书籍介绍 · 第三十期</span>
-  <span>大雨 × 小苇</span>
-</footer>
+<div class="footer">
+  <span>Daily Builders Digest · 2026-11-29 · 周日播客精选</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
 
 <!-- ── PAST EPISODES GRID ── -->
 <hr class="rule-heavy" style="margin-top:56px">
 <p class="section-label">◈ 往期回顾 · 近一个月节目</p>
 <div class="cal-card">
   <div class="cal-head">
-    <span class="cal-range">2026.10.28 — 2026.11.28</span>
+    <span class="cal-range">2026.10.29 — 2026.11.29</span>
     <span class="cal-count">30 期</span>
   </div>
-  <div class="cal-grid"><span class="cal-wd">一</span><span class="cal-wd">二</span><span class="cal-wd">三</span><span class="cal-wd">四</span><span class="cal-wd">五</span><span class="cal-wd">六</span><span class="cal-wd">日</span><span class="cal-day off"><span class="cal-num">10月</span></span><span class="cal-day off"><span class="cal-num">27</span></span><a class="cal-day has-ep" href="/episodes/2026-10-28.html" title="2026-10-28 · Product · agent 开始用电脑，人管什么" style="--c:#004488"><span class="cal-top"><span class="cal-num">28</span><span class="cal-topic">产品</span></span><span class="cal-theme">agent 开始用电脑，人管什么</span></a><a class="cal-day has-ep" href="/episodes/2026-10-29.html" title="2026-10-29 · Health · 情绪是大脑做出来的预测" style="--c:#007744"><span class="cal-top"><span class="cal-num">29</span><span class="cal-topic">健康</span></span><span class="cal-theme">情绪是大脑做出来的预测</span></a><a class="cal-day has-ep" href="/episodes/2026-10-30.html" title="2026-10-30 · AI · 花钱的账单和写代码的人" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">30</span><span class="cal-topic">AI</span></span><span class="cal-theme">花钱的账单和写代码的人</span></a><a class="cal-day has-ep" href="/episodes/2026-10-31.html" title="2026-10-31 · Books · Artificial Intimacy" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">31</span><span class="cal-topic">书</span></span><span class="cal-theme">Artificial Intimacy</span></a><a class="cal-day has-ep" href="/episodes/2026-11-01.html" title="2026-11-01 · Podcasts · 智能体越强，企业给每个人的权限越紧" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">11月</span><span class="cal-topic">播客</span></span><span class="cal-theme">智能体越强，企业给每个人的权限越紧</span></a><a class="cal-day has-ep" href="/episodes/2026-11-02.html" title="2026-11-02 · AI · 额度、退出标记和两边都在用的代理" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">2</span><span class="cal-topic">AI</span></span><span class="cal-theme">额度、退出标记和两边都在用的代理</span></a><a class="cal-day has-ep" href="/episodes/2026-11-03.html" title="2026-11-03 · Robotics · 机器人要上市，也要上保险" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">3</span><span class="cal-topic">机器人</span></span><span class="cal-theme">机器人要上市，也要上保险</span></a><a class="cal-day has-ep" href="/episodes/2026-11-04.html" title="2026-11-04 · Product · 默认值是谁定的" style="--c:#004488"><span class="cal-top"><span class="cal-num">4</span><span class="cal-topic">产品</span></span><span class="cal-theme">默认值是谁定的</span></a><a class="cal-day has-ep" href="/episodes/2026-11-05.html" title="2026-11-05 · Health · 练力量，受伤了也别全停" style="--c:#007744"><span class="cal-top"><span class="cal-num">5</span><span class="cal-topic">健康</span></span><span class="cal-theme">练力量，受伤了也别全停</span></a><a class="cal-day has-ep" href="/episodes/2026-11-06.html" title="2026-11-06 · AI · 找漏洞的模型、放代码的地方、建机房的条件" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">6</span><span class="cal-topic">AI</span></span><span class="cal-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-day has-ep" href="/episodes/2026-11-07.html" title="2026-11-07 · Books · Beautiful Particulars" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">7</span><span class="cal-topic">书</span></span><span class="cal-theme">Beautiful Particulars</span></a><a class="cal-day has-ep" href="/episodes/2026-11-08.html" title="2026-11-08 · Podcasts · 画地图 → 预测 → 指挥下一个实验" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">8</span><span class="cal-topic">播客</span></span><span class="cal-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-day has-ep" href="/episodes/2026-11-09.html" title="2026-11-09 · AI · 代理去攻，代理去守，融资变难" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">9</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-day has-ep" href="/episodes/2026-11-10.html" title="2026-11-10 · Robotics · 数据：人类视频、审查、财报" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">10</span><span class="cal-topic">机器人</span></span><span class="cal-theme">数据：人类视频、审查、财报</span></a><a class="cal-day has-ep" href="/episodes/2026-11-11.html" title="2026-11-11 · Product · 额度也是产品" style="--c:#004488"><span class="cal-top"><span class="cal-num">11</span><span class="cal-topic">产品</span></span><span class="cal-theme">额度也是产品</span></a><a class="cal-day has-ep" href="/episodes/2026-11-12.html" title="2026-11-12 · Health · 数字之外" style="--c:#007744"><span class="cal-top"><span class="cal-num">12</span><span class="cal-topic">健康</span></span><span class="cal-theme">数字之外</span></a><a class="cal-day has-ep" href="/episodes/2026-11-13.html" title="2026-11-13 · AI · 英伟达换 CEO，谷歌换模型名，Anthropic 开始路演" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">13</span><span class="cal-topic">AI</span></span><span class="cal-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-day has-ep" href="/episodes/2026-11-14.html" title="2026-11-14 · Books · Big Math" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">14</span><span class="cal-topic">书</span></span><span class="cal-theme">Big Math</span></a><a class="cal-day has-ep" href="/episodes/2026-11-15.html" title="2026-11-15 · Podcasts · 当买家先去问模型" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">15</span><span class="cal-topic">播客</span></span><span class="cal-theme">当买家先去问模型</span></a><a class="cal-day has-ep" href="/episodes/2026-11-16.html" title="2026-11-16 · AI · 代理开始替你付钱，代理之间开始抢资源，这周看两场考试" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">16</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-day has-ep" href="/episodes/2026-11-17.html" title="2026-11-17 · Robotics · 价值落在哪一层：模型、订阅、按小时付费" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">17</span><span class="cal-topic">机器人</span></span><span class="cal-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-day has-ep" href="/episodes/2026-11-18.html" title="2026-11-18 · Product · 先在小范围上线" style="--c:#004488"><span class="cal-top"><span class="cal-num">18</span><span class="cal-topic">产品</span></span><span class="cal-theme">先在小范围上线</span></a><a class="cal-day has-ep" href="/episodes/2026-11-19.html" title="2026-11-19 · Health · 补剂和证据" style="--c:#007744"><span class="cal-top"><span class="cal-num">19</span><span class="cal-topic">健康</span></span><span class="cal-theme">补剂和证据</span></a><a class="cal-day has-ep" href="/episodes/2026-11-20.html" title="2026-11-20 · AI · Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">20</span><span class="cal-topic">AI</span></span><span class="cal-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><span class="cal-day empty"><span class="cal-num">21</span></span><a class="cal-day has-ep" href="/episodes/2026-11-22.html" title="2026-11-22 · Podcasts · Linear 怎么做到一亿美元年收入" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">22</span><span class="cal-topic">播客</span></span><span class="cal-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-day has-ep" href="/episodes/2026-11-23.html" title="2026-11-23 · AI · 黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">23</span><span class="cal-topic">AI</span></span><span class="cal-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-day has-ep" href="/episodes/2026-11-24.html" title="2026-11-24 · Robotics · 机器人的本事从哪里来" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">24</span><span class="cal-topic">机器人</span></span><span class="cal-theme">机器人的本事从哪里来</span></a><a class="cal-day has-ep" href="/episodes/2026-11-25.html" title="2026-11-25 · Product · 一个开关，拆成几个" style="--c:#004488"><span class="cal-top"><span class="cal-num">25</span><span class="cal-topic">产品</span></span><span class="cal-theme">一个开关，拆成几个</span></a><a class="cal-day has-ep" href="/episodes/2026-11-26.html" title="2026-11-26 · Health · 安静、冷水和尼古丁" style="--c:#007744"><span class="cal-top"><span class="cal-num">26</span><span class="cal-topic">健康</span></span><span class="cal-theme">安静、冷水和尼古丁</span></a><span class="cal-day empty"><span class="cal-num">27</span></span><a class="cal-day has-ep is-today" href="/episodes/2026-11-28.html" title="2026-11-28 · Books · The Telephone" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">28</span><span class="cal-topic">书</span></span><span class="cal-theme">The Telephone</span></a><span class="cal-day off"><span class="cal-num">29</span></span></div>
-  <div class="cal-legend"><span class="cal-leg"><i style="background:#0066cc"></i>书</span><span class="cal-leg"><i style="background:#007744"></i>健康</span><span class="cal-leg"><i style="background:#004488"></i>产品</span><span class="cal-leg"><i style="background:#cc5500"></i>机器人</span><span class="cal-leg"><i style="background:#dd1111"></i>AI</span><span class="cal-leg"><i style="background:#7700dd"></i>播客</span></div>
-  <div class="cal-list"><a class="cal-row" href="/episodes/2026-11-28.html" style="--c:#0066cc"><span class="cal-row-date">11/28</span><span class="cal-row-theme">The Telephone</span></a><a class="cal-row" href="/episodes/2026-11-26.html" style="--c:#007744"><span class="cal-row-date">11/26</span><span class="cal-row-theme">安静、冷水和尼古丁</span></a><a class="cal-row" href="/episodes/2026-11-25.html" style="--c:#004488"><span class="cal-row-date">11/25</span><span class="cal-row-theme">一个开关，拆成几个</span></a><a class="cal-row" href="/episodes/2026-11-24.html" style="--c:#cc5500"><span class="cal-row-date">11/24</span><span class="cal-row-theme">机器人的本事从哪里来</span></a><a class="cal-row" href="/episodes/2026-11-23.html" style="--c:#dd1111"><span class="cal-row-date">11/23</span><span class="cal-row-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-row" href="/episodes/2026-11-22.html" style="--c:#7700dd"><span class="cal-row-date">11/22</span><span class="cal-row-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-row" href="/episodes/2026-11-20.html" style="--c:#dd1111"><span class="cal-row-date">11/20</span><span class="cal-row-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><a class="cal-row" href="/episodes/2026-11-19.html" style="--c:#007744"><span class="cal-row-date">11/19</span><span class="cal-row-theme">补剂和证据</span></a><a class="cal-row" href="/episodes/2026-11-18.html" style="--c:#004488"><span class="cal-row-date">11/18</span><span class="cal-row-theme">先在小范围上线</span></a><a class="cal-row" href="/episodes/2026-11-17.html" style="--c:#cc5500"><span class="cal-row-date">11/17</span><span class="cal-row-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-row" href="/episodes/2026-11-16.html" style="--c:#dd1111"><span class="cal-row-date">11/16</span><span class="cal-row-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-row" href="/episodes/2026-11-15.html" style="--c:#7700dd"><span class="cal-row-date">11/15</span><span class="cal-row-theme">当买家先去问模型</span></a><a class="cal-row" href="/episodes/2026-11-14.html" style="--c:#0066cc"><span class="cal-row-date">11/14</span><span class="cal-row-theme">Big Math</span></a><a class="cal-row" href="/episodes/2026-11-13.html" style="--c:#dd1111"><span class="cal-row-date">11/13</span><span class="cal-row-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-row" href="/episodes/2026-11-12.html" style="--c:#007744"><span class="cal-row-date">11/12</span><span class="cal-row-theme">数字之外</span></a><a class="cal-row" href="/episodes/2026-11-11.html" style="--c:#004488"><span class="cal-row-date">11/11</span><span class="cal-row-theme">额度也是产品</span></a><a class="cal-row" href="/episodes/2026-11-10.html" style="--c:#cc5500"><span class="cal-row-date">11/10</span><span class="cal-row-theme">数据：人类视频、审查、财报</span></a><a class="cal-row" href="/episodes/2026-11-09.html" style="--c:#dd1111"><span class="cal-row-date">11/9</span><span class="cal-row-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-row" href="/episodes/2026-11-08.html" style="--c:#7700dd"><span class="cal-row-date">11/8</span><span class="cal-row-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-row" href="/episodes/2026-11-07.html" style="--c:#0066cc"><span class="cal-row-date">11/7</span><span class="cal-row-theme">Beautiful Particulars</span></a><a class="cal-row" href="/episodes/2026-11-06.html" style="--c:#dd1111"><span class="cal-row-date">11/6</span><span class="cal-row-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-row" href="/episodes/2026-11-05.html" style="--c:#007744"><span class="cal-row-date">11/5</span><span class="cal-row-theme">练力量，受伤了也别全停</span></a><a class="cal-row" href="/episodes/2026-11-04.html" style="--c:#004488"><span class="cal-row-date">11/4</span><span class="cal-row-theme">默认值是谁定的</span></a><a class="cal-row" href="/episodes/2026-11-03.html" style="--c:#cc5500"><span class="cal-row-date">11/3</span><span class="cal-row-theme">机器人要上市，也要上保险</span></a><a class="cal-row" href="/episodes/2026-11-02.html" style="--c:#dd1111"><span class="cal-row-date">11/2</span><span class="cal-row-theme">额度、退出标记和两边都在用的代理</span></a><a class="cal-row" href="/episodes/2026-11-01.html" style="--c:#7700dd"><span class="cal-row-date">11/1</span><span class="cal-row-theme">智能体越强，企业给每个人的权限越紧</span></a><a class="cal-row" href="/episodes/2026-10-31.html" style="--c:#0066cc"><span class="cal-row-date">10/31</span><span class="cal-row-theme">Artificial Intimacy</span></a><a class="cal-row" href="/episodes/2026-10-30.html" style="--c:#dd1111"><span class="cal-row-date">10/30</span><span class="cal-row-theme">花钱的账单和写代码的人</span></a><a class="cal-row" href="/episodes/2026-10-29.html" style="--c:#007744"><span class="cal-row-date">10/29</span><span class="cal-row-theme">情绪是大脑做出来的预测</span></a><a class="cal-row" href="/episodes/2026-10-28.html" style="--c:#004488"><span class="cal-row-date">10/28</span><span class="cal-row-theme">agent 开始用电脑，人管什么</span></a></div>
+  <div class="cal-grid"><span class="cal-wd">一</span><span class="cal-wd">二</span><span class="cal-wd">三</span><span class="cal-wd">四</span><span class="cal-wd">五</span><span class="cal-wd">六</span><span class="cal-wd">日</span><span class="cal-day off"><span class="cal-num">10月</span></span><span class="cal-day off"><span class="cal-num">27</span></span><span class="cal-day off"><span class="cal-num">28</span></span><a class="cal-day has-ep" href="/episodes/2026-10-29.html" title="2026-10-29 · Health · 情绪是大脑做出来的预测" style="--c:#007744"><span class="cal-top"><span class="cal-num">29</span><span class="cal-topic">健康</span></span><span class="cal-theme">情绪是大脑做出来的预测</span></a><a class="cal-day has-ep" href="/episodes/2026-10-30.html" title="2026-10-30 · AI · 花钱的账单和写代码的人" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">30</span><span class="cal-topic">AI</span></span><span class="cal-theme">花钱的账单和写代码的人</span></a><a class="cal-day has-ep" href="/episodes/2026-10-31.html" title="2026-10-31 · Books · Artificial Intimacy" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">31</span><span class="cal-topic">书</span></span><span class="cal-theme">Artificial Intimacy</span></a><a class="cal-day has-ep" href="/episodes/2026-11-01.html" title="2026-11-01 · Podcasts · 智能体越强，企业给每个人的权限越紧" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">11月</span><span class="cal-topic">播客</span></span><span class="cal-theme">智能体越强，企业给每个人的权限越紧</span></a><a class="cal-day has-ep" href="/episodes/2026-11-02.html" title="2026-11-02 · AI · 额度、退出标记和两边都在用的代理" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">2</span><span class="cal-topic">AI</span></span><span class="cal-theme">额度、退出标记和两边都在用的代理</span></a><a class="cal-day has-ep" href="/episodes/2026-11-03.html" title="2026-11-03 · Robotics · 机器人要上市，也要上保险" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">3</span><span class="cal-topic">机器人</span></span><span class="cal-theme">机器人要上市，也要上保险</span></a><a class="cal-day has-ep" href="/episodes/2026-11-04.html" title="2026-11-04 · Product · 默认值是谁定的" style="--c:#004488"><span class="cal-top"><span class="cal-num">4</span><span class="cal-topic">产品</span></span><span class="cal-theme">默认值是谁定的</span></a><a class="cal-day has-ep" href="/episodes/2026-11-05.html" title="2026-11-05 · Health · 练力量，受伤了也别全停" style="--c:#007744"><span class="cal-top"><span class="cal-num">5</span><span class="cal-topic">健康</span></span><span class="cal-theme">练力量，受伤了也别全停</span></a><a class="cal-day has-ep" href="/episodes/2026-11-06.html" title="2026-11-06 · AI · 找漏洞的模型、放代码的地方、建机房的条件" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">6</span><span class="cal-topic">AI</span></span><span class="cal-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-day has-ep" href="/episodes/2026-11-07.html" title="2026-11-07 · Books · Beautiful Particulars" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">7</span><span class="cal-topic">书</span></span><span class="cal-theme">Beautiful Particulars</span></a><a class="cal-day has-ep" href="/episodes/2026-11-08.html" title="2026-11-08 · Podcasts · 画地图 → 预测 → 指挥下一个实验" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">8</span><span class="cal-topic">播客</span></span><span class="cal-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-day has-ep" href="/episodes/2026-11-09.html" title="2026-11-09 · AI · 代理去攻，代理去守，融资变难" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">9</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-day has-ep" href="/episodes/2026-11-10.html" title="2026-11-10 · Robotics · 数据：人类视频、审查、财报" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">10</span><span class="cal-topic">机器人</span></span><span class="cal-theme">数据：人类视频、审查、财报</span></a><a class="cal-day has-ep" href="/episodes/2026-11-11.html" title="2026-11-11 · Product · 额度也是产品" style="--c:#004488"><span class="cal-top"><span class="cal-num">11</span><span class="cal-topic">产品</span></span><span class="cal-theme">额度也是产品</span></a><a class="cal-day has-ep" href="/episodes/2026-11-12.html" title="2026-11-12 · Health · 数字之外" style="--c:#007744"><span class="cal-top"><span class="cal-num">12</span><span class="cal-topic">健康</span></span><span class="cal-theme">数字之外</span></a><a class="cal-day has-ep" href="/episodes/2026-11-13.html" title="2026-11-13 · AI · 英伟达换 CEO，谷歌换模型名，Anthropic 开始路演" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">13</span><span class="cal-topic">AI</span></span><span class="cal-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-day has-ep" href="/episodes/2026-11-14.html" title="2026-11-14 · Books · Big Math" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">14</span><span class="cal-topic">书</span></span><span class="cal-theme">Big Math</span></a><a class="cal-day has-ep" href="/episodes/2026-11-15.html" title="2026-11-15 · Podcasts · 当买家先去问模型" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">15</span><span class="cal-topic">播客</span></span><span class="cal-theme">当买家先去问模型</span></a><a class="cal-day has-ep" href="/episodes/2026-11-16.html" title="2026-11-16 · AI · 代理开始替你付钱，代理之间开始抢资源，这周看两场考试" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">16</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-day has-ep" href="/episodes/2026-11-17.html" title="2026-11-17 · Robotics · 价值落在哪一层：模型、订阅、按小时付费" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">17</span><span class="cal-topic">机器人</span></span><span class="cal-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-day has-ep" href="/episodes/2026-11-18.html" title="2026-11-18 · Product · 先在小范围上线" style="--c:#004488"><span class="cal-top"><span class="cal-num">18</span><span class="cal-topic">产品</span></span><span class="cal-theme">先在小范围上线</span></a><a class="cal-day has-ep" href="/episodes/2026-11-19.html" title="2026-11-19 · Health · 补剂和证据" style="--c:#007744"><span class="cal-top"><span class="cal-num">19</span><span class="cal-topic">健康</span></span><span class="cal-theme">补剂和证据</span></a><a class="cal-day has-ep" href="/episodes/2026-11-20.html" title="2026-11-20 · AI · Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">20</span><span class="cal-topic">AI</span></span><span class="cal-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><span class="cal-day empty"><span class="cal-num">21</span></span><a class="cal-day has-ep" href="/episodes/2026-11-22.html" title="2026-11-22 · Podcasts · Linear 怎么做到一亿美元年收入" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">22</span><span class="cal-topic">播客</span></span><span class="cal-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-day has-ep" href="/episodes/2026-11-23.html" title="2026-11-23 · AI · 黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">23</span><span class="cal-topic">AI</span></span><span class="cal-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-day has-ep" href="/episodes/2026-11-24.html" title="2026-11-24 · Robotics · 机器人的本事从哪里来" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">24</span><span class="cal-topic">机器人</span></span><span class="cal-theme">机器人的本事从哪里来</span></a><a class="cal-day has-ep" href="/episodes/2026-11-25.html" title="2026-11-25 · Product · 一个开关，拆成几个" style="--c:#004488"><span class="cal-top"><span class="cal-num">25</span><span class="cal-topic">产品</span></span><span class="cal-theme">一个开关，拆成几个</span></a><a class="cal-day has-ep" href="/episodes/2026-11-26.html" title="2026-11-26 · Health · 安静、冷水和尼古丁" style="--c:#007744"><span class="cal-top"><span class="cal-num">26</span><span class="cal-topic">健康</span></span><span class="cal-theme">安静、冷水和尼古丁</span></a><span class="cal-day empty"><span class="cal-num">27</span></span><a class="cal-day has-ep" href="/episodes/2026-11-28.html" title="2026-11-28 · Books · The Telephone" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">28</span><span class="cal-topic">书</span></span><span class="cal-theme">The Telephone</span></a><a class="cal-day has-ep is-today" href="/episodes/2026-11-29.html" title="2026-11-29 · Podcasts · AI 训练数据这门生意" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">29</span><span class="cal-topic">播客</span></span><span class="cal-theme">AI 训练数据这门生意</span></a></div>
+  <div class="cal-legend"><span class="cal-leg"><i style="background:#7700dd"></i>播客</span><span class="cal-leg"><i style="background:#0066cc"></i>书</span><span class="cal-leg"><i style="background:#007744"></i>健康</span><span class="cal-leg"><i style="background:#004488"></i>产品</span><span class="cal-leg"><i style="background:#cc5500"></i>机器人</span><span class="cal-leg"><i style="background:#dd1111"></i>AI</span></div>
+  <div class="cal-list"><a class="cal-row" href="/episodes/2026-11-29.html" style="--c:#7700dd"><span class="cal-row-date">11/29</span><span class="cal-row-theme">AI 训练数据这门生意</span></a><a class="cal-row" href="/episodes/2026-11-28.html" style="--c:#0066cc"><span class="cal-row-date">11/28</span><span class="cal-row-theme">The Telephone</span></a><a class="cal-row" href="/episodes/2026-11-26.html" style="--c:#007744"><span class="cal-row-date">11/26</span><span class="cal-row-theme">安静、冷水和尼古丁</span></a><a class="cal-row" href="/episodes/2026-11-25.html" style="--c:#004488"><span class="cal-row-date">11/25</span><span class="cal-row-theme">一个开关，拆成几个</span></a><a class="cal-row" href="/episodes/2026-11-24.html" style="--c:#cc5500"><span class="cal-row-date">11/24</span><span class="cal-row-theme">机器人的本事从哪里来</span></a><a class="cal-row" href="/episodes/2026-11-23.html" style="--c:#dd1111"><span class="cal-row-date">11/23</span><span class="cal-row-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-row" href="/episodes/2026-11-22.html" style="--c:#7700dd"><span class="cal-row-date">11/22</span><span class="cal-row-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-row" href="/episodes/2026-11-20.html" style="--c:#dd1111"><span class="cal-row-date">11/20</span><span class="cal-row-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><a class="cal-row" href="/episodes/2026-11-19.html" style="--c:#007744"><span class="cal-row-date">11/19</span><span class="cal-row-theme">补剂和证据</span></a><a class="cal-row" href="/episodes/2026-11-18.html" style="--c:#004488"><span class="cal-row-date">11/18</span><span class="cal-row-theme">先在小范围上线</span></a><a class="cal-row" href="/episodes/2026-11-17.html" style="--c:#cc5500"><span class="cal-row-date">11/17</span><span class="cal-row-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-row" href="/episodes/2026-11-16.html" style="--c:#dd1111"><span class="cal-row-date">11/16</span><span class="cal-row-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-row" href="/episodes/2026-11-15.html" style="--c:#7700dd"><span class="cal-row-date">11/15</span><span class="cal-row-theme">当买家先去问模型</span></a><a class="cal-row" href="/episodes/2026-11-14.html" style="--c:#0066cc"><span class="cal-row-date">11/14</span><span class="cal-row-theme">Big Math</span></a><a class="cal-row" href="/episodes/2026-11-13.html" style="--c:#dd1111"><span class="cal-row-date">11/13</span><span class="cal-row-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-row" href="/episodes/2026-11-12.html" style="--c:#007744"><span class="cal-row-date">11/12</span><span class="cal-row-theme">数字之外</span></a><a class="cal-row" href="/episodes/2026-11-11.html" style="--c:#004488"><span class="cal-row-date">11/11</span><span class="cal-row-theme">额度也是产品</span></a><a class="cal-row" href="/episodes/2026-11-10.html" style="--c:#cc5500"><span class="cal-row-date">11/10</span><span class="cal-row-theme">数据：人类视频、审查、财报</span></a><a class="cal-row" href="/episodes/2026-11-09.html" style="--c:#dd1111"><span class="cal-row-date">11/9</span><span class="cal-row-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-row" href="/episodes/2026-11-08.html" style="--c:#7700dd"><span class="cal-row-date">11/8</span><span class="cal-row-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-row" href="/episodes/2026-11-07.html" style="--c:#0066cc"><span class="cal-row-date">11/7</span><span class="cal-row-theme">Beautiful Particulars</span></a><a class="cal-row" href="/episodes/2026-11-06.html" style="--c:#dd1111"><span class="cal-row-date">11/6</span><span class="cal-row-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-row" href="/episodes/2026-11-05.html" style="--c:#007744"><span class="cal-row-date">11/5</span><span class="cal-row-theme">练力量，受伤了也别全停</span></a><a class="cal-row" href="/episodes/2026-11-04.html" style="--c:#004488"><span class="cal-row-date">11/4</span><span class="cal-row-theme">默认值是谁定的</span></a><a class="cal-row" href="/episodes/2026-11-03.html" style="--c:#cc5500"><span class="cal-row-date">11/3</span><span class="cal-row-theme">机器人要上市，也要上保险</span></a><a class="cal-row" href="/episodes/2026-11-02.html" style="--c:#dd1111"><span class="cal-row-date">11/2</span><span class="cal-row-theme">额度、退出标记和两边都在用的代理</span></a><a class="cal-row" href="/episodes/2026-11-01.html" style="--c:#7700dd"><span class="cal-row-date">11/1</span><span class="cal-row-theme">智能体越强，企业给每个人的权限越紧</span></a><a class="cal-row" href="/episodes/2026-10-31.html" style="--c:#0066cc"><span class="cal-row-date">10/31</span><span class="cal-row-theme">Artificial Intimacy</span></a><a class="cal-row" href="/episodes/2026-10-30.html" style="--c:#dd1111"><span class="cal-row-date">10/30</span><span class="cal-row-theme">花钱的账单和写代码的人</span></a><a class="cal-row" href="/episodes/2026-10-29.html" style="--c:#007744"><span class="cal-row-date">10/29</span><span class="cal-row-theme">情绪是大脑做出来的预测</span></a></div>
 </div>
 <style>
 .cal-card{background:var(--card);border:1px solid var(--light);padding:20px;margin-bottom:48px;}

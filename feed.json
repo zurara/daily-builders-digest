@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-29",
+    "dow": 7,
+    "topic": "Podcasts",
+    "format": "新闻快报",
+    "title": "2026-11-29 今日快报",
+    "html": "episodes/2026-11-29.html",
+    "mp3": "episodes/2026-11-29.mp3",
+    "headlines": [],
+    "theme": "AI 训练数据这门生意"
+  },
+  {
     "date": "2026-11-28",
     "dow": 6,
     "topic": "Books",
@@ -420,21 +431,5 @@
       "FoundMyFitness Q&amp;A #86：记忆、骨头和肌腱"
     ],
     "theme": "情绪是大脑做出来的预测"
-  },
-  {
-    "date": "2026-10-28",
-    "dow": 3,
-    "topic": "Product",
-    "format": "新闻快报",
-    "title": "GPT-6.1 Terra：会用电脑的中档模型 · Replit：「自动驾驶公司」",
-    "html": "episodes/2026-10-28.html",
-    "mp3": "episodes/2026-10-28.mp3",
-    "headlines": [
-      "GPT-6.1 Terra：会用电脑的中档模型",
-      "Replit：「自动驾驶公司」",
-      "Akamai Agent Sandbox，和 Guillermo Rauch 的 cpu-chat",
-      "苹果「Pro and tell」：一周每天发一款"
-    ],
-    "theme": "agent 开始用电脑，人管什么"
   }
 ]

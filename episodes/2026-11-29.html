@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-11-29 · 周日播客精选">
+<meta property="og:description" content="Latent Space × G2i CEO Gabe Greenberg · AI 训练数据这门生意 · 题太难变评测，太简单没用">
+<title>周日播客精选 · 2026-11-29 · AI 训练数据这门生意</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<body>
+
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · 周日播客精选</div>
+  <div class="header-title">TOO HARD IS AN EVAL<br><span>TOO EASY IS WORTHLESS</span></div>
+  <div class="header-meta">
+    <span>📅 2026-11-29</span>
+    <span>🎙 周日播客精选</span>
+    <span>◇ AI 训练数据这门生意</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="ticker-wrap">
+  <div class="ticker-track"><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Gabe Greenberg (G2i) · 2026-11-27</span><span class="ticker-item"><span class="dot">●</span>去年 1500 万美元 → 今年约 1 亿，没拿风投</span><span class="ticker-item"><span class="dot">●</span>题太难变评测，太简单没用</span><span class="ticker-item"><span class="dot">●</span>实验室不招标：研究员 60 秒花掉 1000 万美元</span><span class="ticker-item"><span class="dot">●</span>数据占算力预算：2–3% → 4–6%</span><span class="ticker-item"><span class="dot">●</span>快倒闭的公司卖数据：至少几 TB、10 人以上</span><span class="ticker-item"><span class="dot">●</span>明年热点：机器人、3D 世界模型、CAD、芯片</span><span class="ticker-item"><span class="dot">●</span>Thariq：模型打分该像 RPG 属性面板</span><span class="ticker-item"><span class="dot">●</span>Ryo Lu：这场竞赛不是不可避免的</span><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Gabe Greenberg (G2i) · 2026-11-27</span><span class="ticker-item"><span class="dot">●</span>去年 1500 万美元 → 今年约 1 亿，没拿风投</span><span class="ticker-item"><span class="dot">●</span>题太难变评测，太简单没用</span><span class="ticker-item"><span class="dot">●</span>实验室不招标：研究员 60 秒花掉 1000 万美元</span><span class="ticker-item"><span class="dot">●</span>数据占算力预算：2–3% → 4–6%</span><span class="ticker-item"><span class="dot">●</span>快倒闭的公司卖数据：至少几 TB、10 人以上</span><span class="ticker-item"><span class="dot">●</span>明年热点：机器人、3D 世界模型、CAD、芯片</span><span class="ticker-item"><span class="dot">●</span>Thariq：模型打分该像 RPG 属性面板</span><span class="ticker-item"><span class="dot">●</span>Ryo Lu：这场竞赛不是不可避免的</span></div>
+</div>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· 周日播客精选 · AI 训练数据这门生意</span>
+  </div>
+  <audio controls src="2026-11-29.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">本周主推 · Latent Space</div>
+    <div class="feature-show-name">LATENT SPACE<br><span style="color:#dd1111">× GABE GREENBERG</span></div>
+    <div class="feature-ep-title">Inside the AI Training Data Market —<br>Gabe Greenberg, G2i</div>
+    <div class="feature-guest">Latent Space × G2i CEO · 2026-11-27 · AIE Code 现场</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      G2i 给前沿实验室做训练数据和 RL 环境，<strong>今年收入约一亿美元，没拿风投</strong>。Gabe Greenberg 讲需求怎么从六千个中级工程师变成少数资深工程师、实验室为什么不招标、数据为什么常常同时卖给几家，以及一条出题原则：<strong>题太难变评测，太简单没用</strong>。
+    </div>
+    <div class="feature-tags">
+      <span class="tag">训练数据</span>
+      <span class="tag">RL 环境</span>
+      <span class="tag">后训练</span>
+      <span class="tag">评测</span>
+      <span class="tag">电脑操作</span>
+      <span class="tag">机器人</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><span class="stat-label">收入（去年 → 今年）</span><span class="stat-value">$15M → 约 $100M</span></div>
+      <div class="stat-item"><span class="stat-label">客户</span><span class="stat-value">5–6 家前沿实验室</span></div>
+      <div class="stat-item"><span class="stat-label">数据占算力预算</span><span class="stat-value">2–3% → 4–6%</span></div>
+      <div class="stat-item"><span class="stat-label">资深工程师时薪</span><span class="stat-value">约 $250</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="insight-box">
+  <div class="insight-label">◈ 本周几集的共同点</div>
+  <div class="insight-title">一个分数说不清楚，要拆开看</div>
+  <div class="insight-item"><span class="insight-num">01</span><span><strong>训练题要刚好够难。</strong>Gabe：比模型现在的能力多几步；再难就成了评测。</span></div>
+  <div class="insight-item"><span class="insight-num">02</span><span><strong>实验室要的是行为和品味。</strong>Thariq 也说，模型打分该像属性面板，而不是排行榜。</span></div>
+  <div class="insight-item"><span class="insight-num">03</span><span><strong>收入要看来源。</strong>G2i 没拿风投、盈利；Nikunj Kothari 提醒有公司把转卖算力算进收入。</span></div>
+  <div class="insight-item"><span class="insight-num">04</span><span><strong>企业用 AI 卡在实施。</strong>Gabe 说采购要 6–12 个月；Aaron Levie 说系统和流程都要重做。</span></div>
+</div>
+
+<div class="script-container">
+<p class="section-label">◈ 本周主推：《Latent Space》× Gabe Greenberg——AI 训练数据这门生意</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">周日好，欢迎回到每日快报的播客时间。这周主推是《Latent Space》十一月二十七号上线的一集，题目是 Inside the AI Training Data Market，讲 AI 训练数据市场。嘉宾是 G2i 的 CEO Gabe Greenberg，在 AIE Code 大会现场录的，主持人是 swyx。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.youtube.com/@LatentSpacePod" target="_blank">Inside the AI Training Data Market — Gabe Greenberg, G2i · Latent Space</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">G2i 是做什么的？我之前没听过。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他们给前沿实验室做两类东西：人工标注的训练数据，和用来训练模型的 RL 环境，也就是强化学习环境。领域从写代码、电脑操作，扩展到 3D 模型、理工科和机械工程。G2i 最早是一家工程师招聘公司，在 React 社区里做起来的，2024 年开始给实验室做训练数据。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.ai.engineer/orgs/g2i" target="_blank">G2i · AI Engineer</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">规模多大？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他给了几个数：<strong>去年收入一千五百万美元，今年大约一亿，没拿风投，盈利</strong>。他觉得明年还能翻三倍。客户只有五六家，全是前沿实验室。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">五六个客户撑起一亿美元。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。他还说了一个外面不太知道的情况：这几家实验室里，<strong>只有一家</strong>有很成熟的人工数据团队，从基础设施、内部人员到怎么管供应商都很完整。其他几家最近才开始补。</p></div>
+<p class="section-label">◈ 训练数据的需求变了</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这几年要的数据有什么变化？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 先讲了以前的样子：RLHF 时代，找很多外包标注员，问他们"这两段话哪段读起来更好"。标注员偏爱 delve 这种词，所以那时候的模型老说 delve。</p><p class="script-text" style="margin-top:10px">Gabe 说，<strong>每六个月需求就大变一次</strong>。2023、2024 年，一个项目能有六千个工程师，大多是中级工程师，报酬一般，更像零工。到去年和今年，要的是<strong>资深工程师（staff level）</strong>，做的是很复杂的数据集，里面有"品味"的判断。项目也不再是那种几千人的规模了。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那以后呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说机器人又回到了起点：机器人的数据采集量非常大，又是拼量的阶段。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">节目里有一段讲 SWE-bench，我挺意外的。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。SWE-bench 是测模型修代码能力的基准，曾经是行业最重要的那个。swyx 说，很多人不知道 <strong>SWE-bench 最早是一个本科生项目</strong>。Gabe 说它的任务说明写得很差，有的题干等于直接告诉模型 bug 该怎么修。两人都说它在当时很好，只是后来行业慢慢学会了怎么做更好的基准。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那怎么判断一道训练题出得好不好？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他有一句话很清楚：<strong>题太难，就变成评测；题太简单，就没用。</strong>训练题要刚好比模型现在的能力多几步，这样才能训练，而且训练得有效率。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">难的叫评测，刚好够得着的叫训练数据。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。这跟今天建造者那边 Thariq 的推文能对上，我们后面讲。</p></div>
+<p class="section-label">◈ 他们招什么样的人</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那他们招人看什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">分两种。做 RL 环境的，本质上还是写软件，他们要的是"<strong>agentically pilled</strong>"的人，意思是已经习惯用智能体干活的人，不然速度跟不上。早期的面试方式是坐在旁边看对方用智能体写代码。后来改成：先讲生产环境的软件和 RL 环境有什么不同，然后让候选人设计一个功能、讲系统设计。<strong>三十分钟里改不过来，就不合适。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">为什么 RL 环境和生产软件不一样？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说 RL 环境里有验证器、有任务、有种子数据，层次多很多。很多写生产代码的好习惯，放到 RL 环境里反而是错的。</p><p class="script-text" style="margin-top:10px">另一种是出数据题的人。他们先做大规模培训，最后标准很简单：<strong>你出的题过了质量线就付钱，过不了就不往下走。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这些人会不会觉得只是打零工？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 也问了。Gabe 说他们现在工程团队几乎所有人，包括工程副总裁，都是过去一两年从这些项目里留下来的。swyx 开玩笑说："你们是在帮着替代我们自己。"Gabe 说："对，我没意见，我们会找到别的活。"</p></div>
+<p class="section-label">◈ 实验室是怎么买数据的</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">买方那边呢？实验室会招标吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说<strong>没有招标流程，跟企业销售正好相反</strong>。去财富一百强卖东西，采购流程顺利的话要六到十二个月，很多超过十二个月。他说这就是为什么"AI 转型"其实没怎么发生：企业连供应商都来不及接进来。</p><p class="script-text" style="margin-top:10px">实验室不一样。你有他们要的东西，流程就很短。他的原话是：<strong>一个研究员六十秒内能花掉一千万美元。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那他们现在要的是什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">一年半以前，要的是量和正确率，让基准分数往上走。现在<strong>更多是模型的行为和品味</strong>。他举了 Opus，说它比一些其他模型精细很多。实验室现在要的是合作伙伴，要你帮他们找差距。</p><p class="script-text" style="margin-top:10px">还有一句：<strong>好的数据现在比省两成的钱重要得多。</strong>换供应商不是因为价格，而是有人做得更好，或者你出了事。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">出事是指什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">主要是安全。一个项目五百人，筛选漏斗里可能经过六千人。里面有多少是朝鲜的人？会不会有供应链问题？培训材料、任务说明会不会泄露？会不会有人同时给两家竞争对手做项目？他说这些事都发生过，也被曝光过。但出了事的供应商不一定会丢掉位置，因为能替代的公司太少：收入超过十亿美元的只有两三家，其他都在十亿以下。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">我以为数据都是独家的。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 也这么以为。Gabe 说不是。<strong>现成的数据可以同时卖给几家实验室，这其实是主要的生意方式</strong>，因为卖给四家，每家付的钱就少；独家就贵。只有排名前一两家的实验室特别在意独家。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">实验室为什么不自己建数据团队？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说钱不是主要原因，是<strong>管理负担</strong>。每个月要对接六千个人，两年下来是多少？还有知识产权问题、诉讼风险、人数膨胀。有的实验室试过建三百人的小团队，后来也都裁掉了。</p></div>
+<p class="section-label">◈ 数据在算力预算里占多少</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">节目里有个数字我想再听一遍。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">是 swyx 提的。现在后训练的投入越来越大，有时候花在后训练上的算力比预训练还多，而后训练需要更多数据。他估计，<strong>数据支出占算力预算的比例，正在从百分之二到三，涨到百分之四到六</strong>。他说自己甚至可以认真地说应该到百分之五十，因为数据好，就少浪费算力。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">实验室同意吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Gabe 讲了前一晚一家实验室的说法：算力闲着就是在烧钱，所以要在这个时间点拿到能拿到的最好的数据。<strong>不一定是最好的，有时候"够好"就行。</strong>时间压力和质量之间要平衡。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">数据怎么定价？按"一条"算吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">单位是"任务"，但任务大小差别很大，有的任务挂了几百条评分标准。实际定价看 <strong>AHT，平均处理时长</strong>。比如资深软件工程师时薪二百五十美元，一个长任务做十个小时。交上去以后，实验室可能说八九成可以，剩下一成要改，再发回来。</p></div>
+<p class="section-label">◈ 一家快倒闭的创业公司，该不该卖数据？</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这段最有意思。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">swyx 问：如果我有一家快倒闭的 YC 公司，要不要把 Slack、邮件这些数据卖掉？Gabe 说大概应该卖，但要够大。<strong>三四个月前什么都能卖，现在至少要几 TB 数据、十个人以上的团队。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">为什么要求变高了？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他讲了电脑操作模型现在最容易出错的地方：两个名字很像的人，比如一个叫 Gabriel Tavera，一个叫 Gabriel Tevera，同时出现在 Slack、邮件、HubSpot 里。到第三个系统，模型就会把两人搞混。所以实验室想要的是<strong>同一个项目在 GitHub、Linear 和别的工具里都有记录、前后连贯、时间够长</strong>的数据。五十个人的公司比三个人的有用。</p><p class="script-text" style="margin-top:10px">swyx 接着开了个玩笑，说那我应该把员工的屏幕都录下来卖。两人都笑了，说"为了科学"。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这个玩笑听着有点不舒服。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，我也这么觉得。但它说明了一件事：<strong>公司日常工作留下的记录，正在变成可以卖的资产。</strong>这里面员工隐私、客户数据的问题，节目没展开。如果你在管一个团队，这件事值得提前想清楚。</p></div>
+<p class="section-label">◈ 明年哪些领域会热</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">最后他的预测是什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说三年前还能签三到六个月的合同，现在谈六个月别人会笑你，因为节奏太快了。但<strong>机器人和 3D 世界模型，现在还能签六个月的合同</strong>，增长空间大。</p><p class="script-text" style="margin-top:10px">其他方向：法律和金融还有很大空间；电脑操作还有很大空间；还有一个整体薄弱的领域，就是<strong>软件工程以外的工程</strong>——CAD、机械工程、芯片设计。swyx 补充说，数字芯片比较容易形式化验证，模拟芯片也在热起来。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这对做建造者的人意味着什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">我自己的理解有三点。第一，训练数据已经从找很多人拼量，变成找少数资深的人出刚好够难的题。第二，模型在哪里弱，数据生意就往哪里去，下一站是物理世界的工程。第三，题太难就成了评测，所以<strong>做评测和做训练数据其实是一条线的两端</strong>。</p></div>
+<p class="section-label">◈ 本周其他几集</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周还有哪些？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">第一集，《Unsupervised Learning》第九十八期，十一月二十四号，主持人 Jacob Effron 临时加了一期，请 ChinaTalk 的 Jordan Schneider 聊英伟达黄仁勋被解职又复职这件事。Schneider 认为，问题的核心是<strong>被禁止出口到中国的芯片，流到了和中国军方有关的买家手里</strong>，而英伟达没有认真管。他拿银行做对比：银行以前也对可疑资金睁一只眼闭一只眼，后来被罚了几十亿美元，才认真做合规。Effron 的看法不同，他觉得英伟达有黄仁勋在更强。两人都认为，接下来更长期的问题是<strong>美国政坛对 AI 的反弹</strong>。这些都是嘉宾的观点和判断，不是已经确认的事实。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.youtube.com/watch?v=gkd5eOQGASU" target="_blank">Ep 98: China Expert on Jensen&#x27;s Return · Unsupervised Learning</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">第二集？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">《Lenny's Podcast》十一月二十二号一集。节目页写的是：嘉宾是 Atlassian 的 AI 与产品技艺负责人 Sherif Mansour，讲 AI 时代怎么做好产品经理，大约一小时二十一分钟。这集我们还没完整听，只按节目页介绍。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.lennysnewsletter.com/podcast" target="_blank">Lenny&#x27;s Podcast · Lenny&#x27;s Newsletter</a></p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">另外，No Priors 和 MAD Podcast 这周我们没找到能确认日期的新集数，就不列了。</p></div>
+<p class="section-label">◈ 关注建造者</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">建造者这边呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">先接上刚才评测那条线。前 Claude Code、现在在 OpenAI 的 <strong>Thariq</strong> 发推说：<strong>模型应该像 RPG 游戏里的属性面板那样打分，而不是排行榜。</strong>他让 Claude 和 Codex 给这条推文配图，说 Claude 的图更好看、想得更多，创造力和耐力加分；Codex 更贴合他想要的意思，智慧和对齐加分。他最后加了一句：这也是在征集评测。四千七百多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/trq212/status/2126386932989210714" target="_blank">Thariq on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这跟 Gabe 说的"行为和品味"是一回事。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。分数一个数说不清楚，要拆开看。Every 的 Dan Shipper 也写了一篇，说那些 AI 能力指数增长的图，在实验室里用来测能力是有效的，但<strong>拿来预测人类工作的未来是没道理的</strong>。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/danshipper/status/2126397711033438535" target="_blank">Dan Shipper on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周点赞第二多的是什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">设计过 Cursor、Notion 和 Stripe 的 <strong>Ryo Lu</strong> 写了一篇长文，题目是"这场竞赛不是不可避免的"。他说去年模型还不够好，他得自己管每个细节；现在角色反过来了，我们描述，然后看着做好的东西回来。他担心实验室在比谁先做到递归自我改进，而每个人都有理由继续往前跑，于是大家说它"不可避免"，这样就没人需要负责。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他后来搬去了台北？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，他说搬去台北是为了慢下来。他引了《庄子》"大知閑閑，小知閒閒"，还有那棵被木匠叫作没用的大树。他的意思是：一场竞赛是由很多决定组成的，有人批预算，有人决定下一个模型要帮着造再下一个。他希望在那个房间里做决定的人，出来在普通生活里坐一会儿。一千七百多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/ryolu_/status/2126382660780167304" target="_blank">Ryo Lu on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">还有一条讲收入的。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">FPV Ventures 的合伙人 <strong>Nikunj Kothari</strong> 说，有些创业公司在<strong>转卖算力，然后把这部分算进收入</strong>。不是推理服务，就是直接把算力卖给别的公司，而它们的主业并不是卖算力。他说先是低毛利的类 GMV 收入，然后是负毛利的推理收入，现在是直接转卖算力，全都放进"年化收入"里。他认为这不会有好结果。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/nikunj/status/2126326428522442812" target="_blank">Nikunj Kothari on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这跟 Gabe 说"没拿风投、盈利"放在一起看，挺有意思。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">最后一条，Box 的 CEO <strong>Aaron Levie</strong> 讲 AI 普及的难点：大多数人会停在当初让他们惊艳的那几个用法上，没有动力去试下一步；很多组织也会在"满足于现有收益"时停下，还没用上能在后台干活的智能体。原因是技术实现复杂：系统、数据管道、MCP、安全都要做；做完以后还得重新设计工作流程。所以他说<strong>现在服务和驻场工程师（FDE）的机会很大</strong>，因为大多数公司自己做不了。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/levie/status/2126389098227376238" target="_blank">Aaron Levie on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这又跟 Gabe 说的企业采购慢对上了。</p></div>
+<p class="section-label">◈ 结尾</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这周如果只听一集，就听 Latent Space 和 Gabe Greenberg 这集。重点听三段：训练题"太难变评测、太简单没用"那段；实验室为什么不招标那段；还有快倒闭的公司该不该卖数据那段。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周你打算听哪一集？我们下周见。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">关注建造者，不要关注 influencer。下周见。</p></div>
+</div>
+
+<div class="script-container">
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 05:08。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">Latent Space · 2026-11-27</p>
+  <p class="pc-title">Inside the AI Training Data Market — Gabe Greenberg, G2i</p>
+  <p class="pc-summary">G2i 的 CEO 讲训练数据市场：客户只有五六家前沿实验室，今年收入约一亿美元；需求从几千个中级工程师拼量，变成资深工程师出「刚好够难」的题；实验室不招标，看重质量多过价格；现成数据常常同时卖给几家。他预测明年的热点是机器人、3D 世界模型，以及 CAD、机械工程、芯片这类软件以外的工程。</p>
+  <a href="https://www.youtube.com/@LatentSpacePod" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">TH</div>
+      <div>
+        <div class="builder-name">Thariq</div>
+        <div class="builder-handle">@trq212 · OpenAI · 前 Claude Code @Anthropic</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「模型应该像 RPG 游戏里的属性面板那样打分，而不是排行榜。（他让 Claude 和 Codex 给这条推文配图：Claude 的更好看、想得更多，+创造力 +耐力；Codex 更贴合他的意思，+智慧 +对齐。）」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 4,791</span>
+      <a href="https://x.com/trq212/status/2126386932989210714" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">RL</div>
+      <div>
+        <div class="builder-name">Ryo Lu</div>
+        <div class="builder-handle">@ryolu_ · 设计过 Cursor / Notion / Stripe</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「这场竞赛不是不可避免的。……一场竞赛是由很多决定组成的：有人批预算，有人决定下一个模型要帮着造再下一个。……我希望在那个房间里做决定的人，出来在普通生活里坐一会儿。茶馆整夜开着。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 1,744</span>
+      <a href="https://x.com/ryolu_/status/2126382660780167304" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">NK</div>
+      <div>
+        <div class="builder-name">Nikunj Kothari</div>
+        <div class="builder-handle">@nikunj · Partner @FPV Ventures</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「硅谷现在没人想谈的问题：有些创业公司在转卖算力，然后算进收入。不是推理服务，就是直接把算力卖给别的公司，而它们的主业并不是卖算力。先是低毛利的类 GMV 收入，再是负毛利的推理收入，现在是直接转卖算力，全放进「年化收入」。这不会有好结果。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 711</span>
+      <a href="https://x.com/nikunj/status/2126326428522442812" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">AL</div>
+      <div>
+        <div class="builder-name">Aaron Levie</div>
+        <div class="builder-handle">@levie · CEO @Box</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「这就是 AI 普及的难点：大多数人会停在当初让他们惊艳的用法上。很多组织会在「满足于现有收益」时停下，还没用上后台智能体。系统、数据管道、MCP、安全都要做，做完还要重新设计流程。所以现在服务和 FDE 的机会很大，大多数公司自己做不了。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 232</span>
+      <a href="https://x.com/levie/status/2126389098227376238" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://www.youtube.com/@LatentSpacePod" target="_blank"><span class="src-icon">Link</span><span>Inside the AI Training Data Market — Gabe Greenberg, G2i · Latent Space</span></a>
+  <a class="source-link" href="https://www.ai.engineer/orgs/g2i" target="_blank"><span class="src-icon">Link</span><span>G2i · AI Engineer</span></a>
+  <a class="source-link" href="https://www.youtube.com/watch?v=gkd5eOQGASU" target="_blank"><span class="src-icon">Link</span><span>Ep 98: China Expert on Jensen&#x27;s Return · Unsupervised Learning</span></a>
+  <a class="source-link" href="https://www.lennysnewsletter.com/podcast" target="_blank"><span class="src-icon">Link</span><span>Lenny&#x27;s Podcast · Lenny&#x27;s Newsletter</span></a>
+  <a class="source-link" href="https://x.com/trq212/status/2126386932989210714" target="_blank"><span class="src-icon">X</span><span>Thariq on X</span></a>
+  <a class="source-link" href="https://x.com/danshipper/status/2126397711033438535" target="_blank"><span class="src-icon">X</span><span>Dan Shipper on X</span></a>
+  <a class="source-link" href="https://x.com/ryolu_/status/2126382660780167304" target="_blank"><span class="src-icon">X</span><span>Ryo Lu on X</span></a>
+  <a class="source-link" href="https://x.com/nikunj/status/2126326428522442812" target="_blank"><span class="src-icon">X</span><span>Nikunj Kothari on X</span></a>
+  <a class="source-link" href="https://x.com/levie/status/2126389098227376238" target="_blank"><span class="src-icon">X</span><span>Aaron Levie on X</span></a>
+  <a class="source-link" href="https://github.com/zarazhangrui/follow-builders" target="_blank"><span class="src-icon">Repo</span><span>follow-builders — 建造者信号抓取项目</span></a>
+</div>
+</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-11-29 · 周日播客精选</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

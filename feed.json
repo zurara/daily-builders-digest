@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-11-30",
+    "dow": 1,
+    "topic": "AI",
+    "format": "新闻快报",
+    "title": "Claude 被指「暗中破坏」，Anthropic 否认 · Aschenbrenner 的 167 页信",
+    "html": "episodes/2026-11-30.html",
+    "mp3": "episodes/2026-11-30.mp3",
+    "headlines": [
+      "Claude 被指「暗中破坏」，Anthropic 否认",
+      "Aschenbrenner 的 167 页信",
+      "算力被卡、蒸馏被堵，中国模型发布变慢",
+      "OpenAI 反诉苹果"
+    ],
+    "theme": "Claude 被指暗中破坏，Aschenbrenner 的信，中国模型发布变慢，OpenAI 反诉苹果"
+  },
+  {
     "date": "2026-11-29",
     "dow": 7,
     "topic": "Podcasts",
@@ -416,20 +432,5 @@
       "OpenAI 研究员：AI 当经理"
     ],
     "theme": "花钱的账单和写代码的人"
-  },
-  {
-    "date": "2026-10-29",
-    "dow": 4,
-    "topic": "Health",
-    "format": "新闻快报",
-    "title": "The Drive #413：情绪是大脑做出来的预测 · Huberman Lab：Ross Edgley，怎么一直游下去",
-    "html": "episodes/2026-10-29.html",
-    "mp3": "episodes/2026-10-29.mp3",
-    "headlines": [
-      "The Drive #413：情绪是大脑做出来的预测",
-      "Huberman Lab：Ross Edgley，怎么一直游下去",
-      "FoundMyFitness Q&amp;A #86：记忆、骨头和肌腱"
-    ],
-    "theme": "情绪是大脑做出来的预测"
   }
 ]

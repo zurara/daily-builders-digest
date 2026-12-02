@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-02",
+    "dow": 3,
+    "topic": "Product",
+    "format": "新闻快报",
+    "title": "01 · ChatGPT 把聊天和工作合成一个 · 02 · AWS re:Invent：规则写在模型外面",
+    "html": "episodes/2026-12-02.html",
+    "mp3": "episodes/2026-12-02.mp3",
+    "headlines": [
+      "01 · ChatGPT 把聊天和工作合成一个",
+      "02 · AWS re:Invent：规则写在模型外面",
+      "03 · Rocket 关停：代码和数据归谁",
+      "04 · 短消息：Apple Music 全部历史统计"
+    ],
+    "theme": "规则写在哪里"
+  },
+  {
     "date": "2026-11-30",
     "dow": 1,
     "topic": "AI",
@@ -405,32 +421,5 @@
     "mp3": "episodes/2026-11-01.mp3",
     "headlines": [],
     "theme": "智能体越强，企业给每个人的权限越紧"
-  },
-  {
-    "date": "2026-10-31",
-    "dow": 6,
-    "topic": "Books",
-    "format": "新闻快报",
-    "title": "2026-10-31 今日快报",
-    "html": "episodes/2026-10-31.html",
-    "mp3": "episodes/2026-10-31.mp3",
-    "headlines": [],
-    "theme": "Artificial Intimacy"
-  },
-  {
-    "date": "2026-10-30",
-    "dow": 5,
-    "topic": "AI",
-    "format": "新闻快报",
-    "title": "财报：同样在花钱，现金差得很远 · Gemini 4 Carbon：最强的模型，先给防守的人用",
-    "html": "episodes/2026-10-30.html",
-    "mp3": "episodes/2026-10-30.mp3",
-    "headlines": [
-      "财报：同样在花钱，现金差得很远",
-      "Gemini 4 Carbon：最强的模型，先给防守的人用",
-      "代码越来越多是代理写的",
-      "OpenAI 研究员：AI 当经理"
-    ],
-    "theme": "花钱的账单和写代码的人"
   }
 ]

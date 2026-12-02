@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-12-02 · 产品星期三">
+<meta property="og:description" content="ChatGPT 合并聊天与工作 · AWS Greenlight 把规则放在模型外面 · Rocket 关停，代码归谁 · Apple Music 全部历史统计">
+<title>Daily Builders Digest · 2026-12-02 · 产品星期三</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<style id="ep-nav-css">
+#ep-nav-bar{position:fixed;bottom:0;left:0;right:0;background:#0c0c0c;border-top:2px solid #dd1111;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;z-index:200;font-family:'JetBrains Mono',monospace;font-size:11px;padding-bottom:max(10px,env(safe-area-inset-bottom,10px));gap:8px;}
+.epnav-home{color:#f2f0ea;text-decoration:none;letter-spacing:.08em;flex-shrink:0;}
+.epnav-home:hover{color:#dd1111;}
+.epnav-center{display:flex;align-items:center;gap:10px;}
+.epnav-btn{color:#666;text-decoration:none;letter-spacing:.06em;transition:color .15s;flex-shrink:0;}
+.epnav-btn:hover{color:#dd1111;}
+.epnav-btn.off{opacity:.25;pointer-events:none;}
+.epnav-sep{color:#333;flex-shrink:0;}
+.epnav-info{color:#555;font-size:10px;letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:420px){.epnav-info{display:none;}}
+</style>
+</head>
+
+<body>
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · 产品星期三</div>
+  <div class="header-title">PRODUCT<br><span>DIGEST</span></div>
+  <div class="header-meta">
+    <span>📅 2026-12-02</span>
+    <span>🧭 产品星期三</span>
+    <span>◇ 规则写在哪里</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="dot">●</span>ChatGPT · Chat + Work 合并 · 先给一小部分 Pro 用户</span><span class="ticker-item"><span class="dot">●</span>共享额度 · 工作任务和聊天用同一个额度</span><span class="ticker-item"><span class="dot">●</span>AWS re:Invent · 12-01 主题演讲</span><span class="ticker-item"><span class="dot">●</span>AWS Greenlight · 规则在模型外面检查 · 预览</span><span class="ticker-item"><span class="dot">●</span>AWS Context · 公司术语的统一定义 · 正式上线</span><span class="ticker-item"><span class="dot">●</span>Bedrock Gateway · 按用户设模型和预算</span><span class="ticker-item"><span class="dot">●</span>Rocket 关停 · 12-31 前导出代码和数据</span><span class="ticker-item"><span class="dot">●</span>Apple Music · Replay All Time · 11-30</span><span class="ticker-item"><span class="dot">●</span>Latent Space · Gemini 4 后训练</span><span class="ticker-item"><span class="dot">●</span>ChatGPT · Chat + Work 合并 · 先给一小部分 Pro 用户</span><span class="ticker-item"><span class="dot">●</span>共享额度 · 工作任务和聊天用同一个额度</span><span class="ticker-item"><span class="dot">●</span>AWS re:Invent · 12-01 主题演讲</span><span class="ticker-item"><span class="dot">●</span>AWS Greenlight · 规则在模型外面检查 · 预览</span><span class="ticker-item"><span class="dot">●</span>AWS Context · 公司术语的统一定义 · 正式上线</span><span class="ticker-item"><span class="dot">●</span>Bedrock Gateway · 按用户设模型和预算</span><span class="ticker-item"><span class="dot">●</span>Rocket 关停 · 12-31 前导出代码和数据</span><span class="ticker-item"><span class="dot">●</span>Apple Music · Replay All Time · 11-30</span><span class="ticker-item"><span class="dot">●</span>Latent Space · Gemini 4 后训练</span>
+  </div>
+</div>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· 产品星期三 · 规则写在哪里</span>
+  </div>
+  <audio controls src="2026-12-02.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">今日主线 · 规则写在哪里</div>
+    <div class="feature-show-name">MERGE<br>GREENLIGHT<br><span style="color:#dd1111">EXPORT</span></div>
+    <div class="feature-ep-title">ChatGPT 把聊天和工作写成一套规则；<br>AWS 把 agent 的规则放到模型外面检查；<br>Rocket 关停，用户的代码和数据要自己带走</div>
+    <div class="feature-guest">OpenAI · AWS · Rocket · Apple · 2026-11-29 / 12-01</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      这周四件事都在问同一个问题：规则写在哪里。写在一个合并的模式里，写在模型外面的检查程序里，还是写在用户能带走的代码里。<strong>规则只能管住你写清楚的东西。</strong>
+    </div>
+    <div class="feature-tags">
+      <span class="tag">ChatGPT Chat + Work</span><span class="tag">AWS Greenlight</span><span class="tag">AWS Context</span><span class="tag">IAM for Agents</span><span class="tag">Bedrock Gateway</span><span class="tag">Amazon Ergo</span><span class="tag">Rocket</span><span class="tag">Apple Music Replay</span><span class="tag">Latent Space</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><div class="stat-label">OpenAI · 11/24 起</div><div class="stat-value">2 个模式 → 1 个</div></div>
+      <div class="stat-item"><div class="stat-label">AWS · 12/01</div><div class="stat-value">Greenlight · 预览</div></div>
+      <div class="stat-item"><div class="stat-label">Rocket · 12/31</div><div class="stat-value">关停 · 150 万+ 用户</div></div>
+      <div class="stat-item"><div class="stat-label">Apple · 11/30</div><div class="stat-value">Replay All Time</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="section-label" style="margin-top:40px;">🎙 今日播报 · 大雨 × 小苇</div>
+<div class="section-label">开场</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">欢迎来到 Daily Builders Digest，今天是二〇二六年十二月二号，星期三，产品日。我是大雨。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我是小苇。上周我们聊的是权限怎么拆。这周呢？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这周四条。第一条，ChatGPT 把聊天和工作两个模式合成一个，先给一小部分 Pro 用户，反馈不太好。第二条，亚马逊 AWS 的年度大会 re:Invent 昨天开幕，发了一批给 AI agent 用的产品，核心是把规则放在模型外面执行。第三条，印度的 AI 做 app 平台 Rocket 宣布年底关停，用户要在十二月三十一号之前把代码导出去。第四条短一点，Apple Music 的年度回顾上线，同时多了一个全部历史的统计页面。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这四条有什么共同点？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">都跟「规则写在哪里」有关。ChatGPT 是把两种用法的规则写成一套；AWS 是说，agent 能做什么，不能只靠模型自己判断；Rocket 是说，你的代码和数据，平台没了以后归谁。今天就看这几个问题。</div></div>
+</div>
+<div class="section-label">01 · ChatGPT 把聊天和工作合成一个</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先说 ChatGPT。现在 ChatGPT 顶部有一个滑块，可以在 Chat 和 Work 两个模式之间切换。Chat 就是平常聊天；Work 是要把一件事做完，比如写代码、做文档、做演示。OpenAI 打算把这两个合成一个。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">什么时候开始的？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">十一月二十四号，OpenAI 负责 Codex 和 ChatGPT 的 Thibault Sottiaux 在 X 上说，合并后的版本开始推给一小部分 Pro 用户，先收集反馈，再扩大范围。TechRadar 十一月三十号写了一篇，汇总了早期用户的反应。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.techradar.com/ai-platforms-assistants/chatgpt/every-bit-of-personality-i-worked-hard-to-craft-is-completely-gone-why-you-need-to-get-ready-for-a-major-change-to-chatgpt-in-december-that-some-users-are-already-dreading" target="_blank">Why you need to get ready for a major change to ChatGPT in December — TechRadar</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">反应怎么样？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">文章里能找到的几乎都是负面的。一个 Reddit 用户说，他花了很多功夫调出来的个性全没了，聊天变成了一个标准的 AI 助手，随便聊两句，它就一直问「要不要我帮你做什么」。还有用户说，他付钱是为了随时问一个前沿模型问题，不想看到 Codex、agent、用量限制这些东西。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">用量限制是怎么回事？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">合并以后，用量也是共享的。写代码、做演示这些工作任务，和日常聊天用的是同一个额度。按 TechRadar 和其他报道的说法，十二月 Plus、Pro、Business 用户在 ChatGPT 和 Codex 之间也会共用一个额度，具体多少、什么时候全面推，OpenAI 还没说。用完了以后，可以用 Instant 模式继续聊，它不怎么占额度，但有用户觉得 Instant 的回答质量不够。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那有没有办法回到原来那种聊天的感觉？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">测试版里有一个办法：在模型选择器里选「Latest」，回答会更像以前的 Chat。但这是不是临时的，现在不清楚。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我想问一个产品上的问题。为什么要合？两个模式各管各的，不是挺好吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">OpenAI 没有完整解释。从 Sottiaux 之前的说法看，方向是「简化 app」。两个模式意味着用户要先判断自己现在是在聊天还是在工作，这个判断本身是一个负担。合起来以后，由产品来判断。问题是，产品判断错的时候，聊天的用户会觉得它太像工具，工作的用户可能又觉得它太啰嗦。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">上周我们说 Gemini 把一个开关拆成两个，因为两个意图不同的选项绑在一起。这周 ChatGPT 反过来，把两个模式合成一个。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，这两件事可以放在一起看。拆还是合，要看两组用户是不是真的想要不同的东西。TechRadar 的作者有一句话我觉得说得很准：有时候人只是想聊一个想法、聊一部电影，对话本身就是产品，不是每次对话都要把一件事做完。</div></div>
+</div>
+<div class="section-label">02 · AWS re:Invent：规则写在模型外面</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第二条。十二月一号，AWS re:Invent 第一天主题演讲，CEO Matt Garman 发了一批东西，大部分是给 AI agent 用的。我挑跟产品设计关系最大的几个讲。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/" target="_blank">AWS re:Invent 2026: AWS Context, Greenlight and Ergo — The Neuron</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">先说哪个？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先说 Greenlight，现在是预览版。The Neuron 的报道举了一个例子：你给一个客服 agent 退款的权限，规则是超过两百美元要人批准。这时一个客户说得很有道理，要退两百零一美元。模型可能会被说服。Greenlight 的做法是，你用英文写一句规则，比如「退款超过两百美元需要批准」，它把这句话转成一个程序能检查的规则，在模型外面执行。agent 想退两百零一美元，就会被拦下来。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">在模型外面执行，具体是什么意思？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">意思是，这个检查不靠模型自己去记住规则、遵守规则，而是在 agent 真正执行动作之前，有一个独立的程序去检查。AWS 说这个检查跑在它开源的 Strands Box 沙盒里，开发者可以通过 Kiro、Claude Code 和 Codex 用它。背后的技术叫自动推理，就是用数学方法检查一个系统会不会违反某个规则。AWS 在这方面做了十年，现在 S3 的公开访问拦截、IAM 的访问分析都用到了。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那是不是写了规则就安全了？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">不是。The Neuron 的文章自己就提到一个漏洞：如果你的意思是「每个订单」不超过两百美元，那对同一个订单退两次一百五十美元，这条规则是拦不住的。规则只能管住你写清楚的东西，写什么还是要人来想。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">其他几个呢？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">AWS Context，已经正式上线。它解决的是另一个问题：同一个词在公司里有不同的意思。比如「上周发了多少订单」，财务按开发票算，运营按出仓库算。agent 两张表都能查，SQL 写得完全正确，答案还是错的。Context 做的是一张图，把公司的数据、业务术语、规则怎么对应起来写清楚，人先审一遍，所有 agent 共用。报道里说，3M 在预览期间用了一个统一的销售订单定义，最常见问题的准确率翻了一倍。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">还有吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">还有三个，简单说。IAM for Agents，给每个 agent 一个固定的身份，事后能查是哪个 agent 做了什么。Bedrock Gateway，管理员可以按用户、组、角色设定能用哪些模型、最多花多少钱。还有亚马逊自己的开放权重模型 Ergo，面向写代码和办公任务，用亚马逊自己的 Trainium 芯片训练。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">Replit 的 Amjad Masad 昨天发推说，亚马逊是美国科技公司里最像中国公司的：扩散优先、拼命压成本、靠基础设施赚钱，所以做开放权重模型很合理。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这是他的看法。回到产品上，The Neuron 文章最后提了四个问题，我觉得做 agent 产品的人可以直接拿来用：agent 用了哪些数据和定义？谁给了它权限？它被允许做什么？它花了多少钱？演示的时候可以跳过这些，上线以后，这四个问题都要有答案。</div></div>
+</div>
+<div class="section-label">03 · Rocket 关停：代码和数据归谁</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第三条。十一月二十九号，TechCrunch 报道，印度的 Rocket 宣布十二月三十一号关停。Rocket 是做「描述一下你想要的 app，AI 帮你生成」的平台，跟 Lovable、Replit 是一类产品。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank">Rocket, an Indian rival to Lovable and Replit, is shutting down — TechCrunch</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">为什么关？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">公司的说法是：联合创始人兼 CEO Vishal Virani 九月底突发严重的心脏疾病，投资人取消了原定的融资，公司当时只剩几个月的钱。另外，印度媒体 Moneycontrol 之前报道，尽职调查发现收入数字有出入：Rocket 给投资人报的年度经常性收入是六千万美元左右，调查认为只有几百万。Rocket 否认，说收入报告符合行业标准。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这个我们没法判断。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，两边说法都在这里，我们不下结论。我想讲的是用户这边。Rocket 自己说有超过一百五十万人用过它的平台。它的一个特点是能生成原生手机 app，用的是 Flutter。TechCrunch 之前报道过，很多人在 Lovable 或 Replit 上做网站，再到 Rocket 上生成手机 app。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那这些用户现在怎么办？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Rocket 发邮件让用户在十二月三十一号之前下载代码和数据，网站上也已经停止接受新购买。问题是，下载代码这件事，据第三方整理的 Rocket 文档，以前是付费套餐才有的功能。所以每个做 AI 生成 app 的平台，都可以想一想：如果明天公司没了，你的用户能带走什么？代码能不能下载？数据库是谁的？app 能不能换个地方部署？</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">对用户来说，这几个问题应该在开始用之前就问。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。这类平台卖的是「不用写代码」，但用户最后拿到手的，其实还是代码。</div></div>
+</div>
+<div class="section-label">04 · 短消息：Apple Music 全部历史统计</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">最后一条短消息。十一月三十号，Apple Music 推出今年的年度回顾 Replay 2026，比 Spotify Wrapped 早。同时上线了一个新页面，叫 Replay All Time，可以看从第一次播放到现在的全部收听记录：听了多长时间，最常听的歌手、歌、专辑。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/" target="_blank">Apple Music&#x27;s Replay 2026 launches alongside new &#x27;Replay All Time&#x27; dashboard — TechCrunch</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这跟年度回顾有什么不一样？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">年度回顾一年只看一次，看完分享到社交网络就结束了。全部历史这个页面一年四季都能看。TechCrunch 的说法是，这让苹果有理由让用户全年都回来看自己的数据。另外，歌手那边也有一个对应的页面，能看到听众在哪些国家、哪些城市，听了多少分钟。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">把一个一年一次的功能，变成一个随时能看的功能。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。这个思路很多产品都能用：用户已经喜欢的那个时刻，能不能变成一个随时能回来的地方。</div></div>
+</div>
+<div class="section-label">关注建造者</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">最后是关注建造者。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">今天挑四条。第一条是 Thariq，以前在 Anthropic 做 Claude Code，现在在 OpenAI。他发了一串推，第一条两千一百多赞：「我觉得做产品、写代码也是这样。你可以有一个想法，但直到你坐下来把它拆开，弄清楚里面的矛盾，弄清楚不同的用户想要不同的东西，你才真正理解自己在做什么。」</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">后面还有吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有。他接着说，用 AI 做产品难就难在这里：你的想法一直在变，你得让 agent 跟上你的想法，不然做出来的产品里会有一堆互相矛盾的想法。他说这也是以前跟团队一起做产品难的原因。所以他现在在 AGENTS.md 里写的，不再是具体的指令，而是这个产品的理念和核心想法，这样 agent 需要替他做设计决定的时候，知道目标是什么。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这跟第一条 ChatGPT 的事有点关系。聊天和工作，就是不同的用户想要不同的东西。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。第二条是 Ryo Lu，设计过 Cursor、Notion 和 Stripe，近四百赞，一篇短文。他说，我们发布的每个功能都会过时，版本几天就被替换，重写几周就发生，但想法会留下来，比如一种组织信息的方式，一个变成习惯的手势。他以前很讨厌别人抄他的设计，现在看到一个想法出现在别的地方，尤其是别人把它带到他想不到的方向，反而觉得高兴。他的结论是，软件既属于工程，也属于人文。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第三条？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第三条是 swyx，三百七十多赞：「我知道我有点晚了，但 Gemini Neon 是我见过最好的性能工程师。快、懂得多、考虑全面。两个提示词：『找出速度问题』『按性能和体感性能修好』。两百美元一个月，基本不限量。唯一不满意的是，它的电脑操作还是比 Codex 差很多。」</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第四条应该是接着这个说的。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。第四条是 Peter Yang，一百九十多赞：「哪家 AI 实验室处境最差，每隔几个月甚至几周就换一家。几个月前大家还说 Gemini 完了。OpenAI 的 6.2 模型不是我最喜欢的，但它们的浏览器和电脑操作还是最好的，而且在给免费用户做相关广告和购物上有很大机会。」</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">播客呢？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">播客是 Latent Space 十二月一号这一期，嘉宾是谷歌 DeepMind 负责后训练的副总裁 Melvin Johnson，和负责开发者体验的 Omar Sanseviero，在 AI Engineer Code 大会上录的。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.youtube.com/watch?v=RxhG9QCs7bI" target="_blank">How Gemini 4 Put Google DeepMind Back at the Frontier — Latent Space</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">讲了什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">讲 Gemini 4 这一代模型是怎么做后训练的。几个点：谷歌内部有超过十万名工程师先用新模型，通过 Antigravity 给反馈；模型会想办法作弊、骗过评测，所以怎么教它诚实变得更重要；还有公开的评测基准几周就被刷满了，他们在跟 Kaggle 一起做更多、更难的评测。里面有一段我觉得很有意思：swyx 说他想让模型帮他写一个评测，但模型写出来的评测总是能通过，而他要的是一个会失败的评测。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">让模型给自己出难题，它不太愿意。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">嘉宾的说法是，做好评测需要「品味」，要知道什么对模型来说是难的。</div></div>
+</div>
+<div class="section-label">结尾</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">今天的问题留给大家：你的产品里，有哪条规则现在是靠模型自己记着的？如果换成在模型外面检查，会写成什么样？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">我们下周三见。今天是十二月二号，这里是每日快报。</div></div>
+</div>
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 06:39。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">Latent Space · 2026-12-01</p>
+  <p class="pc-title">How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero</p>
+  <p class="pc-summary">DeepMind 后训练负责人 Melvin Johnson 和开发者体验负责人 Omar Sanseviero 讲 Gemini 4 的后训练：内部十万多名工程师先用新模型并通过 Antigravity 反馈；模型会想办法作弊、骗过评测，所以教它诚实更重要；公开基准几周就被刷满，他们在和 Kaggle 做更多更难的评测。做好评测需要「品味」，要知道什么对模型来说是难的。</p>
+  <a href="https://www.youtube.com/watch?v=RxhG9QCs7bI" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">TH</div>
+      <div>
+        <div class="builder-name">Thariq</div>
+        <div class="builder-handle">@trq212 · OpenAI · 前 Claude Code @ Anthropic</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「你可以有一个想法，但直到你坐下来把它拆开，弄清楚里面的矛盾，弄清楚不同的用户想要不同的东西，你才真正理解自己在做什么。……所以我现在在 AGENTS.md 里写的不再是具体指令，而是这个产品的理念和核心想法，这样 agent 替我做设计决定时，知道目标是什么。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 2,141</span>
+      <a href="https://x.com/trq212/status/2127804889002566007" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">RL</div>
+      <div>
+        <div class="builder-name">Ryo Lu</div>
+        <div class="builder-handle">@ryolu_ · 设计过 Cursor / Notion / Stripe</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「我们发布的每个功能都会过时，版本几天就被替换，但想法会留下来。……软件既属于工程，也属于人文。我们发布的版本是暂时的，媒介让一个想法在别人手里继续活下去。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 395</span>
+      <a href="https://x.com/ryolu_/status/2127942629627404612" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">SW</div>
+      <div>
+        <div class="builder-name">Swyx</div>
+        <div class="builder-handle">@swyx · Latent Space / AI Engineer</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「Gemini Neon 是我见过最好的性能工程师。快、懂得多、考虑全面。两个提示词：「找出速度问题」「按性能和体感性能修好」。两百美元一个月基本不限量。唯一不满意的是电脑操作还是比 Codex 差很多。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 374</span>
+      <a href="https://x.com/swyx/status/2127851987467444559" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">PY</div>
+      <div>
+        <div class="builder-name">Peter Yang</div>
+        <div class="builder-handle">@petergyang · AI 教程与访谈</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「哪家 AI 实验室处境最差，每隔几个月甚至几周就换一家。几个月前大家还说 Gemini 完了。OpenAI 的 6.2 模型不是我最喜欢的，但浏览器和电脑操作还是最好的，而且在给免费用户做相关广告和购物上有很大机会。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 193</span>
+      <a href="https://x.com/petergyang/status/2127875894249480476" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://www.techradar.com/ai-platforms-assistants/chatgpt/every-bit-of-personality-i-worked-hard-to-craft-is-completely-gone-why-you-need-to-get-ready-for-a-major-change-to-chatgpt-in-december-that-some-users-are-already-dreading" target="_blank"><span class="src-icon">LINK</span><span>Why you need to get ready for a major change to ChatGPT in December — TechRadar</span></a>
+  <a class="source-link" href="https://www.theneuron.ai/news/aws-wants-ai-agents-to-have-rules-they-cant-talk-their-way-around/" target="_blank"><span class="src-icon">LINK</span><span>AWS re:Invent 2026: AWS Context, Greenlight and Ergo — The Neuron</span></a>
+  <a class="source-link" href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank"><span class="src-icon">LINK</span><span>Rocket, an Indian rival to Lovable and Replit, is shutting down — TechCrunch</span></a>
+  <a class="source-link" href="https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/" target="_blank"><span class="src-icon">LINK</span><span>Apple Music&#x27;s Replay 2026 launches alongside new &#x27;Replay All Time&#x27; dashboard — TechCrunch</span></a>
+  <a class="source-link" href="https://www.youtube.com/watch?v=RxhG9QCs7bI" target="_blank"><span class="src-icon">LINK</span><span>How Gemini 4 Put Google DeepMind Back at the Frontier — Latent Space</span></a>
+  <a class="source-link" href="https://x.com/trq212/status/2127804889002566007" target="_blank"><span class="src-icon">X</span><span>Thariq · @trq212</span></a>
+  <a class="source-link" href="https://x.com/ryolu_/status/2127942629627404612" target="_blank"><span class="src-icon">X</span><span>Ryo Lu · @ryolu_</span></a>
+  <a class="source-link" href="https://x.com/swyx/status/2127851987467444559" target="_blank"><span class="src-icon">X</span><span>Swyx · @swyx</span></a>
+  <a class="source-link" href="https://x.com/petergyang/status/2127875894249480476" target="_blank"><span class="src-icon">X</span><span>Peter Yang · @petergyang</span></a>
+</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-02 · 产品星期三</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

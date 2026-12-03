@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-12-03 · Health 星期四">
+<meta property="og:description" content="Larry Cahill 讲男女怎么记住同一件事 · 月经周期、避孕药和记忆 · Attia × Ronald Razmi：AI 为什么进不了诊室">
+<title>Health 星期四 · 记忆、性别和医疗 AI · 2026-12-03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<style id="ep-nav-css">
+#ep-nav-bar{position:fixed;bottom:0;left:0;right:0;background:#0c0c0c;border-top:2px solid #dd1111;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;z-index:200;font-family:'JetBrains Mono',monospace;font-size:11px;padding-bottom:max(10px,env(safe-area-inset-bottom,10px));gap:8px;}
+.epnav-home{color:#f2f0ea;text-decoration:none;letter-spacing:.08em;flex-shrink:0;}
+.epnav-home:hover{color:#dd1111;}
+.epnav-center{display:flex;align-items:center;gap:10px;}
+.epnav-btn{color:#666;text-decoration:none;letter-spacing:.06em;transition:color .15s;flex-shrink:0;}
+.epnav-btn:hover{color:#dd1111;}
+.epnav-btn.off{opacity:.25;pointer-events:none;}
+.epnav-sep{color:#333;flex-shrink:0;}
+.epnav-info{color:#555;font-size:10px;letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:420px){.epnav-info{display:none;}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · Health 星期四</div>
+  <div class="header-title">HEALTH<br><span>DIGEST</span></div>
+  <div class="header-meta">
+    <span>📅 2026-12-03</span>
+    <span>🧭 Health 星期四</span>
+    <span>◇ 记忆、性别和医疗 AI</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="dot">●</span>Larry Cahill × Huberman · 情绪越强，记得越牢</span>
+    <span class="ticker-item"><span class="dot">●</span>β 肾上腺素受体被挡住，情绪记忆的增强就没了</span>
+    <span class="ticker-item"><span class="dot">●</span>倒 U 型：适度激动帮记忆，太多反而伤害</span>
+    <span class="ticker-item"><span class="dot">●</span>越自信 ≠ 越准确：假记忆和视觉盲点</span>
+    <span class="ticker-item"><span class="dot">●</span>男性多用右侧杏仁核，女性多用左侧（平均倾向）</span>
+    <span class="ticker-item"><span class="dot">●</span>月经周期改变皮质醇和记忆的关系</span>
+    <span class="ticker-item"><span class="dot">●</span>阿司匹林一级预防：女性主要降中风，男性主要降心梗</span>
+    <span class="ticker-item"><span class="dot">●</span>Razmi × Attia：技术更好 ≠ 会被用起来</span>
+    <span class="ticker-item"><span class="dot">●</span>医疗 AI「广而浅」，可能先增加几万亿美元成本</span>
+    <span class="ticker-item"><span class="dot">●</span>治愈疾病要几十年，不是几年</span>
+    <span class="ticker-item"><span class="dot">●</span>Larry Cahill × Huberman · 情绪越强，记得越牢</span>
+    <span class="ticker-item"><span class="dot">●</span>β 肾上腺素受体被挡住，情绪记忆的增强就没了</span>
+    <span class="ticker-item"><span class="dot">●</span>倒 U 型：适度激动帮记忆，太多反而伤害</span>
+    <span class="ticker-item"><span class="dot">●</span>越自信 ≠ 越准确：假记忆和视觉盲点</span>
+    <span class="ticker-item"><span class="dot">●</span>男性多用右侧杏仁核，女性多用左侧（平均倾向）</span>
+    <span class="ticker-item"><span class="dot">●</span>月经周期改变皮质醇和记忆的关系</span>
+    <span class="ticker-item"><span class="dot">●</span>阿司匹林一级预防：女性主要降中风，男性主要降心梗</span>
+    <span class="ticker-item"><span class="dot">●</span>Razmi × Attia：技术更好 ≠ 会被用起来</span>
+    <span class="ticker-item"><span class="dot">●</span>医疗 AI「广而浅」，可能先增加几万亿美元成本</span>
+    <span class="ticker-item"><span class="dot">●</span>治愈疾病要几十年，不是几年</span>
+  </div>
+</div>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· Health 星期四 · 记忆、性别和医疗 AI</span>
+  </div>
+  <audio controls src="2026-12-03.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">今日主线 · 同一件事，不同的记法</div>
+    <div class="feature-show-name">MEMORY<br>&amp;<br><span style="color:#dd1111">SEX</span></div>
+    <div class="feature-ep-title">差别不等于高低，<br>忽视差别才会出错</div>
+    <div class="feature-guest">Huberman Lab · The Peter Attia Drive · 2026-11-30 / 12-01</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      Larry Cahill 在 Huberman Lab 讲情绪为什么让记忆更牢、压力激素的「倒 U 型」、假记忆，以及男女在情绪记忆上的差别：杏仁核偏侧、大意与细节、月经周期和激素避孕的影响，还有阿司匹林在男女身上的不同效果。Peter Attia 和心脏科医生 Ronald Razmi 讨论 AI 在医疗里为什么「广而浅」：激励错位、数据分散、成本可能先上升，新药发现要几十年。FoundMyFitness 本周没有新节目。
+    </div>
+    <div class="feature-tags">
+      <span class="tag">情绪记忆</span><span class="tag">杏仁核</span><span class="tag">压力激素</span><span class="tag">假记忆</span><span class="tag">雌激素</span><span class="tag">月经周期</span><span class="tag">激素避孕</span><span class="tag">PTSD</span><span class="tag">阿司匹林</span><span class="tag">医疗 AI</span><span class="tag">领先时间偏倚</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item">
+        <div class="stat-label">Huberman Lab · 11/30</div>
+        <div class="stat-value">Larry Cahill · 情绪与记忆 · 倒 U 型 · 假记忆与盲点 · 杏仁核左右差别 · 大意 vs 细节 · 月经周期与激素避孕 · PTSD 与 β 受体阻滞剂 · 阿司匹林（文字稿为会员内容，本文用公开的简介、目录和引用论文列表）</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">The Peter Attia Drive #417 · 本周</div>
+        <div class="stat-value">Ronald Razmi · 激励错位 · 行政 AI 与支付方军备竞赛 · 广而浅的采用 · 成本可能上升 · AI 新药发现的极限 · 领先时间偏倚 · 健康消费主义</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">FoundMyFitness</div>
+        <div class="stat-value">11/24 以后没有新节目</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="section-label" style="margin-top:40px;">🎙 今日播报 · 大雨 × 小苇</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">健康星期四，早上好。这周有两期新节目，正好一期讲大脑，一期讲医疗系统。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那 Rhonda Patrick 呢？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">FoundMyFitness 从 11 月 24 号以后没有新节目，上周我们已经讲过那几期。所以这周只讲两个。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">先讲哪个？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先讲 Huberman。这周一他请的是加州大学尔湾分校的神经生物学教授 Larry Cahill，题目是男女在记忆上的差别。里面讲到雌激素、月经周期和避孕药，所以后面有一节女性健康聚焦。第二个是 Peter Attia，请了心脏科医生 Ronald Razmi，聊 AI 在医疗里为什么推得这么慢。</div></div>
+  <div class="section-label">一 · Huberman Lab：情绪越强，记得越牢</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Huberman Lab，11 月 30 号，两个小时左右。Larry Cahill 研究的是一个很具体的问题：<strong>为什么带情绪的事，我们记得特别牢。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这个大家都有体会。出过车祸、吵过大架，过很多年都记得。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目引用的第一篇论文是他 1994 年发在《Nature》上的。大意是：情绪事件让身体分泌肾上腺素一类的应激激素，这些激素通过一种叫 β 肾上腺素受体的东西，加强记忆。如果用药物把这个受体挡住，比如普萘洛尔这类降压药，人对情绪故事的记忆增强就没有了。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">所以紧张有助于记东西？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有条件。节目目录里有一节叫「倒 U 型」。适度的激动会帮记忆，太多就反过来伤害记忆。还有一节讲极端压力、创伤和失忆。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那我考前喝咖啡、做点运动，算不算适度激动？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目引用了两篇小研究：<strong>学完之后马上给一点压力，或者给一点肾上腺素，记忆会更好</strong>，而且效果跟学的时候有多激动有关。另外有一节专门讲<strong>冷水和记忆</strong>。不过具体怎么做，节目页面没写，我不替他们下结论。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">节目里还讲了假记忆？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。他提到同校的 Elizabeth Loftus，研究假记忆的。有一节标题是「自信和准确不是一回事」。<strong>你越确信自己记得对，不代表你真的记得对。</strong> 他们还用视觉盲点做例子：大脑会自己把缺的地方补上，你根本感觉不到。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这对目击证人很要命。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目里也讲了他当专家证人的经历。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那男女差别具体是什么？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这是后半段的重点。Cahill 说，过去的神经科学研究大多只用雄性动物，或者把男女数据混在一起算。他 2006 年在《Nature Reviews Neuroscience》写过一篇，题目就叫「为什么性别对神经科学很重要」。他自己的发现是：<strong>记情绪事件的时候，男性主要用右侧的杏仁核，女性主要用左侧的杏仁核。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">左右不同，有什么后果？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目有一节叫「大意和细节」。他的研究提示，<strong>男性更容易记住整件事的大意，女性更容易记住细节。</strong> 这是平均倾向，不是说每个人都这样。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这听起来有点像刻板印象。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">他自己也在节目里讲了公众怎么看这类研究。他的立场是：<strong>差别不等于高低，忽视差别反而会让药对一半人不起作用。</strong> 这就是最后一节讲药物的原因，我们放到女性健康那里讲。</div></div>
+  <div class="source-inline">📎 <a href="https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill" target="_blank">Male and Female Differences in Memory | Dr. Larry Cahill — Huberman Lab, 2026-11-30</a></div>
+<div class="spotlight"><div class="spotlight-label">◈ 女性健康聚焦 · Women's Health Spotlight</div><div class="spotlight-title">月经周期、避孕药和记忆</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这一节单独讲 Cahill 那期里跟女性直接相关的内容。节目页面列了几篇他和同事的论文，我按题目和公开摘要说。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第一个是什么？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text"><strong>月经周期会改变压力激素和记忆的关系。</strong> 2008 年那篇研究发现，皮质醇这种压力激素和长期记忆之间的关系，在月经周期的不同阶段不一样。另一篇 2013 年的研究说，学习时处在周期哪个阶段，会影响女性记住的是大意还是细节。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那做实验的时候不记录周期，数据就会乱。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，这也是他一直在讲的：如果研究不区分性别和周期，很多结果会互相抵消，看起来像「没有效果」。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">避孕药呢？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有两篇。2011 年那篇发现，<strong>用激素避孕的女性，对一个情绪故事的记忆方式和不用的女性不同。</strong> 2012 年那篇发现，激素避孕会改变压力反应和情绪记忆。节目里还提到一篇综述，讨论激素避孕对青春期大脑发育有什么影响。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那吃避孕药的人要担心吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这些研究说的是记忆方式有差别，不是说有伤害。节目页面没有给任何「该不该吃」的建议。如果担心，跟医生谈，别自己停药。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">还有一节讲创伤？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。节目引用了 2002 年哈佛 Roger Pitman 的一个小型试验：<strong>创伤后尽早用普萘洛尔，可能减少后来出现创伤后应激障碍</strong>。还有一篇是 Cahill 实验室 2012 年的研究，看性侵后使用紧急避孕药的女性，后来的创伤后应激症状是不是更少。这些都是初步研究，样本小。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这个题目很沉重。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">是。他提这些，是想说明女性在创伤后的激素状态，可能影响记忆怎么被存下来，治疗也许要考虑这一点。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">最后一节讲阿司匹林？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，这是最好懂的例子。节目引用了 2006 年《JAMA》的一篇按性别分开的荟萃分析：<strong>阿司匹林做一级预防，在女性身上主要降低的是中风风险，在男性身上主要降低的是心梗风险。</strong> 同一个药，男女效果不一样。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">如果研究只看男性，就会以为阿司匹林对中风没用。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">就是这个意思。他在节目最后讲的也是：医学要承认男女差别，才能给所有人有效的治疗。</div></div>
+  <div class="source-inline">📎 <a href="https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill" target="_blank">Male and Female Differences in Memory | Dr. Larry Cahill — Huberman Lab, 2026-11-30</a></div>
+</div>
+  <div class="section-label">三 · The Drive：AI 进不了诊室，问题不在技术</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">The Peter Attia Drive 第 417 期，两小时二十五分钟，嘉宾 Ronald Razmi。他是心脏科医生，后来做数字医疗创业和投资，写过一本书叫《AI Doctor》。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">一个健康节目讲 AI，能讲到我们自己身上吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">能。他的核心观点是：<strong>技术更好，不等于会被用起来。</strong> 医疗里卡住 AI 的是钱怎么付、责任谁担、数据散在各处、系统太老。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">钱怎么付是什么意思？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">比如一个 AI 工具帮医生提前发现问题，省了以后的住院费。但省下的钱不归买这个工具的医院。没人愿意为别人省钱。节目里叫这个「激励错位」。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那现在 AI 在医疗里用得多吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">他说是<strong>「广而浅」</strong>：很多地方在用，但用得不深。小诊所里效果不错的东西，放到大系统里很难复制。用得最多的是行政工作，比如写病历、处理保险。但这里面有个问题，他叫「支付方和医院的军备竞赛」：医院用 AI 多报账，保险公司用 AI 多拒赔。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那最后谁付钱？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目里有一节标题就是：<strong>AI 可能给医疗增加几万亿美元的成本。</strong> 不是省钱，是先花更多钱。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那新药发现呢？大家都说 AI 会大大加快新药研发。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">他比较冷静。他说 AlphaFold 很厉害，但<strong>模拟人体生物学有极限，临床试验还是要一个个做，治愈疾病要几十年，不是几年。</strong> 还有一节讲癌症预测和「领先时间偏倚」。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">领先时间偏倚是什么？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">意思是：你早发现了癌症，看起来病人诊断后活得更久，但可能只是诊断时间提前了，死亡时间没变。所以「早知道」不一定等于「活更久」。这是 Attia 节目里常讲的一个坑。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这对普通人有什么用？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目里有一节讲<strong>健康消费主义</strong>，就是为什么那些门槛很低的健康产品这么吸引人。买一个手环、做一个血检、用一个 AI 问诊，很容易。但容易做到的事，不一定能改变结果。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">所以下次看到「AI 提前十年预测你的癌症」这种广告……</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先问两个问题：知道了以后，能做什么不一样的事？做了以后，结果真的会更好吗？</div></div>
+  <div class="source-inline">📎 <a href="https://podcasts.apple.com/us/podcast/417-ai-in-healthcare-why-adoption-remains-difficult/id1400828889?i=1000804779740" target="_blank">#417 ‒ AI in healthcare | Ronald Razmi, M.D. — The Peter Attia Drive, Apple Podcasts</a></div>
+  <div class="section-label">四 · FoundMyFitness：本周没有更新</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">FoundMyFitness 最新的还是 11 月 24 号的 Aliquot 155，讲怎么练习心理幸福感，上周讲过了。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那这一节就跳过。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">跳过。有新的我们下周补。</div></div>
+  <div class="source-inline">📎 <a href="https://www.foundmyfitness.com/episodes" target="_blank">FoundMyFitness Episodes</a></div>
+  <div class="section-label">五 · 关注建造者</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">建造者这两天在聊 Gemini 4、亚马逊的开源模型，还有 Box 的财报。跟健康直接相关的没有，我挑了三条跟「想法」和「注意力」有关的，正好接上记忆这个话题。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第一条？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Thariq，以前在 Anthropic 做 Claude Code，现在在 OpenAI。他说：<strong>你有一个想法，但在你坐下来把它拆开、搞清楚里面的矛盾之前，你其实不知道它是什么。</strong> 两千多个赞。他还说，现在他写给 AI 代理的说明文件里，不再写具体指令，而是写自己在做的东西背后的理念。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这跟 Cahill 讲的大意和细节有点像。给代理的是大意，细节让它自己补。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第二条，设计过 Cursor、Notion 和 Stripe 的 Ryo Lu。他写了一篇长帖，开头是：<strong>我们做的每个功能都会过时，版本几天就被替换，但想法会留下来。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">记忆也是。细节会忘，留下来的是你对那件事的理解。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第三条，FPV Ventures 的投资人 Nikunj Kothari。他说：<strong>X 上很多大号最后都变成了付费推广。他们一开始靠信号涨粉，后来大部分是噪音。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">健康内容更是这样。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">所以我们每期都尽量给原始来源。</div></div>
+  <div class="source-inline">📎 <a href="https://x.com/trq212/status/2127804889002566007" target="_blank">Thariq on X</a><br>📎 <a href="https://x.com/ryolu_/status/2127942629627404612" target="_blank">Ryo Lu on X</a><br>📎 <a href="https://x.com/nikunj/status/2127810835884208490" target="_blank">Nikunj Kothari on X</a></div>
+  <div class="section-label">六 · 今日健康行动</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">今天的行动：<strong>今天学一样新东西以后，马上起来走五分钟，或者爬两层楼梯。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">为什么？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Cahill 引用的研究说，学完之后适度的身体唤醒，可能帮助记忆巩固。走路爬楼是最安全的一种。不需要冷水，也不需要任何补剂。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">女性听众呢？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">如果你在记录月经周期，可以顺手在旁边记一下这几天的睡眠和注意力，看看有没有规律。不用得出结论，只是多了解自己一点。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">好，今天就到这里。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">健康星期四，我们下周见。</div></div>
+</div>
+
+<div class="insight-box">
+  <div class="insight-label">◈ 今日五条要点</div>
+  <div class="insight-title">MEMORY · HORMONES · ADOPTION</div>
+  <div class="insight-item"><span class="insight-num">01</span><span>情绪事件释放的应激激素通过 β 肾上腺素受体加强记忆；适度激动有帮助，过度压力反而伤害记忆。</span></div>
+  <div class="insight-item"><span class="insight-num">02</span><span>越自信不代表越准确。大脑会自动补全缺失的信息，你感觉不到。</span></div>
+  <div class="insight-item"><span class="insight-num">03</span><span>Cahill 的研究提示：记情绪事件时，男性更多用右侧杏仁核、偏向大意；女性更多用左侧杏仁核、偏向细节。这是平均倾向。</span></div>
+  <div class="insight-item"><span class="insight-num">04</span><span>月经周期和激素避孕会改变压力激素与记忆的关系；阿司匹林一级预防在女性主要降中风，在男性主要降心梗。</span></div>
+  <div class="insight-item"><span class="insight-num">05</span><span>Razmi：医疗 AI 的瓶颈是激励、责任、数据和旧系统，不是技术；「早知道」不一定等于「活更久」。</span></div>
+</div>
+
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 05:08，本期信号来自 13 位建造者的推文，主要在聊 Gemini 4、亚马逊开源模型和 Box 财报；播客源只有一期 Latent Space（Gemini 4），与健康无关，播客卡改用本周 Huberman Lab 最新一期。跟健康直接相关的推文没有，挑了三条跟「想法」和「注意力」有关的。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">Huberman Lab · 2026-11-30</p>
+  <p class="pc-title">Male and Female Differences in Memory | Dr. Larry Cahill</p>
+  <p class="pc-summary">加州大学尔湾分校的 Larry Cahill 讲男女怎么形成和回忆记忆：压力、雌激素、睾酮和激素避孕怎样影响记住什么。他认为医学研究必须区分性别，否则很多药会对一半人不起作用，阿司匹林就是例子。</p>
+  <a href="https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">T</div>
+      <div>
+        <div class="builder-name">Thariq</div>
+        <div class="builder-handle">@trq212 · @OpenAI，前 Claude Code @Anthropic</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「我觉得写代码、做产品也是一样。你可以有一个想法，但在你坐下来把它拆开、弄清楚里面的矛盾、看清不同的人想要不同的东西之前，你其实不知道自己在做什么。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 2141</span>
+      <a href="https://x.com/trq212/status/2127804889002566007" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">RL</div>
+      <div>
+        <div class="builder-name">Ryo Lu</div>
+        <div class="builder-handle">@ryolu_ · 设计过 Cursor、Notion、Stripe</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「我们发布的每个功能都会过时。版本几天就被替换，重写几周就发生，连图标上的名字最后也会变。但想法会留下来。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 395</span>
+      <a href="https://x.com/ryolu_/status/2127942629627404612" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">NK</div>
+      <div>
+        <div class="builder-name">Nikunj Kothari</div>
+        <div class="builder-handle">@nikunj · Partner @fpvventures</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「X 上很多粉丝多的账号，最后都变成了付费推广。他们一开始靠高质量信号涨粉，现在大多是噪音。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 65</span>
+      <a href="https://x.com/nikunj/status/2127810835884208490" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="disclaimer">
+  ⚠️ 本期内容基于各播客公开的节目页面、章节目录和引用论文列表整理，属于科普性质的转述与讨论，<strong>不构成任何医疗建议、诊断或治疗方案</strong>。Huberman Lab 文字稿为会员内容，本文对研究结论的描述来自节目页面列出的论文题目和公开摘要，不是 Cahill 的原话。PTSD 与紧急避孕、普萘洛尔的研究都是小样本初步研究。使用激素避孕或任何药物有疑问，请咨询医生，不要自行停药。The Drive #417 内容来自 Apple Podcasts 上的公开节目简介。
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill" target="_blank"><span class="src-icon">Huberman</span><span>Male and Female Differences in Memory | Dr. Larry Cahill — Huberman Lab, 2026-11-30</span></a>
+  <a class="source-link" href="https://www.nature.com/articles/371702a0" target="_blank"><span class="src-icon">Nature</span><span>Beta-adrenergic activation and memory for emotional events (1994)</span></a>
+  <a class="source-link" href="https://www.nature.com/articles/nrn1909" target="_blank"><span class="src-icon">NRN</span><span>Why sex matters for neuroscience (2006)</span></a>
+  <a class="source-link" href="https://jamanetwork.com/journals/jama/article-abstract/202217" target="_blank"><span class="src-icon">JAMA</span><span>Aspirin for the primary prevention of cardiovascular events in women and men (2006)</span></a>
+  <a class="source-link" href="https://podcasts.apple.com/us/podcast/417-ai-in-healthcare-why-adoption-remains-difficult/id1400828889?i=1000804779740" target="_blank"><span class="src-icon">The Drive</span><span>#417 ‒ AI in healthcare | Ronald Razmi, M.D. — The Peter Attia Drive</span></a>
+  <a class="source-link" href="https://www.foundmyfitness.com/episodes" target="_blank"><span class="src-icon">FMF</span><span>FoundMyFitness Episodes（本周无更新）</span></a>
+  <a class="source-link" href="https://x.com/trq212/status/2127804889002566007" target="_blank"><span class="src-icon">X</span><span>Thariq on X</span></a>
+  <a class="source-link" href="https://x.com/ryolu_/status/2127942629627404612" target="_blank"><span class="src-icon">X</span><span>Ryo Lu on X</span></a>
+  <a class="source-link" href="https://x.com/nikunj/status/2127810835884208490" target="_blank"><span class="src-icon">X</span><span>Nikunj Kothari on X</span></a>
+</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-03 · Health 星期四</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

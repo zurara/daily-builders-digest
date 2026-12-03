@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-03",
+    "dow": 4,
+    "topic": "Health",
+    "format": "新闻快报",
+    "title": "Huberman Lab：情绪越强，记得越牢 · The Drive：AI 进不了诊室，问题不在技术",
+    "html": "episodes/2026-12-03.html",
+    "mp3": "episodes/2026-12-03.mp3",
+    "headlines": [
+      "Huberman Lab：情绪越强，记得越牢",
+      "The Drive：AI 进不了诊室，问题不在技术",
+      "FoundMyFitness：本周没有更新",
+      "今日健康行动"
+    ],
+    "theme": "记忆、性别和医疗 AI"
+  },
+  {
     "date": "2026-12-02",
     "dow": 3,
     "topic": "Product",
@@ -410,16 +426,5 @@
       "苹果在中国用通义千问"
     ],
     "theme": "额度、退出标记和两边都在用的代理"
-  },
-  {
-    "date": "2026-11-01",
-    "dow": 7,
-    "topic": "Podcasts",
-    "format": "新闻快报",
-    "title": "2026-11-01 今日快报",
-    "html": "episodes/2026-11-01.html",
-    "mp3": "episodes/2026-11-01.mp3",
-    "headlines": [],
-    "theme": "智能体越强，企业给每个人的权限越紧"
   }
 ]

@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-04",
+    "dow": 5,
+    "topic": "AI",
+    "format": "新闻快报",
+    "title": "Anthropic 推迟预训练，Dwarkesh 提议「先公开，再自用」 · 黄仁勋在参议院作证",
+    "html": "episodes/2026-12-04.html",
+    "mp3": "episodes/2026-12-04.mp3",
+    "headlines": [
+      "Anthropic 推迟预训练，Dwarkesh 提议「先公开，再自用」",
+      "黄仁勋在参议院作证",
+      "Claude 第一次进客户自己的机房",
+      "代理开放给更多普通用户"
+    ],
+    "theme": "Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放"
+  },
+  {
     "date": "2026-12-03",
     "dow": 4,
     "topic": "Health",
@@ -410,21 +426,5 @@
       "补充两条：家用机器人的保险，自己开工厂的机器人公司"
     ],
     "theme": "机器人要上市，也要上保险"
-  },
-  {
-    "date": "2026-11-02",
-    "dow": 1,
-    "topic": "AI",
-    "format": "新闻快报",
-    "title": "订阅额度：从按次数算，变成按总量算 · robots.txt：一行字拒绝所有 AI 训练",
-    "html": "episodes/2026-11-02.html",
-    "mp3": "episodes/2026-11-02.mp3",
-    "headlines": [
-      "订阅额度：从按次数算，变成按总量算",
-      "robots.txt：一行字拒绝所有 AI 训练",
-      "网络安全：攻击方和防守方都在用 AI",
-      "苹果在中国用通义千问"
-    ],
-    "theme": "额度、退出标记和两边都在用的代理"
   }
 ]

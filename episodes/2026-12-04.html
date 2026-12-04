@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-12-04 · AI 星期五">
+<meta property="og:description" content="Anthropic 推迟预训练与 Dwarkesh「先公开，再自用」提议 · 黄仁勋参议院听证 · Claude 进客户机房 · ChatGPT dots 与 Gemini Tasks 扩大开放">
+<title>AI 星期五 · 2026-12-04 · Daily Builders Digest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<style id="ep-nav-css">
+#ep-nav-bar{position:fixed;bottom:0;left:0;right:0;background:#0c0c0c;border-top:2px solid #dd1111;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;z-index:200;font-family:'JetBrains Mono',monospace;font-size:11px;padding-bottom:max(10px,env(safe-area-inset-bottom,10px));gap:8px;}
+.epnav-home{color:#f2f0ea;text-decoration:none;letter-spacing:.08em;flex-shrink:0;}
+.epnav-home:hover{color:#dd1111;}
+.epnav-center{display:flex;align-items:center;gap:10px;}
+.epnav-btn{color:#666;text-decoration:none;letter-spacing:.06em;transition:color .15s;flex-shrink:0;}
+.epnav-btn:hover{color:#dd1111;}
+.epnav-btn.off{opacity:.25;pointer-events:none;}
+.epnav-sep{color:#333;flex-shrink:0;}
+.epnav-info{color:#555;font-size:10px;letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:420px){.epnav-info{display:none;}}
+</style>
+</head>
+
+<body>
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · AI 星期五</div>
+  <div class="header-title">AI<br><span>DIGEST</span></div>
+  <div class="header-meta">
+    <span>📅 2026-12-04</span>
+    <span>🧭 AI 星期五</span>
+    <span>◇ Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· AI 星期五 · Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放</span>
+  </div>
+  <audio controls src="2026-12-04.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">今日主线 · 最强的模型给谁用</div>
+    <div class="feature-show-name">PUBLIC<br>BEFORE<br><span style="color:#dd1111">INTERNAL?</span></div>
+    <div class="feature-ep-title">Anthropic 把下一代模型的预训练推迟至少六周；<br>Dwarkesh 提议：模型公开部署 90 天后才能用来造下一代</div>
+    <div class="feature-guest">Anthropic · Dwarkesh Patel · Nvidia · AWS · Amazon · OpenAI · Google · 2026-11-30 / 12-03</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      Amodei 宣布预训练推迟到 2027 年 1 月，<strong>100 多名</strong>技术人员转去做对齐和安全。Dwarkesh 主张等待期从<strong>公开发布</strong>开始算。黄仁勋在参议院承认英伟达芯片被走私，但否认 Megaspeed 转运。Claude 第一次可以部署在客户自己的数据中心。ChatGPT dots 开放给 Plus 和欧洲，Gemini Tasks 扩到 <strong>184 个</strong>国家和地区。
+    </div>
+    <div class="feature-tags">
+      <span class="tag">Anthropic</span><span class="tag">Pretraining Delay</span><span class="tag">RSI</span><span class="tag">Dwarkesh</span><span class="tag">Nvidia</span><span class="tag">Export Controls</span><span class="tag">AWS AI Factories</span><span class="tag">Ergo</span><span class="tag">ChatGPT dots</span><span class="tag">Gemini Tasks</span><span class="tag">Octant</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><div class="stat-label">Anthropic · 11/30</div><div class="stat-value">预训练推迟 ≥ 6 周，至 2027 年 1 月</div></div>
+      <div class="stat-item"><div class="stat-label">Dwarkesh · 12/2</div><div class="stat-value">公开部署 ≥ 90 天才能用于造下一代</div></div>
+      <div class="stat-item"><div class="stat-label">Nvidia · 12/3</div><div class="stat-value">参议院银行委员会作证约 3 小时</div></div>
+      <div class="stat-item"><div class="stat-label">OpenAI / Google · 12/2</div><div class="stat-value">dots 开放 Plus 与欧洲 · Gemini 任务 6 → 184</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="section-label" style="margin-top:40px;">🎙 今日播报 · 大雨 × 小苇</div>
+<div class="section-label">开场</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">星期五，AI 日，早上好。这周 AI 圈讨论最多的问题是：最强的模型，该不该先给公众用。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这个问题是谁提起来的？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">起因是 Anthropic 推迟了下一代模型的训练。今天四段。第一，Anthropic 推迟预训练至少六周，Dwarkesh Patel 接着写文章，提议实验室的模型要先公开发布，才能用来做下一代研究。第二，黄仁勋在参议院银行委员会作证。第三，Claude 第一次可以装进客户自己的数据中心。第四，ChatGPT 的 dots 开放给 Plus 用户和欧洲，Gemini Tasks 扩到 184 个国家和地区。最后是建造者动态和一期播客。</div></div>
+</div>
+<div class="section-label">一 · Anthropic 推迟预训练，Dwarkesh 提议「先公开，再自用」</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">11 月 30 日，Anthropic CEO Dario Amodei 发了一篇文章，说下一代前沿模型的预训练推迟至少六周，从 11 月推到 2027 年 1 月。理由是两件事：加强模型权重的安全防护，提高对齐工作的质量。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">是出了什么事故吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">他说不是，是主动推迟的。同时，Anthropic 把一百多名技术人员从预训练、强化学习和推理团队调到对齐、安全和防护团队。他还说，如果 1 月达不到安全和对齐的标准，还会再推。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">六周听起来不长。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Amodei 自己说六周「很可观」，同时他反对完全暂停 AI 研发。有评论指出，这六周的预训练时间等于让给了 OpenAI 和 Google。另外，Amodei 在文章里还提议立法：一个新模型训练出来以后，要等一段时间，才能用它来帮忙开发更强的模型，开始是 60 到 90 天，以后可能更长。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">也就是限制用 AI 造 AI 的速度。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，限制递归自我改进，英文缩写 RSI。12 月 2 日，播客主持人 Dwarkesh Patel 写了一篇回应，题目是「Anthropic 和 OpenAI 应该公开它们的内部模型」。他的修改是：等待期从模型「公开发布」开始算，不是从「训练完成」开始算。他的原话是，任何模型在公开部署给用户至少 90 天之前，都不能用来造它的下一代。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">为什么要加「公开」这个条件？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">他给了几个理由。第一，如果一个模型危险到不能发布，那用它来造下一代就更危险。让模型对公众安全要解决的问题，是让它可以安全造下一代要解决的问题的一部分。第二，内外差距会越拉越大。他引用 Aschenbrenner 那封泄露的信，说全世界 Claude 的用量里，大约三分之一是 Anthropic 自己内部在用，上半年还不到一成。第三，真实使用是对齐的检验。模型越来越会识别测试环境，评估能告诉我们的东西在变少。第四，公众只有看到最强的模型，才会有推动监管的政治意愿。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">他对两家公司有具体要求吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有。他说 Anthropic 已经承诺，新模型训练完要等 14 天，才能用于能力研究。他要求 Anthropic 把这 14 天改成从对外发布开始算，OpenAI 的下一个模型也一样。他也说了限制：不要求一训练完就发布，可以先做好安全分类器和监控，发布的模型也可以拒绝做前沿 ML 研究，免得对手拿去跑自己的 RSI。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">建造者们怎么看？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">反响挺正面。Thariq 说这个主意不错，除了能控制 RSI 的节奏，内部模型比公开模型强，本来就不太公平；但定价和用户分层的问题还要想清楚。Amjad Masad 说，最好的 AI 安全方案是利用行业竞争，而不是对抗竞争，把 RSI 和公开部署绑在一起就是一个例子。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我有个疑问。一家公司真的会为了公平，把领先优势交出去吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">评论区也有人这么说，说这个提议太天真。Axios 11 月底的报道也提到，两家公司内部有人担心未发布的模型太强，不能安全发布，甚至在讨论以后不再公开发布前沿模型。Dwarkesh 的文章是在反对这个方向。现在这只是一篇观点文章，两家公司都没回应。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.siliconreport.com/anthropic-delays-next-model-pretraining-by-six-weeks-to-january" target="_blank">Anthropic delays next model pretraining by six weeks to January — Silicon Report</a></span>
+  <span class="source-inline">📎 来源: <a href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank">Anthropic and OpenAI should release their secret internal models — Dwarkesh Patel</a></span>
+</div>
+<div class="section-label">二 · 黄仁勋在参议院作证</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">12 月 3 日，英伟达 CEO 黄仁勋在参议院银行委员会作证，大约三个小时。这是他和 Alice Huang 的婚外情曝光以后，第一次公开作证。Alice Huang 曾是新加坡公司 Megaspeed 的高管，美国官员说她和中国国家安全部有联系。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">听证会核心问的是什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">英伟达的芯片有没有流到中国。黄仁勋第一次公开承认，他现在相信装着英伟达芯片的电脑在被走私。但他说，他不认为 Megaspeed 在转运芯片。他的解释是供应链很复杂：英伟达把芯片卖给电脑厂商，厂商组装后再卖给数据中心和云服务商。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">参议员信吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">两党都不太信。共和党参议员 Ricketts 说：「你说的话我一个字都不信。」Warren 引用他 2025 年说过的「每颗芯片都数过、都知道去了哪」，说他对公众和投资人撒了谎。黄仁勋说，在当时的语境下，他说的是真话。民主党参议员 Gallego 提醒他，1 月民主党接手的新一届国会会有更多传唤权。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">时间线上有什么问题？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Megaspeed 2024 年被调查，英伟达 2025 年把它列进禁售名单。黄仁勋说他和 Alice 的关系从 2024 年底持续到 2025 年或 2026 年初，时间是重叠的。他还确认，Alice 离开 Megaspeed 后找他谈过来英伟达工作的事，最后没有录用。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">对做 AI 的人有什么影响？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">主要是出口管制会更严。黄仁勋在听证会上还在主张，上一代的技术应该可以在全球竞争。参议员 Britt 说，让对手拿到美国技术是不可接受的。商务部长 Lutnick 12 月 17 日也要来这个委员会。如果你的业务依赖英伟达芯片的海外供货，接下来两周要关注。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony" target="_blank">3 takeaways from Nvidia CEO Jensen Huang&#x27;s Senate testimony — PBS News</a></span>
+</div>
+<div class="section-label">三 · Claude 第一次进客户自己的机房</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这周 AWS re:Invent 期间，AWS 和 Anthropic 宣布，Claude 可以通过 AWS AI Factories 部署在客户自己的数据中心里。Claude 官方账号的说法是：提示词和输出都留在客户的数据中心，基础设施由 AWS 建设和运营。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">之前不行吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">之前 Claude 只能在云上用，这是第一次本地部署。限定在获批的地区。新的 Claude 模型发布后，也会陆续上 AWS 各区域。AWS 说隔离靠的是它的 Nitro 系统，这是 AWS 自己的说法。价格要 AWS 和客户一起做完初步评估才给。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">星期三我们说过亚马逊的 Ergo。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，两件事放在一起看。Ergo 是亚马逊第一个自己做的开放权重模型，12 月 1 日发布，报道说总参数 1.1 万亿，每个 token 激活 550 亿，面向写代码和代理任务，可以下载到自己的机器上跑。亚马逊说它在美国开放权重模型里七项编码测试都排第一，但七项里有三项是亚马逊自己的私有测试；在 DeepSWE 和 Terminal-Bench 4.0 这些公开测试上，月之暗面的 Kimi K3.1 Pro 比它高。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">所以这两件事的共同点是数据不出门。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。银行、医院、政府这些客户，以前卡在「数据不能出去」。现在有两条路：闭源的最强模型搬进你的机房，或者开放权重模型你自己跑。对卖 AI 给大企业的创业公司来说，「我们能在你的环境里部署」会变成基本要求。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://letsdatascience.com/news/aws-and-anthropic-bring-claude-on-premises-through-ai-factor-4d72de51" target="_blank">AWS and Anthropic bring Claude on-premises through AI Factories — Let&#x27;s Data Science</a></span>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank">Amazon releases its first open-weight model, Ergo — TechCrunch</a></span>
+</div>
+<div class="section-label">四 · 代理开放给更多普通用户</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">12 月 2 日，OpenAI 把 dots 开放给 20 美元的 ChatGPT Plus 用户，同时第一次开放给欧洲经济区、英国和瑞士。dots 是 ChatGPT 里一直在后台运行的代理，之前只有 Pro、Business 和 Enterprise 能用。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">有什么新功能吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">一起上线的有 1Password 登录、一个查看代理做了什么的 Activity 页面，还有重新设计的手机应用。Sam Altman 说新设计他更喜欢。负责 Codex 的 Thibault Sottiaux 发推说欧洲和 Plus 用户都有 dots 了，包含在套餐里，这条有将近七千赞。OpenAI 说 Plus 是逐步开放，还有每日工作量上限，目前临时调高了。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">Google 呢？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Google 同一天也有动作。Gemini 应用负责人 Josh Woodward 说，现在 184 个国家和地区可以免费让 Gemini 执行任务，15 天前还只有 6 个。他说靠的是新的 Gemini 模型。欧洲还没开，他说下一步希望开放欧洲。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">15 天从 6 个到 184 个，挺快。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。注意几个细节：打电话给商家、代你下单这些功能，报道说一开始只在美国。所以「能用」和「能用全部功能」不是一回事。Woodward 还说了一句：大多数人还把 AI 当问答机器。两家都在推同一件事，让普通用户习惯把任务交给代理。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我关心的是，代理能登录我的账号、能付款，出错了谁负责？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这是关键问题。OpenAI 这次同时加了 Activity 页面，就是让你能查代理做过什么。我的建议是，刚开始用的时候，先给它不涉及付款的任务，定期看它的活动记录。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://betanews.com/article/chatgpt-dots-plus-europe-wallet/" target="_blank">OpenAI brings ChatGPT dots to Plus and Europe with logins and checkout — BetaNews</a></span>
+  <span class="source-inline">📎 来源: <a href="https://x.com/joshwoodward/status/2128229982975689048" target="_blank">Josh Woodward on X</a></span>
+</div>
+<div class="section-label">五 · 关注建造者</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">建造者那边，这几天说了什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先说播客。Latent Space 这期请的是 Octant Bio 的联合创始人兼 CEO Sri Kosuri。他的观点很有意思：药物研发做得差，不是因为人笨，是因为我们手上的生物模型不好。生物可能比人的思维更复杂，所以 LLM 可能会先学会科学方法，因为科学方法就是写下来的人类思维，然后才学会生物本身。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">也就是说，AI 做科学，先会做实验设计，后懂生命？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">他是这个意思。推文这边挑四条。第一条，Thibault Sottiaux，将近七千赞，就是 dots 开放给欧洲和 Plus。第二条，Claude 官方账号，五千赞，Claude 可以在客户自己的数据中心运行。第三条，Josh Woodward，近五百赞，Gemini 任务扩到 184 个国家和地区。第四条，Thariq，近八百赞，支持 Dwarkesh 的提议。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">Garry Tan 好像也说了一句。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，他说的是：未来大家用的可能还是 Codex 这类编码工具，但背后是公众用不到、领先好几代的前沿模型。这正是 Dwarkesh 担心的局面。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.youtube.com/watch?v=lOqm7UGEbwo" target="_blank">Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant · Latent Space</a></span>
+</div>
+<div class="section-label">结尾</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">今天你最想让听众记住哪一点？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第一段。实验室最强的模型可能越来越多地只在内部使用。这周第一次有人提出具体规则：先公开，再自用。值得看 Anthropic 和 OpenAI 会不会回应。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那普通用户今天能做什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">如果你开始用 dots 或者 Gemini 任务，先给它不涉及付款的任务，看看活动记录。明天是周六，书籍介绍，明天见。</div></div>
+</div>
+
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 05:08。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">Latent Space · 2026-12-03</p>
+  <p class="pc-title">Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant</p>
+  <p class="pc-summary">Octant Bio 联合创始人兼 CEO Sri Kosuri 认为，药物研发做得差，不是因为人笨，而是因为生物模型不好；「培养皿里的抑郁症」并不存在，很多疾病是在细胞、器官乃至整个身体层面涌现的。他的判断是，生物可能比人的思维更复杂，所以 LLM 也许会先掌握科学方法（写下来的人类思维），再理解生物本身。</p>
+  <a href="https://www.youtube.com/watch?v=lOqm7UGEbwo" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">TS</div>
+      <div>
+        <div class="builder-name">Thibault Sottiaux</div>
+        <div class="builder-handle">@thsottiaux · Codex @OpenAI</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「欧盟，你们有 dots 了。Plus 用户，你们也有 dots 了（而且包含在套餐里）。给它点难事做做（或者不给也行）。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 6,852</span>
+      <a href="https://x.com/thsottiaux/status/2128180097371021400" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">CL</div>
+      <div>
+        <div class="builder-name">Claude</div>
+        <div class="builder-handle">@claudeai · Anthropic</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「Claude 现在可以通过 AWS AI Factories 在获批地区本地部署。机构可以在自己的数据中心运行 Claude，提示词和输出都留在自己的数据中心，基础设施由 AWS 建设和运营。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 5,000</span>
+      <a href="https://x.com/claudeai/status/2128280613883162826" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">TQ</div>
+      <div>
+        <div class="builder-name">Thariq</div>
+        <div class="builder-handle">@trq212 · 前 Claude Code @AnthropicAI，现 @OpenAI</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「这个主意不错。除了能控制 RSI 的节奏，内部模型比公开模型更强，一直让我觉得违背公平和富足的精神。不过定价和用户分层还有一些难题要解决。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 785</span>
+      <a href="https://x.com/trq212/status/2128294166715380114" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">JW</div>
+      <div>
+        <div class="builder-name">Josh Woodward</div>
+        <div class="builder-handle">@joshwoodward · Google Labs &amp; Gemini 应用</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「Gemini 新功能：现在又有 184 个国家和地区可以免费给 Gemini 布置任务了。有了新的 Gemini 模型，我们在过去 15 天里从 6 个国家和地区扩到了 184 个。大多数人还把 AI 当问答机器。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 482</span>
+      <a href="https://x.com/joshwoodward/status/2128229982975689048" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://www.siliconreport.com/anthropic-delays-next-model-pretraining-by-six-weeks-to-january" target="_blank"><span class="src-icon">LINK</span><span>Anthropic delays next model pretraining by six weeks to January — Silicon Report</span></a>
+  <a class="source-link" href="https://www.dwarkesh.com/p/no-internal-external-gap" target="_blank"><span class="src-icon">LINK</span><span>Anthropic and OpenAI should release their secret internal models — Dwarkesh Patel</span></a>
+  <a class="source-link" href="https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony" target="_blank"><span class="src-icon">LINK</span><span>3 takeaways from Nvidia CEO Jensen Huang&#x27;s Senate testimony — PBS News</span></a>
+  <a class="source-link" href="https://letsdatascience.com/news/aws-and-anthropic-bring-claude-on-premises-through-ai-factor-4d72de51" target="_blank"><span class="src-icon">LINK</span><span>AWS and Anthropic bring Claude on-premises through AI Factories — Let&#x27;s Data Science</span></a>
+  <a class="source-link" href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank"><span class="src-icon">LINK</span><span>Amazon releases its first open-weight model, Ergo — TechCrunch</span></a>
+  <a class="source-link" href="https://betanews.com/article/chatgpt-dots-plus-europe-wallet/" target="_blank"><span class="src-icon">LINK</span><span>OpenAI brings ChatGPT dots to Plus and Europe with logins and checkout — BetaNews</span></a>
+  <a class="source-link" href="https://x.com/joshwoodward/status/2128229982975689048" target="_blank"><span class="src-icon">LINK</span><span>Josh Woodward on X</span></a>
+  <a class="source-link" href="https://www.youtube.com/watch?v=lOqm7UGEbwo" target="_blank"><span class="src-icon">LINK</span><span>Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant · Latent Space</span></a>
+  <a class="source-link" href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony" target="_blank"><span class="src-icon">LINK</span><span>Four takeaways from Nvidia CEO Jensen Huang’s Senate testimony — NPR</span></a>
+  <a class="source-link" href="https://dudarik.com/en/blog/anthropic-and-openai-should-release-their-secret-internal-models/" target="_blank"><span class="src-icon">LINK</span><span>Dwarkesh Patel Proposes a Public-Deployment Rule for AI Labs&#x27; Internal Models — dudarik.com（摘要）</span></a>
+  <a class="source-link" href="https://www.techrepublic.com/article/news-google-gemini-tasks-free-six-countries/" target="_blank"><span class="src-icon">LINK</span><span>Google Makes Gemini Tasks Free in 6 Countries — TechRepublic</span></a>
+  <a class="source-link" href="https://x.com/thsottiaux/status/2128180097371021400" target="_blank"><span class="src-icon">X</span><span>Thibault Sottiaux · @thsottiaux</span></a>
+  <a class="source-link" href="https://x.com/claudeai/status/2128280613883162826" target="_blank"><span class="src-icon">X</span><span>Claude · @claudeai</span></a>
+  <a class="source-link" href="https://x.com/trq212/status/2128294166715380114" target="_blank"><span class="src-icon">X</span><span>Thariq · @trq212</span></a>
+  <a class="source-link" href="https://x.com/joshwoodward/status/2128229982975689048" target="_blank"><span class="src-icon">X</span><span>Josh Woodward · @joshwoodward</span></a>
+  <a class="source-link" href="https://x.com/amasad/status/2128279527873028432" target="_blank"><span class="src-icon">X</span><span>Amjad Masad · @amasad</span></a>
+  <a class="source-link" href="https://x.com/garrytan/status/2128295393352200618" target="_blank"><span class="src-icon">X</span><span>Garry Tan · @garrytan</span></a>
+  <a class="source-link" href="https://x.com/sama/status/2128248766792618217" target="_blank"><span class="src-icon">X</span><span>Sam Altman · @sama</span></a>
+</div>
+
+<div class="disclaimer">Anthropic 推迟预训练的细节来自多家二手报道对 Amodei 文章的转述；「暂停新前沿模型的普遍发布」一说本期未采用，因未见一手来源。Dwarkesh 提议的内容依据 dudarik.com 的摘要，原文链接已列出但本期未能直接读取；「Claude 用量三分之一为 Anthropic 内部使用」引自泄露的 Situational Awareness 信，未经核实。Claude 本地部署是否已全面可用，各家报道说法不一。Ergo 的基准成绩为亚马逊自报。Gemini 任务扩到 184 个国家和地区的说法来自 Josh Woodward 的推文，本期没有找到 Google 官方公告或媒体报道佐证；此前报道为 6 个国家。</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-04 · AI 星期五</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

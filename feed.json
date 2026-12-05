@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-05",
+    "dow": 6,
+    "topic": "Books",
+    "format": "新闻快报",
+    "title": "2026-12-05 今日快报",
+    "html": "episodes/2026-12-05.html",
+    "mp3": "episodes/2026-12-05.mp3",
+    "headlines": [],
+    "theme": "The Co-Creation"
+  },
+  {
     "date": "2026-12-04",
     "dow": 5,
     "topic": "AI",
@@ -410,21 +421,5 @@
       "App Store：AI 伴侣 app 要申报，最低 18+"
     ],
     "theme": "默认值是谁定的"
-  },
-  {
-    "date": "2026-11-03",
-    "dow": 2,
-    "topic": "Robotics",
-    "format": "新闻快报",
-    "title": "Agility 的 SPAC 投票通过，筹到的钱比计划少 · 北美机器人订单第三季度涨了四分之一",
-    "html": "episodes/2026-11-03.html",
-    "mp3": "episodes/2026-11-03.mp3",
-    "headlines": [
-      "Agility 的 SPAC 投票通过，筹到的钱比计划少",
-      "北美机器人订单第三季度涨了四分之一",
-      "Meta 和傅利叶造了一台家用人形机器人",
-      "补充两条：家用机器人的保险，自己开工厂的机器人公司"
-    ],
-    "theme": "机器人要上市，也要上保险"
   }
 ]

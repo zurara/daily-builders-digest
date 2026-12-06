@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-11-29 · 周日播客精选">
+<meta property="og:description" content="Latent Space × G2i CEO Gabe Greenberg · AI 训练数据这门生意 · 题太难变评测，太简单没用">
+<title>周日播客精选 · 2026-12-06 · Anthropic 押注的 AI 服务公司</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<body>
+
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · 周日播客精选</div>
+  <div class="header-title">CODE IS CHEAP<br><span>THE MODEL IS THE PLATFORM</span></div>
+  <div class="header-meta">
+    <span>📅 2026-12-06</span>
+    <span>🎙 周日播客精选</span>
+    <span>◇ Anthropic 押注的 AI 服务公司</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="ticker-wrap">
+  <div class="ticker-track"><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Ode（Eddie Siegel / Hugh Wimberly）· 2026-12-04</span><span class="ticker-item"><span class="dot">●</span>Ode：$1.5B 融资，Anthropic + 黑石 + H&amp;F</span><span class="ticker-item"><span class="dot">●</span>没有传统销售团队，年增长约 6 倍</span><span class="ticker-item"><span class="dot">●</span>两个工程师 + 兼职 PM，靠 Claude Code</span><span class="ticker-item"><span class="dot">●</span>$1 → 8¢ 一份文档，客户不愿按结果付费</span><span class="ticker-item"><span class="dot">●</span>按工时收费：工时减半，就要两倍项目</span><span class="ticker-item"><span class="dot">●</span>模型就是平台</span><span class="ticker-item"><span class="dot">●</span>No Priors × Lumaril：粮仓吞吐量 +20%，按产量收费</span><span class="ticker-item"><span class="dot">●</span>建造者热议：后量子加密</span><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Ode（Eddie Siegel / Hugh Wimberly）· 2026-12-04</span><span class="ticker-item"><span class="dot">●</span>Ode：$1.5B 融资，Anthropic + 黑石 + H&amp;F</span><span class="ticker-item"><span class="dot">●</span>没有传统销售团队，年增长约 6 倍</span><span class="ticker-item"><span class="dot">●</span>两个工程师 + 兼职 PM，靠 Claude Code</span><span class="ticker-item"><span class="dot">●</span>$1 → 8¢ 一份文档，客户不愿按结果付费</span><span class="ticker-item"><span class="dot">●</span>按工时收费：工时减半，就要两倍项目</span><span class="ticker-item"><span class="dot">●</span>模型就是平台</span><span class="ticker-item"><span class="dot">●</span>No Priors × Lumaril：粮仓吞吐量 +20%，按产量收费</span><span class="ticker-item"><span class="dot">●</span>建造者热议：后量子加密</span></div>
+</div>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· 周日播客精选 · Anthropic 押注的 AI 服务公司</span>
+  </div>
+  <audio controls src="2026-12-06.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">本周主推 · Latent Space</div>
+    <div class="feature-show-name">LATENT SPACE<br><span style="color:#dd1111">× ODE</span></div>
+    <div class="feature-ep-title">Inside Ode with Anthropic's<br>$1.5B AI Services Bet</div>
+    <div class="feature-guest">Eddie Siegel（CTO）· Hugh Wimberly（Staff Engineer）· 2026-12-04</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      Ode 是 Anthropic、黑石和 Hellman &amp; Friedman 投资 15 亿美元组建的 AI 服务公司。两位嘉宾讲：<strong>没有销售团队怎么拿客户</strong>、为什么两个工程师就能做一个项目、按结果收费为什么难谈，以及他们为什么不做自己的平台——<strong>模型就是平台</strong>。
+    </div>
+    <div class="feature-tags">
+      <span class="tag">AI 服务</span>
+      <span class="tag">驻场工程师</span>
+      <span class="tag">按结果收费</span>
+      <span class="tag">Claude Code</span>
+      <span class="tag">代码现代化</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><span class="stat-label">总融资</span><span class="stat-value">$1.5B</span></div>
+      <div class="stat-item"><span class="stat-label">年增长</span><span class="stat-value">约 6 倍</span></div>
+      <div class="stat-item"><span class="stat-label">典型项目团队</span><span class="stat-value">2 工程师 + 兼职 PM</span></div>
+      <div class="stat-item"><span class="stat-label">文档处理成本</span><span class="stat-value">$1 → 约 8¢</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="insight-box">
+  <div class="insight-label">◈ 本周几集的共同点</div>
+  <div class="insight-title">代码便宜了，钱怎么收？</div>
+  <div class="insight-item"><span class="insight-num">01</span><span><strong>按工时收费受压最大。</strong>Eddie：Claude Code 把工时砍半，按小时收费的公司就需要两倍项目。</span></div>
+  <div class="insight-item"><span class="insight-num">02</span><span><strong>按结果收费难谈。</strong>Ode 的 8 美分文档提案被拒；Lumaril 则按产量收费。</span></div>
+  <div class="insight-item"><span class="insight-num">03</span><span><strong>框架很快过时。</strong>Ode 抽出的语音智能体框架六个月就过时——所以模型就是平台。</span></div>
+  <div class="insight-item"><span class="insight-num">04</span><span><strong>收入要看到账。</strong>Nikunj Kothari：有的公司上月到账只有年化收入的五十分之一。</span></div>
+</div>
+
+<div class="script-container">
+<p class="section-label">◈ 本周主推：《Latent Space》× Ode——Anthropic 押注十五亿美元的 AI 服务公司</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">周日好，欢迎回到每日快报的播客时间。这周主推是《Latent Space》十二月四号上线的一集，题目是 Inside Ode with Anthropic's $1.5B AI Services Bet。嘉宾是 Ode 的联合创始人兼 CTO Eddie Siegel，和资深工程师 Hugh Wimberly。</p></div>
+<p class="source-inline">📎 来源: <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank">Inside Ode with Anthropic&#x27;s $1.5B AI Services Bet · Latent Space</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">Ode 是什么公司？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">一家帮大企业落地 AI 的服务公司。今年七月成立，总融资十五亿美元，投资方有 Anthropic、黑石和 Hellman &amp; Friedman。它的前身叫 Fractional AI，Eddie 和 CEO Chris Taylor 低调做了两年半。今年五月，Anthropic 选中这个团队，围绕它组建新的服务公司。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.businesswire.com/news/home/20260715205134/en/Anthropic-Blackstone-and-Hellman-Friedman-Introduce-Ode-with-Anthropic-an-Enterprise-AI-Services-Firm" target="_blank">Anthropic, Blackstone, and Hellman &amp; Friedman Introduce Ode with Anthropic · Business Wire</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">上周 Aaron Levie 刚说过，现在服务和驻场工程师的机会很大。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，这集正好接上。Eddie 说他想做一家<strong>万亿美元规模的服务公司</strong>。</p></div>
+<p class="section-label">◈ 为什么做服务，而不是做产品</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们一开始就想做服务吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">没有。他们在几个产品想法之间来回换。做跨行业的产品，他们觉得实验室迟早会自己做；只做一个行业，又要跟在这个行业干了几十年、有几千个员工、认识所有客户的公司竞争。</p><p class="script-text" style="margin-top:10px">第三位联合创始人 Travis May，Datavant 的创始人，给了另一个角度：医疗行业最大的 AI 机会在大型保险公司和医院系统内部。这些公司自己建不起一流的应用 AI 团队，Fractional 就去当这个团队。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">Eddie 自己愿意做服务？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说一开始听到要做服务公司，他是叹气的。让他改主意的是：就算模型很好，企业内部还有大量工程工作要有人做。</p></div>
+<p class="section-label">◈ 没有销售团队</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们怎么拿客户？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他们原本跟私募圈没有关系。第一个私募背景的客户，有个项目是那家公司 CEO 很看重的。做得好，客户在董事会上提了，投资方就打电话来问：能不能给我们投的其他公司也做一样的事。一个项目带出下一个项目。<strong>到现在 Ode 还没有传统的销售团队。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那他们跟传统咨询公司有什么不同？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">传统公司倾向于只做合同里写的。Ode 让工程师做客户真正需要的事，中途变了也照做。比如客户的安全负责人不让用真实数据，他们就尽量做好合成数据，接着干，不延长合同。做到一半发现有件事对客户利润影响更大，就去做那件。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">节目里还有一个细节挺意外。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。Ode 接手过一个项目，之前那家服务公司有三十多个人在做。到交源代码的时候，对方发来的是<strong>一个 Word 文档</strong>。</p></div>
+<p class="section-label">◈ 为什么要跟实验室合作</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们本来就盈利，为什么要跟 Anthropic 绑在一起？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Eddie 说独立做下去很有吸引力，Fractional 已经是个好生意。但他想做万亿美元的公司，觉得有实验室做伙伴成功的机会大得多。</p><p class="script-text" style="margin-top:10px">Hugh 补了一个判断：<strong>Anthropic 的 token 产生的价值，它自己只拿到很小一部分。</strong>按他的估计，现有的活够 Ode 现在这个团队做一百年。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">跟 Anthropic 绑定，客户还信他们推荐工具时是中立的吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这正是他们说要保持独立的原因。客户靠 Ode 告诉他们哪些模型和工具已经能用。他们的工程师什么都试，但大多数人最后还是回到 Claude Code。这是嘉宾自己的说法，听的时候可以记住他们的立场。</p></div>
+<p class="section-label">◈ 不是 Palantir 那种驻场工程师</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们的工程师叫 FDE 吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他们内部一般叫 "AI 工程师"。Jesse Zhang 写过一句话，说驻场工程师的工作是"吃下痛苦，产出产品"。Eddie 说这是很 Palantir 的看法。他的说法是：客户找来的都是自己解决不了的问题，卡住是正常的；项目难受过后，团队一起复盘下次怎么做。<strong>受苦本身不是工作。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们招什么人？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">有深厚工程经验的通才。<strong>大约一半以前创过业，八成左右有十年以上经验，几乎没人来自服务行业。</strong>Eddie 说大型咨询公司出来的人通常不合适。Hugh 是第五个工程师，两年里做了七个项目、六个客户。</p></div>
+<p class="section-label">◈ 四个人，十亿美元</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">一个项目多少人？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">很长时间里是<strong>两个工程师，加一个兼职的驻场产品经理</strong>。Eddie 说，是 Claude Code 让这么小的团队可行。客户来的时候很少带需求文档，只有一个大概的想法。弄清楚要做什么，可能两个电话，也可能三个月的付费工作。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">项目变大以后团队也变大吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他想保持小团队。他认为会走到一个点：<strong>四个人在几个月里创造十亿美元的价值。</strong>难的是新人上手。Ode 一年大约增长六倍，差不多是老工程师带新人的速度上限。他们还用 AI 跟进项目，提示风险，发现团队偏离了做法。</p></div>
+<p class="section-label">◈ 八美分一份文档</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">怎么收费？按结果收吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">客户常要求部分费用跟结果挂钩。Ode 愿意，前提是也能分到收益。有个客户处理一份文档大约花一美元，Ode 估计能降到八美分左右。他们提议：固定费用，加上每份文档低于二十美分那部分省下的钱。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">客户答应了吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">没有。客户相信 Ode 能做到这个数，所以想把省下的钱留给自己。</p><p class="script-text" style="margin-top:10px">按结果收费还有几个实际问题：要先做半年才能衡量结果，那就是半年没收入；客户的人不怎么用，数字就难看；还有做到一半发现指标选错了。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那按小时收费的公司呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Eddie 觉得它们问题更大。<strong>如果 Claude Code 把一个项目的工时砍掉一半，它们就需要两倍的项目，才能收到以前一样多的钱。</strong></p></div>
+<p class="section-label">◈ 模型就是平台</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">代码都归客户，Ode 自己留下什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Hugh 说：<strong>代码现在很便宜，工程师把学到的东西带到下一个项目。</strong>他们曾经从一个客户项目里抽出一个语音智能体框架，用在别的客户身上，还拿来做内部面试。六个月后它就过时了。如果那是一家创业公司的产品，就麻烦了。对 Ode 来说，它已经值回了：客户一直在要的东西，他们领先了六个月。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">所以他们不做自己的平台。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，他们的说法是<strong>模型就是平台</strong>。还有一个转变：早期他们建议客户给模型尽量少的自由，搭的流水线大部分步骤是固定的。后来测了一个能自己选工具的智能体，结果比他们手搭的所有流水线都好。他们现在就按这个方式做。</p></div>
+<p class="section-label">◈ 没见过成功，也要接</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们会拒绝客户吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">经常。高管想要一个 MCP 服务器，或者想把一百年的产品塞进一个聊天窗口。CIO 说要先把所有数据放到一个地方。Eddie 觉得有时候对，但很多时候是拖着不做的理由。如果团队判断一年内 Claude Desktop 加几个 MCP 服务器就能做到，他们就不会为这个做整套产品。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那代码现代化呢？把老系统用 AI 重写。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Eddie 说他<strong>从没见过一个 AI 代码现代化项目成功过</strong>。很多时候真正的问题是两个系统怎么配合，这要业务负责人来定。还有高管周末用 Claude Code 重写了一个东西，看着对，一用就不行。</p><p class="script-text" style="margin-top:10px">但他们马上要接第一个这样的项目，因为客户说服了他们：<strong>这个问题每年值三十亿美元。</strong>双方约定了几个节点，到时候一起决定是否继续。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这集对建造者意味着什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">我的理解有三点。第一，代码便宜以后，按工时收费的生意最先受压，按结果收费又很难谈，这个定价问题还没解决。第二，他们说的"模型就是平台"，对做中间层工具的人是个提醒：你的框架可能六个月就过时。第三，难点从写代码转到了弄清楚要做什么，以及新人怎么上手。</p></div>
+<p class="section-label">◈ 本周其他几集</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周还有哪些？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">第一集，《No Priors》十二月三号左右上线，Elad Gil 对话 Lumaril 的两位创始人 Mark Elliot 和 Ben Duffield，两人以前参与做了 Palantir Foundry。Lumaril 接入工厂已有的传感器、摄像头和 ERP，用强化学习模型先学最好的操作员，再超过他们。节目里说，一个粮仓在没加新设备的情况下，吞吐量提高了大约两成。他们也是<strong>按产量收费，不卖软件</strong>。这跟 Ode 讲的按结果收费放在一起听，很有意思。他们还提到一个问题：资深操作员要退休了，经验怎么传下去。</p></div>
+<p class="source-inline">📎 来源: <a href="https://podcasts.apple.com/us/podcast/why-agi-misses-the-real-manufacturing-problem-with/id1668002688?i=1000805454957" target="_blank">Why AGI Misses the Real Manufacturing Problem · No Priors</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">第二集？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">《Lenny's Podcast》十一月底一集，Simon Willison 第二次上节目，题目是"编程已经解决了，现在做什么"。节目页列的话题有：他说过去一年工程师这份工作的变化比他前二十七年加起来还大；他回顾去年的预测和对 2027 年的预测；还有他现在觉得 prompt injection 可能已经被解决了，这是他以前认为不可能的。这集我们还没完整听，只按节目页介绍。</p></div>
+<p class="source-inline">📎 来源: <a href="https://podcasts.apple.com/us/podcast/coding-is-solved-now-what-do-we-do-simon-willison/id1627920305?i=1000804677225" target="_blank">Coding is solved—now what do we do? | Simon Willison · Lenny&#x27;s Podcast</a></p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">另外，Latent Space 这周还发了一集讲 Grok Bot 的，后面建造者部分会提到。</p></div>
+<p class="section-label">◈ 关注建造者</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">建造者这边呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这周最集中的话题是<strong>后量子加密</strong>。Vercel 的 CEO <strong>Guillermo Rauch</strong> 写了一份指南，讲这次"加密末日"对网页、数据、登录认证和加密货币分别有什么影响，还开源了一个工具，检查网站的后量子准备情况。一千六百多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/rauchg/status/2128588951602811012" target="_blank">Guillermo Rauch on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">其他人也在说？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。Box 的 <strong>Aaron Levie</strong> 说，每家企业都该假设这件事马上会变得很重要，现在就该迁移到后量子。Replit 的 <strong>Amjad Masad</strong> 说，Replit 托管的应用现在默认带后量子加密。推文里没写具体是什么事触发的，我们这里不猜。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/levie/status/2128393047834816869" target="_blank">Aaron Levie on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">还有什么跟主推那集有关的？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">FPV Ventures 的 <strong>Nikunj Kothari</strong> 说他经常遇到这种对话：创始人说年化收入是几百万甚至几千万，他问上个月实际到账多少，创始人想了想，报的数大概只有年化收入的五十分之一。三百五十多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/nikunj/status/2128534336895111609" target="_blank">Nikunj Kothari on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">跟 Ode 那个客户不愿意按结果付钱，是同一类问题：钱到底什么时候真的进账。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">还有 <strong>Amjad Masad</strong> 另一条：Replit 的用户开始让 Agent 做<strong>为期一周的项目</strong>，效果很好。他说 AI 现在像真正的队友。这跟 Ode 两个工程师加 Claude Code 做一个项目，是一个方向。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/amasad/status/2128602747851116555" target="_blank">Amjad Masad on X</a></p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">最后，Latent Space 的 <strong>swyx</strong> 发了 Grok Bot 1.0 的深度节目预告：一个工程师让她的 bot 在 Slack 里去找同事的 bot，弄清楚要改什么，再带一个 PR 回来。节目讲的是团队里每个人都有一个 bot 以后会怎样。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/swyx/status/2128724609763877013" target="_blank">Swyx on X</a></p>
+<p class="section-label">◈ 结尾</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这周如果只听一集，就听 Latent Space 的 Ode 这集。重点听三段：八美分一份文档那段定价讨论；"模型就是平台"那段；还有没见过代码现代化成功、但还是要接的那段。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周你打算听哪一集？我们下周见。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">关注建造者，不要关注 influencer。下周见。</p></div>
+</div>
+
+<div class="script-container">
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 05:08。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">Latent Space · 2026-12-04</p>
+  <p class="pc-title">Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly</p>
+  <p class="pc-summary">Ode 的 CTO 和资深工程师讲 AI 服务公司怎么做：没有传统销售团队，靠项目口碑在私募圈传开；典型团队是两个工程师加一个兼职产品经理，靠 Claude Code 撑起来；按结果收费常常谈不拢，而按工时收费的公司在代码变便宜后压力更大。他们不做自己的平台，认为模型就是平台。</p>
+  <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">GR</div>
+      <div>
+        <div class="builder-name">Guillermo Rauch</div>
+        <div class="builder-handle">@rauchg · CEO @Vercel</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「我写了一份指南，讲怎么度过这次加密「末日」，以及它对 ① 网页 ② 数据 ③ 登录认证 ④ 加密货币的实际影响。还开源了一个工具，检查你的网站后量子准备情况。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 1,602</span>
+      <a href="https://x.com/rauchg/status/2128588951602811012" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">NK</div>
+      <div>
+        <div class="builder-name">Nikunj Kothari</div>
+        <div class="builder-handle">@nikunj · Partner @FPV Ventures</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「这种事太常见了。创始人：我们年化收入 x 百万（或 xx 百万）。我：很棒。上个月实际到账多少？我想分清合同额和实际在跑的。创始人：得查一下，不过印象里……报出的数大约是年化收入的五十分之一。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 351</span>
+      <a href="https://x.com/nikunj/status/2128534336895111609" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">AL</div>
+      <div>
+        <div class="builder-name">Aaron Levie</div>
+        <div class="builder-handle">@levie · CEO @Box</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「每家企业都应该假设这件事马上会变得非常重要。是时候迁移到后量子了。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 208</span>
+      <a href="https://x.com/levie/status/2128393047834816869" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">AM</div>
+      <div>
+        <div class="builder-name">Amjad Masad</div>
+        <div class="builder-handle">@amasad · CEO @Replit</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「Replit 的用户开始让 Agent 做为期一周的项目，效果很好。AI 现在感觉像真正的队友。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 164</span>
+      <a href="https://x.com/amasad/status/2128602747851116555" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank"><span class="src-icon">Link</span><span>Inside Ode with Anthropic&#x27;s $1.5B AI Services Bet · Latent Space</span></a>
+  <a class="source-link" href="https://www.businesswire.com/news/home/20260715205134/en/Anthropic-Blackstone-and-Hellman-Friedman-Introduce-Ode-with-Anthropic-an-Enterprise-AI-Services-Firm" target="_blank"><span class="src-icon">Link</span><span>Anthropic, Blackstone, and Hellman &amp; Friedman Introduce Ode with Anthropic · Business Wire</span></a>
+  <a class="source-link" href="https://podcasts.apple.com/us/podcast/why-agi-misses-the-real-manufacturing-problem-with/id1668002688?i=1000805454957" target="_blank"><span class="src-icon">Link</span><span>Why AGI Misses the Real Manufacturing Problem · No Priors</span></a>
+  <a class="source-link" href="https://podcasts.apple.com/us/podcast/coding-is-solved-now-what-do-we-do-simon-willison/id1627920305?i=1000804677225" target="_blank"><span class="src-icon">Link</span><span>Coding is solved—now what do we do? | Simon Willison · Lenny&#x27;s Podcast</span></a>
+  <a class="source-link" href="https://x.com/rauchg/status/2128588951602811012" target="_blank"><span class="src-icon">X</span><span>Guillermo Rauch on X</span></a>
+  <a class="source-link" href="https://x.com/levie/status/2128393047834816869" target="_blank"><span class="src-icon">X</span><span>Aaron Levie on X</span></a>
+  <a class="source-link" href="https://x.com/nikunj/status/2128534336895111609" target="_blank"><span class="src-icon">X</span><span>Nikunj Kothari on X</span></a>
+  <a class="source-link" href="https://x.com/amasad/status/2128602747851116555" target="_blank"><span class="src-icon">X</span><span>Amjad Masad on X</span></a>
+  <a class="source-link" href="https://x.com/swyx/status/2128724609763877013" target="_blank"><span class="src-icon">X</span><span>Swyx on X</span></a>
+  <a class="source-link" href="https://github.com/zarazhangrui/follow-builders" target="_blank"><span class="src-icon">Repo</span><span>follow-builders — 建造者信号抓取项目</span></a>
+</div>
+</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-06 · 周日播客精选</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

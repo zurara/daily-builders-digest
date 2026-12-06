@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#0c0c0c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta property="og:title" content="Daily Builders Digest · 2026-12-05 · 周六书籍介绍">
-<meta property="og:description" content="The Co-Creation · Olivia Judson · 地球造了生命，生命也造了地球">
-<title>The Co-Creation · 周六书籍介绍 · 2026-12-05</title>
+<meta property="og:title" content="Daily Builders Digest · 2026-11-29 · 周日播客精选">
+<meta property="og:description" content="Latent Space × G2i CEO Gabe Greenberg · AI 训练数据这门生意 · 题太难变评测，太简单没用">
+<title>周日播客精选 · 2026-12-06 · Anthropic 押注的 AI 服务公司</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@
   @media (min-width: 600px) { body { padding: 0 24px 80px; } }
   .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
   .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
-  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(40px, 7vw, 80px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
   .header-title span { color: var(--red); }
   .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
   .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
@@ -43,64 +43,64 @@
   .audio-bar-top strong { color: var(--bg); }
   .audio-bar-top span { color: #666; }
   audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
-  .book-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
-  @media (max-width: 600px) { .book-hero { grid-template-columns: 1fr; } }
-  .book-cover-panel { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-  .book-cover-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 24px; }
-  .book-title-big { font-family: 'Bebas Neue', sans-serif; font-size: clamp(34px, 4.6vw, 58px); line-height: 1; color: var(--bg); margin-bottom: 8px; }
-  .book-subtitle { font-family: 'Inter', sans-serif; font-size: 13px; color: #999; margin-bottom: 20px; line-height: 1.5; }
-  .book-author-line { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
-  .book-meta-panel { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
-  .book-one-liner { font-size: 17px; font-weight: 500; line-height: 1.5; color: var(--ink); }
-  .book-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
-  .book-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
   .stat-item { display: flex; flex-direction: column; gap: 4px; }
   .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
   .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
   .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
   .script-container { margin-top: 32px; }
-  .script-block { margin-bottom: 32px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
   .script-block.lead-block { border-left-color: var(--red); }
   .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
-  .speaker-dayu { color: var(--red); }
+  .speaker-dayu  { color: var(--red); }
   .speaker-xiaowei { color: #555; }
   .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
-  .inline-src { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .06em; margin-top: 10px; }
-  .inline-src a { color: var(--red); text-decoration: none; }
-  .pull-quote { font-family: 'Inter', sans-serif; font-size: clamp(19px, 2.6vw, 26px); font-weight: 300; line-height: 1.45; color: var(--ink); border-left: 3px solid var(--red); padding: 4px 0 4px 22px; margin: 36px 0; }
-  .pull-quote cite { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-style: normal; letter-spacing: .1em; text-transform: uppercase; color: var(--mid); margin-top: 12px; }
-  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); margin: 36px 0; }
-  .pillar { background: var(--bg); padding: 22px 24px; }
-  .pillar-num { font-family: 'Bebas Neue', sans-serif; font-size: 30px; color: var(--red); line-height: 1; margin-bottom: 8px; }
-  .pillar-name { font-weight: 600; font-size: 14px; margin-bottom: 6px; }
-  .pillar-body { font-size: 13px; line-height: 1.6; color: #444; }
-  .pillar-status { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; color: var(--mid); margin-top: 10px; display: block; }
-  .takeaways { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
-  .takeaways-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
-  .takeaways-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
-  .takeaway-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
-  .takeaway-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
-  .angles-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--light); border: 1px solid var(--light); margin: 32px 0; }
-  @media (max-width: 540px) { .angles-grid { grid-template-columns: 1fr; } }
-  .angle-card { background: var(--bg); padding: 20px 24px; }
-  .angle-num { font-family: 'JetBrains Mono', monospace; font-size: 22px; color: var(--light); font-weight: 600; margin-bottom: 8px; }
-  .angle-text { font-size: 14px; line-height: 1.55; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
   .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
   .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
-  .sources-note { font-size: 12px; line-height: 1.7; color: var(--mid); margin-bottom: 16px; }
-  .source-link { display: flex; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); gap: 10px; align-items: baseline; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
   .source-link:hover { color: var(--red); }
   .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
   .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
   .builders-intro a { color: var(--red); text-decoration: none; }
-  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 40px 0 0; }
-  .podcast-card { background: var(--ink); color: var(--bg); padding: 28px; margin-bottom: 2px; }
-  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
-  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #aaa; margin-bottom: 4px; }
-  .podcast-card .pc-title { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 17px; line-height: 1.35; margin-bottom: 12px; }
-  .podcast-card .pc-summary { font-size: 13px; line-height: 1.7; color: #ccc; }
-  .podcast-card a { color: var(--red); text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; margin-top: 14px; display: inline-block; border-bottom: 1px solid var(--red); }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
   .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
   .builder-card { background: var(--bg); padding: 20px; }
   .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
@@ -111,580 +111,159 @@
   .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
   .builder-meta a { color: var(--red); text-decoration: none; }
   @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
   .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-  @media (max-width: 540px) { .book-cover-panel { padding: 32px 24px; } .book-meta-panel { padding: 28px 24px; } .takeaways { padding: 24px; } .header { padding: 28px 0 20px; } }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
 </style>
-</head>
 <body>
 
 <header class="header">
-  <div class="header-eyebrow">Daily Builders Digest · 周六书籍介绍</div>
-  <div class="header-title">THE CO-CREATION<span> · 地球造了生命，生命也造了地球</span></div>
+  <div class="header-eyebrow">Daily Builders Digest · 周日播客精选</div>
+  <div class="header-title">CODE IS CHEAP<br><span>THE MODEL IS THE PLATFORM</span></div>
   <div class="header-meta">
-    <span>📅 2026-12-05</span>
-    <span>📚 周六书单 第三十一期</span>
-    <span>💬 地球史 · 演化 · 能量 · 生命的定义 · 人类与能量</span>
-    <span>🎙 大雨 × 小苇</span>
+    <span>📅 2026-12-06</span>
+    <span>🎙 周日播客精选</span>
+    <span>◇ Anthropic 押注的 AI 服务公司</span>
+    <span>大雨 × 小苇</span>
   </div>
 </header>
 
 <div class="ticker-wrap">
-  <div class="ticker-track">
-    <span class="ticker-item"><span class="dot">●</span>2026-12-01 · Penguin Press 出版（英国版 2027-01-28 · John Murray）</span>
-    <span class="ticker-item"><span class="dot">●</span>560 页 · 精装 35 美元</span>
-    <span class="ticker-item"><span class="dot">●</span>作者：《Dr. Tatiana&#x27;s Sex Advice to All Creation》的 Olivia Judson</span>
-    <span class="ticker-item"><span class="dot">●</span>生命是「能量的仆人」</span>
-    <span class="ticker-item"><span class="dot">●</span>五次扩张：岩石 · 光 · 氧 · 肉 · 火</span>
-    <span class="ticker-item"><span class="dot">●</span>MARIE：代谢 · 加速 · 重新分配 · 膨胀 · 演化</span>
-    <span class="ticker-item"><span class="dot">●</span>一个蓝细菌造一口气的氧：一亿年以上</span>
-    <span class="ticker-item"><span class="dot">●</span>Kirkus 星级 · Publishers Weekly 星级</span>
-    <span class="ticker-item"><span class="dot">●</span>2026-12-01 · Penguin Press 出版（英国版 2027-01-28 · John Murray）</span>
-    <span class="ticker-item"><span class="dot">●</span>560 页 · 精装 35 美元</span>
-    <span class="ticker-item"><span class="dot">●</span>作者：《Dr. Tatiana&#x27;s Sex Advice to All Creation》的 Olivia Judson</span>
-    <span class="ticker-item"><span class="dot">●</span>生命是「能量的仆人」</span>
-    <span class="ticker-item"><span class="dot">●</span>五次扩张：岩石 · 光 · 氧 · 肉 · 火</span>
-    <span class="ticker-item"><span class="dot">●</span>MARIE：代谢 · 加速 · 重新分配 · 膨胀 · 演化</span>
-    <span class="ticker-item"><span class="dot">●</span>一个蓝细菌造一口气的氧：一亿年以上</span>
-    <span class="ticker-item"><span class="dot">●</span>Kirkus 星级 · Publishers Weekly 星级</span>
-  </div>
+  <div class="ticker-track"><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Ode（Eddie Siegel / Hugh Wimberly）· 2026-12-04</span><span class="ticker-item"><span class="dot">●</span>Ode：$1.5B 融资，Anthropic + 黑石 + H&amp;F</span><span class="ticker-item"><span class="dot">●</span>没有传统销售团队，年增长约 6 倍</span><span class="ticker-item"><span class="dot">●</span>两个工程师 + 兼职 PM，靠 Claude Code</span><span class="ticker-item"><span class="dot">●</span>$1 → 8¢ 一份文档，客户不愿按结果付费</span><span class="ticker-item"><span class="dot">●</span>按工时收费：工时减半，就要两倍项目</span><span class="ticker-item"><span class="dot">●</span>模型就是平台</span><span class="ticker-item"><span class="dot">●</span>No Priors × Lumaril：粮仓吞吐量 +20%，按产量收费</span><span class="ticker-item"><span class="dot">●</span>建造者热议：后量子加密</span><span class="ticker-item"><span class="dot">●</span>主推 · Latent Space × Ode（Eddie Siegel / Hugh Wimberly）· 2026-12-04</span><span class="ticker-item"><span class="dot">●</span>Ode：$1.5B 融资，Anthropic + 黑石 + H&amp;F</span><span class="ticker-item"><span class="dot">●</span>没有传统销售团队，年增长约 6 倍</span><span class="ticker-item"><span class="dot">●</span>两个工程师 + 兼职 PM，靠 Claude Code</span><span class="ticker-item"><span class="dot">●</span>$1 → 8¢ 一份文档，客户不愿按结果付费</span><span class="ticker-item"><span class="dot">●</span>按工时收费：工时减半，就要两倍项目</span><span class="ticker-item"><span class="dot">●</span>模型就是平台</span><span class="ticker-item"><span class="dot">●</span>No Priors × Lumaril：粮仓吞吐量 +20%，按产量收费</span><span class="ticker-item"><span class="dot">●</span>建造者热议：后量子加密</span></div>
 </div>
 
 <div class="audio-bar">
   <div class="audio-bar-top">
-    <span class="icon">◉</span>
-    <strong>收听本期</strong>
-    <span>大雨 × 小苇 · 2026-12-05</span>
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· 周日播客精选 · Anthropic 押注的 AI 服务公司</span>
   </div>
-  <audio controls src="episodes/2026-12-05.mp3"></audio>
+  <audio controls src="episodes/2026-12-06.mp3">
+    Your browser does not support the audio element.
+  </audio>
 </div>
 
-<section class="book-hero">
-  <div class="book-cover-panel">
-    <div class="book-cover-label">◈ 本期书籍</div>
-    <div class="book-title-big">THE CO-CREATION</div>
-    <div class="book-subtitle">How Earth Made Life and Life Made Earth<br>地球怎样造出生命，生命怎样造出地球</div>
-    <div class="book-author-line">OLIVIA JUDSON</div>
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">本周主推 · Latent Space</div>
+    <div class="feature-show-name">LATENT SPACE<br><span style="color:#dd1111">× ODE</span></div>
+    <div class="feature-ep-title">Inside Ode with Anthropic's<br>$1.5B AI Services Bet</div>
+    <div class="feature-guest">Eddie Siegel（CTO）· Hugh Wimberly（Staff Engineer）· 2026-12-04</div>
   </div>
-  <div class="book-meta-panel">
-    <p class="book-one-liner">演化生物学家 Olivia Judson 写了十五年的地球史：把生命定义为「能量的仆人」，把 45 亿年分成岩石、光、氧、肉、火五次能量扩张，讲生命怎样从地球里长出来，又怎样改造了空气、海洋和岩石。</p>
-    <div class="book-tags">
-      <span class="tag">非虚构</span>
-      <span class="tag">地球史</span>
-      <span class="tag">演化生物学</span>
-      <span class="tag">生命起源</span>
-      <span class="tag">能量</span>
-      <span class="tag">人类世</span>
+  <div class="feature-right">
+    <div class="feature-lede">
+      Ode 是 Anthropic、黑石和 Hellman &amp; Friedman 投资 15 亿美元组建的 AI 服务公司。两位嘉宾讲：<strong>没有销售团队怎么拿客户</strong>、为什么两个工程师就能做一个项目、按结果收费为什么难谈，以及他们为什么不做自己的平台——<strong>模型就是平台</strong>。
     </div>
-    <div class="book-stats">
-      <div class="stat-item"><span class="stat-label">出版</span><span class="stat-value">Penguin Press · 2026-12-01</span></div>
-      <div class="stat-item"><span class="stat-label">篇幅</span><span class="stat-value">560 页 · 精装 $35</span></div>
-      <div class="stat-item"><span class="stat-label">ISBN</span><span class="stat-value">9780593831045</span></div>
-      <div class="stat-item"><span class="stat-label">评价</span><span class="stat-value">Kirkus 星级 · PW 星级</span></div>
+    <div class="feature-tags">
+      <span class="tag">AI 服务</span>
+      <span class="tag">驻场工程师</span>
+      <span class="tag">按结果收费</span>
+      <span class="tag">Claude Code</span>
+      <span class="tag">代码现代化</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><span class="stat-label">总融资</span><span class="stat-value">$1.5B</span></div>
+      <div class="stat-item"><span class="stat-label">年增长</span><span class="stat-value">约 6 倍</span></div>
+      <div class="stat-item"><span class="stat-label">典型项目团队</span><span class="stat-value">2 工程师 + 兼职 PM</span></div>
+      <div class="stat-item"><span class="stat-label">文档处理成本</span><span class="stat-value">$1 → 约 8¢</span></div>
     </div>
   </div>
 </section>
-<p class="section-label">◈ 开场 · 地球造了生命，生命也造了地球</p>
-<div class="script-container">
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">周六好，欢迎回到《每日快报》的书籍时间。先问你一个问题：一个蓝细菌，就是那种会做光合作用、往空气里放氧气的细菌，单独一个，要多久才能放出够你吸一口气的氧气？</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">几天？几年？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">今天这本书的作者请一位同事帮她算过。她在播客里说，答案是一亿年到十亿年之间。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那我们现在呼吸的氧气是怎么来的？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">因为细菌的数量非常大。有的细菌在全球的个体数估计有十的二十七次方。一个不行，这么多就能改变一颗星球的空气。今天这本书讲的就是这件事：生命怎样从地球里长出来，又怎样反过来改造了地球。书名叫《The Co-Creation: How Earth Made Life and Life Made Earth》，直译是「共同创造：地球怎样造出生命，生命怎样造出地球」。作者是英国的演化生物学家 Olivia Judson。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">什么时候出的？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">美国版是企鹅出版社 Penguin Press 出的，12 月 1 号上市，就是这个星期二。560 页，精装 35 美元。英国版要到明年 1 月 28 号，由 John Murray 出版。Kirkus 和 Publishers Weekly 都给了星级书评。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">我们有全书吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">没有。今天的内容依据这几样东西：出版方的简介和推荐语；两篇作者访谈，一篇是科学杂志 Nautilus 11 月 25 号的问答，一篇是生物学播客 Big Biology 12 月 3 号的第 158 集，有完整的文字稿，差不多一个半小时；一篇书评，是《American Scholar》9 月登的，作者是科学作家 Rebecca Boyle；还有伦敦书评 LRB 一期播客的节目简介。凡是我说「书里写」，都来自这些材料的转述或引文。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">为什么选这本？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">书单这周还是空的，按规则我们自己选。理由是：我们已经连着讲了好几个月 AI 的书，上周讲的电话史也是拿来对照 AI 的。这本书往后退得更远，退到四十多亿年前。但它的核心问题跟我们这几个月一直在讲的事有关：一种东西靠消耗能量活着，越来越会找能量，最后改变了它所在的整个环境。另外，上周的作者 James Gleick 也给这本书写了推荐语。</p><span class="inline-src">📎 来源: <a href="https://bookshop.org/p/books/the-co-creation-how-earth-made-life-and-life-made-earth-olivia-judson/ad2b4799b89b9753" target="_blank">The Co-Creation — Bookshop.org（出版方简介、推荐语、出版信息）</a></span><span class="inline-src">📎 来源: <a href="https://www.bigbiology.org/episodes/2026/12/3/ep-158-the-co-creation-with-olivia-judson" target="_blank">Ep 158: The Co-Creation (with Olivia Judson) — Big Biology Podcast</a></span>
-  </div>
+
+<div class="insight-box">
+  <div class="insight-label">◈ 本周几集的共同点</div>
+  <div class="insight-title">代码便宜了，钱怎么收？</div>
+  <div class="insight-item"><span class="insight-num">01</span><span><strong>按工时收费受压最大。</strong>Eddie：Claude Code 把工时砍半，按小时收费的公司就需要两倍项目。</span></div>
+  <div class="insight-item"><span class="insight-num">02</span><span><strong>按结果收费难谈。</strong>Ode 的 8 美分文档提案被拒；Lumaril 则按产量收费。</span></div>
+  <div class="insight-item"><span class="insight-num">03</span><span><strong>框架很快过时。</strong>Ode 抽出的语音智能体框架六个月就过时——所以模型就是平台。</span></div>
+  <div class="insight-item"><span class="insight-num">04</span><span><strong>收入要看到账。</strong>Nikunj Kothari：有的公司上月到账只有年化收入的五十分之一。</span></div>
 </div>
-<p class="section-label">◈ 作者 · 以前想的是性，现在想的是石头</p>
+
 <div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">Olivia Judson 是什么人？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">英国演化生物学家，1970 年出生。1991 年斯坦福毕业，1995 年在牛津拿到博士，导师是 W. D. Hamilton，演化生物学里非常重要的一位。她做过《经济学人》的科学记者，2008 到 2010 年在《纽约时报》网站上写每周一篇的演化生物学专栏，叫「The Wild Side」。现在是伦敦帝国理工学院的荣誉研究员。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">她之前写过什么书？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">2002 年的《Dr. Tatiana's Sex Advice to All Creation》，可以译成「塔蒂亚娜博士给全体生物的性爱建议」。写法是动物给一个情感专栏写信，问自己的性生活问题，她用演化生物学来回答。这本书成了国际畅销书，翻译成十几种语言，还拍成了英国第四频道的电视节目，她自己扮演塔蒂亚娜博士。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">跟这本新书差别很大。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她在 Big Biology 上开玩笑说：我以前想的是性，现在想的是石头。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">怎么转过来的？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她说 2008 年前后她还在给《纽约时报》写专栏，读到矿物学家 Bob Hazen 团队的一篇论文。论文说，地球上现在的矿物种类，一半以上直接或间接是生命活动的结果。她很惊讶，她从没想过矿物的种类是生命能增加的，而且增加这么多。还有一篇论文讲细菌能改变岩石的磁性：细菌的化学活动把一种有磁性的矿物，磁铁矿，变成了另一种没有磁性的矿物。她说她当时就决定去研究这件事，结果一研究就是十五年。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">十五年写一本书。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">英国出版社的说法是二十年，去过七大洲。她在采访里也说，写的过程非常痛苦，她对自己非常厌烦，但从来没对这个题目厌烦过。她承认开始动笔太早了，材料还没准备好就想写成书。她引用了一位写作老师 Peter Elbow 的话：你不是坐下来把想法写下来，你是写着写着才有了想法。主持人最后问她下一本写什么，她说：先度假。她还说希望自己再也不要接这么大的题目，「太可怕了」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这个框架是现在才提出来的吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">不是。2017 年她在《自然·生态与演化》上发过一篇论文，题目就叫「演化的能量扩张」。今天这本书是把那篇论文扩成了一部地球史。还有一个细节：她父亲 Horace Freeland Judson 是科学史家，写过《The Eighth Day of Creation》，中文版叫《创世纪的第八天》，讲的是 DNA 结构、分子生物学怎么被发现的。她说自己是「基因的孩子」，从小在基因和信息的故事里长大。</p><span class="inline-src">📎 来源: <a href="https://www.yahoo.com/news/science/articles/heat-made-life-030000760.html" target="_blank">How Heat Made Life — Nautilus（经 Yahoo 转载）</a></span><span class="inline-src">📎 来源: <a href="https://en.wikipedia.org/wiki/Olivia_Judson" target="_blank">Olivia Judson — Wikipedia</a></span>
-  </div>
+<p class="section-label">◈ 本周主推：《Latent Space》× Ode——Anthropic 押注十五亿美元的 AI 服务公司</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">周日好，欢迎回到每日快报的播客时间。这周主推是《Latent Space》十二月四号上线的一集，题目是 Inside Ode with Anthropic's $1.5B AI Services Bet。嘉宾是 Ode 的联合创始人兼 CTO Eddie Siegel，和资深工程师 Hugh Wimberly。</p></div>
+<p class="source-inline">📎 来源: <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank">Inside Ode with Anthropic&#x27;s $1.5B AI Services Bet · Latent Space</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">Ode 是什么公司？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">一家帮大企业落地 AI 的服务公司。今年七月成立，总融资十五亿美元，投资方有 Anthropic、黑石和 Hellman &amp; Friedman。它的前身叫 Fractional AI，Eddie 和 CEO Chris Taylor 低调做了两年半。今年五月，Anthropic 选中这个团队，围绕它组建新的服务公司。</p></div>
+<p class="source-inline">📎 来源: <a href="https://www.businesswire.com/news/home/20260715205134/en/Anthropic-Blackstone-and-Hellman-Friedman-Introduce-Ode-with-Anthropic-an-Enterprise-AI-Services-Firm" target="_blank">Anthropic, Blackstone, and Hellman &amp; Friedman Introduce Ode with Anthropic · Business Wire</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">上周 Aaron Levie 刚说过，现在服务和驻场工程师的机会很大。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，这集正好接上。Eddie 说他想做一家<strong>万亿美元规模的服务公司</strong>。</p></div>
+<p class="section-label">◈ 为什么做服务，而不是做产品</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们一开始就想做服务吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">没有。他们在几个产品想法之间来回换。做跨行业的产品，他们觉得实验室迟早会自己做；只做一个行业，又要跟在这个行业干了几十年、有几千个员工、认识所有客户的公司竞争。</p><p class="script-text" style="margin-top:10px">第三位联合创始人 Travis May，Datavant 的创始人，给了另一个角度：医疗行业最大的 AI 机会在大型保险公司和医院系统内部。这些公司自己建不起一流的应用 AI 团队，Fractional 就去当这个团队。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">Eddie 自己愿意做服务？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他说一开始听到要做服务公司，他是叹气的。让他改主意的是：就算模型很好，企业内部还有大量工程工作要有人做。</p></div>
+<p class="section-label">◈ 没有销售团队</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们怎么拿客户？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他们原本跟私募圈没有关系。第一个私募背景的客户，有个项目是那家公司 CEO 很看重的。做得好，客户在董事会上提了，投资方就打电话来问：能不能给我们投的其他公司也做一样的事。一个项目带出下一个项目。<strong>到现在 Ode 还没有传统的销售团队。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那他们跟传统咨询公司有什么不同？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">传统公司倾向于只做合同里写的。Ode 让工程师做客户真正需要的事，中途变了也照做。比如客户的安全负责人不让用真实数据，他们就尽量做好合成数据，接着干，不延长合同。做到一半发现有件事对客户利润影响更大，就去做那件。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">节目里还有一个细节挺意外。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。Ode 接手过一个项目，之前那家服务公司有三十多个人在做。到交源代码的时候，对方发来的是<strong>一个 Word 文档</strong>。</p></div>
+<p class="section-label">◈ 为什么要跟实验室合作</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们本来就盈利，为什么要跟 Anthropic 绑在一起？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Eddie 说独立做下去很有吸引力，Fractional 已经是个好生意。但他想做万亿美元的公司，觉得有实验室做伙伴成功的机会大得多。</p><p class="script-text" style="margin-top:10px">Hugh 补了一个判断：<strong>Anthropic 的 token 产生的价值，它自己只拿到很小一部分。</strong>按他的估计，现有的活够 Ode 现在这个团队做一百年。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">跟 Anthropic 绑定，客户还信他们推荐工具时是中立的吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这正是他们说要保持独立的原因。客户靠 Ode 告诉他们哪些模型和工具已经能用。他们的工程师什么都试，但大多数人最后还是回到 Claude Code。这是嘉宾自己的说法，听的时候可以记住他们的立场。</p></div>
+<p class="section-label">◈ 不是 Palantir 那种驻场工程师</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们的工程师叫 FDE 吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他们内部一般叫 "AI 工程师"。Jesse Zhang 写过一句话，说驻场工程师的工作是"吃下痛苦，产出产品"。Eddie 说这是很 Palantir 的看法。他的说法是：客户找来的都是自己解决不了的问题，卡住是正常的；项目难受过后，团队一起复盘下次怎么做。<strong>受苦本身不是工作。</strong></p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们招什么人？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">有深厚工程经验的通才。<strong>大约一半以前创过业，八成左右有十年以上经验，几乎没人来自服务行业。</strong>Eddie 说大型咨询公司出来的人通常不合适。Hugh 是第五个工程师，两年里做了七个项目、六个客户。</p></div>
+<p class="section-label">◈ 四个人，十亿美元</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">一个项目多少人？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">很长时间里是<strong>两个工程师，加一个兼职的驻场产品经理</strong>。Eddie 说，是 Claude Code 让这么小的团队可行。客户来的时候很少带需求文档，只有一个大概的想法。弄清楚要做什么，可能两个电话，也可能三个月的付费工作。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">项目变大以后团队也变大吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">他想保持小团队。他认为会走到一个点：<strong>四个人在几个月里创造十亿美元的价值。</strong>难的是新人上手。Ode 一年大约增长六倍，差不多是老工程师带新人的速度上限。他们还用 AI 跟进项目，提示风险，发现团队偏离了做法。</p></div>
+<p class="section-label">◈ 八美分一份文档</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">怎么收费？按结果收吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">客户常要求部分费用跟结果挂钩。Ode 愿意，前提是也能分到收益。有个客户处理一份文档大约花一美元，Ode 估计能降到八美分左右。他们提议：固定费用，加上每份文档低于二十美分那部分省下的钱。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">客户答应了吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">没有。客户相信 Ode 能做到这个数，所以想把省下的钱留给自己。</p><p class="script-text" style="margin-top:10px">按结果收费还有几个实际问题：要先做半年才能衡量结果，那就是半年没收入；客户的人不怎么用，数字就难看；还有做到一半发现指标选错了。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那按小时收费的公司呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Eddie 觉得它们问题更大。<strong>如果 Claude Code 把一个项目的工时砍掉一半，它们就需要两倍的项目，才能收到以前一样多的钱。</strong></p></div>
+<p class="section-label">◈ 模型就是平台</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">代码都归客户，Ode 自己留下什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Hugh 说：<strong>代码现在很便宜，工程师把学到的东西带到下一个项目。</strong>他们曾经从一个客户项目里抽出一个语音智能体框架，用在别的客户身上，还拿来做内部面试。六个月后它就过时了。如果那是一家创业公司的产品，就麻烦了。对 Ode 来说，它已经值回了：客户一直在要的东西，他们领先了六个月。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">所以他们不做自己的平台。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对，他们的说法是<strong>模型就是平台</strong>。还有一个转变：早期他们建议客户给模型尽量少的自由，搭的流水线大部分步骤是固定的。后来测了一个能自己选工具的智能体，结果比他们手搭的所有流水线都好。他们现在就按这个方式做。</p></div>
+<p class="section-label">◈ 没见过成功，也要接</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">他们会拒绝客户吗？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">经常。高管想要一个 MCP 服务器，或者想把一百年的产品塞进一个聊天窗口。CIO 说要先把所有数据放到一个地方。Eddie 觉得有时候对，但很多时候是拖着不做的理由。如果团队判断一年内 Claude Desktop 加几个 MCP 服务器就能做到，他们就不会为这个做整套产品。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">那代码现代化呢？把老系统用 AI 重写。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">Eddie 说他<strong>从没见过一个 AI 代码现代化项目成功过</strong>。很多时候真正的问题是两个系统怎么配合，这要业务负责人来定。还有高管周末用 Claude Code 重写了一个东西，看着对，一用就不行。</p><p class="script-text" style="margin-top:10px">但他们马上要接第一个这样的项目，因为客户说服了他们：<strong>这个问题每年值三十亿美元。</strong>双方约定了几个节点，到时候一起决定是否继续。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这集对建造者意味着什么？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">我的理解有三点。第一，代码便宜以后，按工时收费的生意最先受压，按结果收费又很难谈，这个定价问题还没解决。第二，他们说的"模型就是平台"，对做中间层工具的人是个提醒：你的框架可能六个月就过时。第三，难点从写代码转到了弄清楚要做什么，以及新人怎么上手。</p></div>
+<p class="section-label">◈ 本周其他几集</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周还有哪些？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">第一集，《No Priors》十二月三号左右上线，Elad Gil 对话 Lumaril 的两位创始人 Mark Elliot 和 Ben Duffield，两人以前参与做了 Palantir Foundry。Lumaril 接入工厂已有的传感器、摄像头和 ERP，用强化学习模型先学最好的操作员，再超过他们。节目里说，一个粮仓在没加新设备的情况下，吞吐量提高了大约两成。他们也是<strong>按产量收费，不卖软件</strong>。这跟 Ode 讲的按结果收费放在一起听，很有意思。他们还提到一个问题：资深操作员要退休了，经验怎么传下去。</p></div>
+<p class="source-inline">📎 来源: <a href="https://podcasts.apple.com/us/podcast/why-agi-misses-the-real-manufacturing-problem-with/id1668002688?i=1000805454957" target="_blank">Why AGI Misses the Real Manufacturing Problem · No Priors</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">第二集？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">《Lenny's Podcast》十一月底一集，Simon Willison 第二次上节目，题目是"编程已经解决了，现在做什么"。节目页列的话题有：他说过去一年工程师这份工作的变化比他前二十七年加起来还大；他回顾去年的预测和对 2027 年的预测；还有他现在觉得 prompt injection 可能已经被解决了，这是他以前认为不可能的。这集我们还没完整听，只按节目页介绍。</p></div>
+<p class="source-inline">📎 来源: <a href="https://podcasts.apple.com/us/podcast/coding-is-solved-now-what-do-we-do-simon-willison/id1627920305?i=1000804677225" target="_blank">Coding is solved—now what do we do? | Simon Willison · Lenny&#x27;s Podcast</a></p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">另外，Latent Space 这周还发了一集讲 Grok Bot 的，后面建造者部分会提到。</p></div>
+<p class="section-label">◈ 关注建造者</p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">建造者这边呢？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这周最集中的话题是<strong>后量子加密</strong>。Vercel 的 CEO <strong>Guillermo Rauch</strong> 写了一份指南，讲这次"加密末日"对网页、数据、登录认证和加密货币分别有什么影响，还开源了一个工具，检查网站的后量子准备情况。一千六百多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/rauchg/status/2128588951602811012" target="_blank">Guillermo Rauch on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">其他人也在说？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">对。Box 的 <strong>Aaron Levie</strong> 说，每家企业都该假设这件事马上会变得很重要，现在就该迁移到后量子。Replit 的 <strong>Amjad Masad</strong> 说，Replit 托管的应用现在默认带后量子加密。推文里没写具体是什么事触发的，我们这里不猜。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/levie/status/2128393047834816869" target="_blank">Aaron Levie on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">还有什么跟主推那集有关的？</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">FPV Ventures 的 <strong>Nikunj Kothari</strong> 说他经常遇到这种对话：创始人说年化收入是几百万甚至几千万，他问上个月实际到账多少，创始人想了想，报的数大概只有年化收入的五十分之一。三百五十多个赞。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/nikunj/status/2128534336895111609" target="_blank">Nikunj Kothari on X</a></p>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">跟 Ode 那个客户不愿意按结果付钱，是同一类问题：钱到底什么时候真的进账。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">还有 <strong>Amjad Masad</strong> 另一条：Replit 的用户开始让 Agent 做<strong>为期一周的项目</strong>，效果很好。他说 AI 现在像真正的队友。这跟 Ode 两个工程师加 Claude Code 做一个项目，是一个方向。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/amasad/status/2128602747851116555" target="_blank">Amjad Masad on X</a></p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">最后，Latent Space 的 <strong>swyx</strong> 发了 Grok Bot 1.0 的深度节目预告：一个工程师让她的 bot 在 Slack 里去找同事的 bot，弄清楚要改什么，再带一个 PR 回来。节目讲的是团队里每个人都有一个 bot 以后会怎样。</p></div>
+<p class="source-inline">📎 来源: <a href="https://x.com/swyx/status/2128724609763877013" target="_blank">Swyx on X</a></p>
+<p class="section-label">◈ 结尾</p>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">这周如果只听一集，就听 Latent Space 的 Ode 这集。重点听三段：八美分一份文档那段定价讨论；"模型就是平台"那段；还有没见过代码现代化成功、但还是要接的那段。</p></div>
+<div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><p class="script-text">这周你打算听哪一集？我们下周见。</p></div>
+<div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><p class="script-text">关注建造者，不要关注 influencer。下周见。</p></div>
 </div>
-<p class="section-label">◈ 什么是生命 · 沙丘和「能量的仆人」</p>
+
 <div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这本书一开始就问「什么是生命」？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。LRB 的节目简介说，这些年生物学家大多决定不去回答这个问题，Judson 偏要回答。她的回答是：生命是「能量的仆人」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这听起来很抽象。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她用沙丘来解释。沙丘是风吹沙子形成的。沙子一直在进来，也一直在出去，可沙丘的形状能保持很久。有的沙丘会移动，会发出声音，有一种新月形的沙丘还能「分出」小沙丘，形状跟母沙丘一样。《American Scholar》的书评人 Boyle 写的是科罗拉多的大沙丘国家公园，那里的沙丘存在了至少四十万年，可每一道沙脊几乎一直在动。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">沙丘跟生命有什么关系？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Judson 说，沙丘和生命都属于同一类东西。她自己起了个名字，叫「energon」，可以译成「能量体」：形状靠流动维持的东西。风停了，沙丘就慢慢没了。人也一样。她在采访里说，你身体里很多分子只存在很短的时间，拆了又建，建了又拆。骨头也一直在被细胞拆掉、重建。Big Biology 的主持人说，大约七年骨头就换一遍，所以你比你自己的骨头年纪大。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那汽车呢？汽车也要汽油。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她专门说了这个区别。汽车开起来要汽油，但汽油不会同时把汽车重新造一遍。生命和沙丘不一样，流过它们的东西就是在维持它们的形状。物理学家 Prigogine 管这类东西叫「耗散结构」，他得过诺贝尔奖。Judson 说他比她更有资格造新词，但她觉得 energon 这个词跟能量的关系更直接。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">生命和沙丘的区别在哪？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她说了两点。第一，沙丘只是物理，生命还是化学。对生命来说，「风」是氧化还原反应，就是电子从一个分子转移到另一个分子。第二，生命能动用自己体内储存的能量，去把自己放到一个能拿到更多能量的位置上。比如动物饿了去找吃的。她说这也可以叫「能动性」，但她在书里没这么说，因为那是更深的哲学问题。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">她怎么证明「能量在前」？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她在 Nautilus 上的例子是：给小孩吃一块饼干，小孩就开始跑来跑去、大喊大叫。这是能量输入的结果。她说现在她看烟花表演、看跑车，都觉得是「能量奴役的表演」。人喜欢这些东西，可能来自很深的地方。</p><span class="inline-src">📎 来源: <a href="https://theamericanscholar.org/our-energetic-world/" target="_blank">Our Energetic World — The American Scholar（Rebecca Boyle 书评）</a></span><span class="inline-src">📎 来源: <a href="https://www.lrb.co.uk/podcasts-and-videos/podcasts/close-readings/nature-in-crisis-the-co-creation-how-earth-made-life-and-life-made-earth-by-olivia-judson" target="_blank">Nature in Crisis: The Co-Creation — LRB Close Readings 节目简介</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 基因还是能量 · 一个「基因的孩子」改了主意</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">我们学生物的时候，生命的核心是 DNA，是信息。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Judson 也是这样学的。她在 Nautilus 上说，她在斯坦福和牛津受的教育，信息就是一切。牛津是她导师 Hamilton 的地方，也是道金斯写《自私的基因》的地方。所以当她第一次读到微生物学家 Carl Woese 2004 年的一句话，说生命是「能量流里的涡流」，她完全看不懂。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">后来怎么懂了？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">也是靠想沙丘。她还说了一段历史：1910 年代、1920 年代，很多人在想能量和演化的关系。后来基因的本质被发现了，大家就都去关心信息了，能量这条线慢慢没人提。她说其实两样都要：信息本身什么也做不了，能量才让任何活动成为可能。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那她到底是反对基因的说法，还是两个都要？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">这一点值得说清楚。出版方的简介写得很绝对，说这本书把地球上的生命理解为「不是一个写在基因和 DNA 里的故事，而是一个由能量驱动的故事」。但她在采访里的说法温和得多。Big Biology 的主持人追问她：组织方式也很重要，一只长颈鹿跟把长颈鹿的分子全倒成一堆，不是一回事。她回答说，从遗传学扩展到能量学，两样一起用，预测能力强得多。她打了个比方：基因像河上的水闸，决定开多大、放多少能量和物质流过去。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">所以是「能量为主，基因管闸门」。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">可以这样概括。她还提到一个细节：有些细菌能把环境里的 DNA 吃掉当食物。她说，这就是信息直接变成了能量。</p><span class="inline-src">📎 来源: <a href="https://www.yahoo.com/news/science/articles/heat-made-life-030000760.html" target="_blank">How Heat Made Life — Nautilus（经 Yahoo 转载）</a></span><span class="inline-src">📎 来源: <a href="https://www.bigbiology.org/episodes/2026/12/3/ep-158-the-co-creation-with-olivia-judson" target="_blank">Ep 158: The Co-Creation (with Olivia Judson) — Big Biology Podcast</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 五次扩张 · 岩石、光、氧、肉、火</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">书是怎么组织的？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她把地球史分成五次「能量扩张」，每一次都是生命学会了用一种新的能量来源。顺序是：岩石、光、氧、肉、火。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">先说岩石。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第一次是岩石。她认为最早的生命是从地球化学过渡到生物化学的：水、岩石、气体之间本来就有化学反应，生命是从这些反应里长出来的。她给最早的生命起名叫「geovore」，吃岩石的生物。她说今天还有这样的细菌和古菌，完全用水、岩石和气体造出自己，不需要任何有机物。19 世纪末一个叫 Winogradsky 的生物学家就发现了，当时大家很惊讶。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">生命起源这件事有定论吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">没有。她自己说，生命怎么开始的还没有定论，可能永远也不会有。就算有一天实验室里造出了生命，也不能证明地球上当年就是这么发生的。她在 Big Biology 上讲从化学到细胞那一段，也承认「听起来很含糊，某种程度上确实是」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第二次是光。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对，光合作用，Boyle 的书评里说她管这些生物叫「heliovore」，吃太阳的生物。最早的光合细菌不分解水，也不放氧气。后来蓝细菌学会了分解水、放出氧气，这就引出第三次：氧。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">大氧化事件。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。地球大约 45.6 亿年，大约 23 到 24 亿年前，空气里第一次有了相当数量的氧气。Judson 说，大家对早期地球很多事都有争论，唯一都同意的是：地球史的前一半，空气里没有氧气。她强调的一点是，氧气能积累下来不是理所当然的。氧气很活泼，会跟岩石反应，跟火山气体反应。如果地球一直大量喷出某些火山气体，蓝细菌放多少氧，就会被吃掉多少，空气里永远不会有氧气。所以这是生命和地球一起决定的。她说蓝细菌开始放氧到氧气积累起来，中间可能隔了两三亿年。书评引了她的一句话：「氧是女王」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">然后呢？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">然后有一件事她讲了很多：真核生物的起源。大概是一个细菌进到了一个古菌里面，两个慢慢演化成了一个生物。所有植物、动物、真菌都是它的后代。她认为这件事非常难发生。细菌和古菌数量那么多，可像这样一个钻进另一个、最后合成一个的例子极少。她说自然选择擅长「拧旋钮」，比如让鸟大一点、让蛇的肋骨多几根，但变成真核生物这件事，在变成之前很难有什么直接的好处，所以不太会重复发生。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">真核生物出现以后，世界就热闹了？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">没有。之后大约十亿年，变化很少，地质学家叫它「无聊的十亿年」。Judson 说她觉得这是「最迷人的十亿年」，到底发生了什么，还不知道。她说那段时间连月球好像都没有远离地球。这让她觉得，别的星球上也不一定是稳定地一直在变，可能会停很久。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第四次是肉。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">「肉」指的是一种生物把另一种生物整个吃掉。书评说她叫它「伟大的进食链」。大约六亿年前开始出现主动捕食，先是单细胞的真核生物，后来是动物。在那之前，生命的大事多半是合作：细菌 A 排出的东西，正好是细菌 B 的原料，排成一条长长的依赖链。Big Biology 的主持人说，有了捕食以后，生命一下子变得「爪牙染血」，一切都加快了。动物在海底打洞，把氧气搅进沉积物；滤食的动物把水变清。还有一个顺序很多人想不到：动物在海里出现，比植物上岸还早。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第五次是火。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">火要三样东西：点火的方式、足够的氧气、能烧的东西。所以地球史的大部分时间没有火。大约 4.3 到 4.5 亿年前，植物上了岸，才开始有野火。书评人提到她又造了一个词，叫「plungus」，指植物和真菌结合在一起的东西，帮植物吸收养分。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">人跟火的关系呢？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她赞同人类学家 Richard Wrangham 的观点：做饭让人成为人。熟食让人能吃的东西更多，同样的食物能拿到更多热量，等于在体外先消化了一遍，还杀死了很多病菌。结果是人的下巴变小、牙齿变小、胃变小、脑子变大。然后人用火去冶炼金属，从岩石里炼出金属。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这部分有什么故事？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">有一个。她买了一本 16 世纪的采矿手册，叫《De re metallica》，「论金属」。这本书的英译本是谁翻的？是后来当了美国总统的胡佛和他的妻子 Lou Henry Hoover。两人都在斯坦福学地质，在那里认识，她是斯坦福第一个学地质的女本科生。书里讲了一种老的采矿方法：在岩石下面烧一夜火，岩石就变得松脆，第二天早上很容易挖下来。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">然后就是煤和石油。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。Big Biology 的主持人引了书里的一句：造一台纽可门蒸汽机要一座铁矿，让它一直转下去要一座煤矿。煤炼铁，铁造铁路，铁路运更多的煤。这是一个正反馈。</p><span class="inline-src">📎 来源: <a href="https://theamericanscholar.org/our-energetic-world/" target="_blank">Our Energetic World — The American Scholar（Rebecca Boyle 书评）</a></span><span class="inline-src">📎 来源: <a href="https://www.bigbiology.org/episodes/2026/12/3/ep-158-the-co-creation-with-olivia-judson" target="_blank">Ep 158: The Co-Creation (with Olivia Judson) — Big Biology Podcast</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 生命为什么能改变星球 · MARIE</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">生命那么小，凭什么能改造一颗星球？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她总结了五个原因，用了一个缩写，MARIE。M 是代谢：东西进去，不一样的东西出来。A 是加速：生命做得比非生命快。R 是重新分配：生命把东西从水里搬到空气里，从这里搬到那里。I 是膨胀：数量能变得非常大。E 是演化：这一切都能被调整。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">加速有例子吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她最喜欢的例子是两种黏土矿物。把一种叫蒙脱石的黏土变成另一种叫伊利石的黏土，要在 300 摄氏度、1000 个大气压下烧六个月。加上一种合适的细菌，在桌面上、常温常压下，两周就够了。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">差别太大了。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她还提到一个说法：南非维特沃特斯兰德的大金矿，大约 27 到 29 亿年前沉积下来，有人认为是微生物参与沉积的。这是「有人提出」，不是定论。另外一个数字：有估计说，地球上的碳已经在整个生物圈里循环了一百多次。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">「膨胀」就是开头那个蓝细菌的例子。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对。一个蓝细菌要一亿年以上才放出一口气的氧，但它们数量多到十的二十七次方的级别。书评人 Boyle 写了一句读完的感受：一个从来没有生命的地球，会陌生到难以想象——没有白垩，没有大理石，也没有火。</p><span class="inline-src">📎 来源: <a href="https://www.bigbiology.org/episodes/2026/12/3/ep-158-the-co-creation-with-olivia-judson" target="_blank">Ep 158: The Co-Creation (with Olivia Judson) — Big Biology Podcast</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 关键洞察 · 人是用能量最多、最快的生命</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">她怎么看人类？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">这是全书落脚的地方。她说常有人问，人跟别的生物一样吗？她的回答是：在一件事上，人非常不一样。人用的能量比任何生物都多，用得比任何生物都快，来源也比任何生物都多。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">可很多人说自己跟自然脱节了。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她说这很讽刺。现在很多人觉得跟自然脱节，可人类整体上跟自然的联系比任何东西都紧，因为人的影响更大、更快。蓝细菌改造大气用了好几百万年，人用了大约两百年。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">她觉得这是注定的吗？Big Biology 的主持人好像问了这个。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">问了。人如果也只是能量的仆人，那烧完煤再烧石油，是不是必然的？她说这是很深的问题。一旦有了这种正反馈，越多越快，那么能量一旦流动起来，我们在多大程度上「不得不」去用它？她说写这本书的过程中，她的看法变了，以前觉得没那么有说服力，现在觉得，能量的流动确实会引起行为。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">那核聚变呢？如果有几乎无限的能源？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她的回答很谨慎。好处是不增加二氧化碳。但无限的能量需要材料，物质流跟着能量流走。问题是我们能不能用得聪明，而不是不动脑子。她说到目前为止很多做法都是不动脑子的，一部分原因是一开始看不清后果，另一部分原因是有些社会的结构本来就奖励短期内多用。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">这听起来跟我们前几个月讲的 AI 很像。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">对，这是我们自己的联系，不是她书里的话。十月我们讲过 Paris Marx 的《Hyperscale》，讲数据中心怎样抢电、抢水、自建燃气电厂。按 Judson 的框架，这可以看成人又打开了一条新的能量通道：把电变成计算。今天的建造者推文里也有一条正好说到这个。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">她怎么看去别的星球找生命？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">她说发现地外生命当然会非常激动人心，但即使火星上有生命，也很难找到，要证明「没有」更难。她认为土卫二冰下的海洋里就算有生命，也不会有鱼，最可能的是各种颜色的生物膜趴在岩石上。她还说「宜居带」的说法太保守，没有恒星的行星，只要内部够热、冰下有液态水，也可能有生命。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">她最想说的是什么？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">Big Biology 最后让她补充，她说：这是我们任何人能了解的最有意思的星球。她说她对某些声音最大的人很生气，他们说「我们都要搬去别的地方住」。她的回答是：不，我们不会。她说看不见这里的奇妙，是一种让她害怕的盲目。</p><span class="inline-src">📎 来源: <a href="https://www.yahoo.com/news/science/articles/heat-made-life-030000760.html" target="_blank">How Heat Made Life — Nautilus（经 Yahoo 转载）</a></span><span class="inline-src">📎 来源: <a href="https://www.bigbiology.org/episodes/2026/12/3/ep-158-the-co-creation-with-olivia-judson" target="_blank">Ep 158: The Co-Creation (with Olivia Judson) — Big Biology Podcast</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 评价与批评 · 推荐语很多，反对意见还没出现</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">评价怎么样？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">已有的评价都很高。Publishers Weekly 星级书评说这是「一部令人惊叹的、关于世界如何形成的叙述」。Kirkus 星级书评说它是「地球科学、化学和生物学的迷人综合」，也说书「铺得很开」，中心论点「有挑衅性」。推荐语很多：赫拉利、Ed Yong、Kim Stanley Robinson、James Gleick、Tim Flannery、Nick Lane、Philip Ball、Ferris Jabr、Cat Bohannon。Ferris Jabr 说这是他见过的「最有说服力的生命起源设想」。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">有批评吗？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">美国版上市第四天，我们没找到大报书评，也没找到成体系的反对意见。所以下面几点是我们自己读这些材料时提的问题。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">说吧。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第一，「能量的仆人」这个定义能解释的东西太多了。沙丘、飓风、蜡烛的火焰，都是形状靠流动维持的东西。她用「能动用体内能量去拿更多能量」把生命跟它们区分开，但这一条她自己也说「画一个清楚的圈非常难」。一个什么都能解释的框架，要看它能不能做出别的框架做不到的预测。她在采访里说能量学加遗传学「预测能力强得多」，我们从这些材料里没看到具体的例子。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第二点？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第二，「必然」和「偶然」之间有张力。《American Scholar》书评的副标题是：「生命不是意外，而是物理定律必然的结果」。可 Judson 在采访里反复强调偶然：真核生物的起源很难重复，氧气积累不是必然的，无聊的十亿年说明变化不是匀速的。也许书里两样都写了：生命的出现可能是必然的，复杂生命是罕见的。书评人自己也写了这一层。但听的人要注意，「必然」是书评人的概括，不是作者在采访里的原话。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第三点？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第三，生命起源那一段。她倾向一种具体的假说，跟德国学者 William Martin 的工作有关：在深海热液口附近，水、岩石、气体的化学反应过渡到生物化学。她自己也承认这一段「含糊」。书里用了一种立场来讲最不确定的那段历史，读的时候要知道这是一派的观点，还有 RNA 世界等别的假说。她说她不喜欢按常规方法去分这些假说，因为那会让人以为自己已经懂了在讨论什么。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第四点？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第四，关于人类和能量的「不得不」。如果能量流动起来就会引起行为，那选择在哪？她在聚变那个问题上说要「用得聪明」，这说明她认为人有选择。但书怎么处理这两者，我们没看到全书，判断不了。</p><span class="inline-src">📎 来源: <a href="https://www.johnmurraypress.co.uk/titles/olivia-judson/the-co-creation/9780719521805/" target="_blank">The Co-Creation — Hachette UK / John Murray（英国版信息与推荐语）</a></span><span class="inline-src">📎 来源: <a href="https://theamericanscholar.org/our-energetic-world/" target="_blank">Our Energetic World — The American Scholar</a></span>
-  </div>
-</div>
-<p class="section-label">◈ 讨论角度 · 留给你的问题</p>
-<div class="script-container">
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">我们自己怎么看？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">我说两点。第一，这本书最有用的是把一个习惯的问题倒过来问。我们习惯问：生命需要什么条件？她问的是：能量流过的时候，会长出什么？这个问法对理解今天的技术也有用。不要只问 AI 需要多少电，也可以问，一条新的能量通道打开以后，会长出什么样的结构，会改变什么。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">第二点？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第二，她说「地球是我们能了解的最有意思的星球」，这句话跟这几个月的 AI 书放在一起听，很有意思。很多 AI 书在讲未来、讲别的地方、讲比人更聪明的东西。这本书在讲脚下：白垩、大理石、你呼吸的这口气，都是几十亿年里生命和地球一起造出来的。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">留几个问题给听众。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第一个：你同意「生命是能量的仆人」这个定义吗？如果不同意，你会怎么定义生命？第二个：你身边有什么东西，是生命造出来、但你一直以为是「天然就有」的？第三个：人类用能量越来越多、越来越快，你觉得是「不得不」，还是可以选？第四个：如果有一天找到了外星生命，你觉得最可能长什么样？</p>
-  </div>
-</div>
-<p class="section-label">◈ 关注建造者 · 本周建造者在说什么</p>
-<div class="script-container">
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">数据截至北京时间今天下午一点。这周建造者的推文有两个话题比较集中：AI 进到更多设备里，还有很多公司开始准备「后量子加密」。挑了四条。第一条是 Claude 官方账号，一万八千多个赞：Claude 现在可以在苹果手表上用了，抬手就能开始语音对话，或者接着之前的对话说。所有套餐都能用。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">说话的入口越来越小。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">第二条是 Vercel 的 CEO Guillermo Rauch，一千六百多个赞。他写了一份指南，讲怎么应对密码学上的「末日」，也就是量子计算可能破解现在的加密，对网页、数据、登录认证、加密货币分别有什么影响。他还开源了一个工具，可以检查你的网站有没有准备好后量子加密。同一周 Box 的 Aaron Levie 也说，每家企业都应该假设这件事马上会变得很重要，该转向后量子加密了。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">跟今天的书有什么关系？</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">关系不直接。放进来是因为这是本周建造者里讨论最多的事。第三条跟今天的书更近。投资人 Aditya Agarwal 说：推理会成为有史以来最大的市场。推理就是模型训练好以后，每次回答问题时做的计算。他是在祝贺一家做推理服务的公司 Baseten，这家公司 2019 年起步的时候，BERT 和 GPT-2 还像玩具。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">按 Judson 的说法，这就是一条越来越宽的能量通道。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">可以这么看。每一次推理都要用电。第四条是 Peter Yang，他做 AI 教程和访谈。他说他现在大部分网上内容都是通过 AI 对话来看的。他写了一篇文章，说创作者现在要同时给两种「用户」做内容：一种是人，一种是 AI 代理。人想要简短的结论，代理要的东西不一样。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">读者也变了。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">播客推荐是 Latent Space，12 月 4 号这一集，叫「Deep Dive on Grok Bot 1.0」。按主持人 swyx 的介绍，他们在 AI Engineer CODE 大会上请来 Lauren 和 Matt，演示团队里每个人都有一个自己的机器人以后会怎样：她让自己的机器人去 Slack 里找同事的机器人，弄清楚要改什么，再带一个代码合并请求回来。节目还谈到为什么代理越来越以「机器人」的形式出现，以及 Cursor 怎么让新员工上手。</p>
-  </div>
-  <div class="script-block">
-    <div class="speaker-tag speaker-xiaowei">小苇</div>
-    <p class="script-text">机器人之间先商量好，再回来找人。</p>
-  </div>
-  <div class="script-block lead-block">
-    <div class="speaker-tag speaker-dayu">大雨</div>
-    <p class="script-text">好，今天就到这里。这周如果你只做一件事：找一块白垩、一块大理石，或者就看看窗外的天。按 Judson 的说法，那都是生命和地球一起造的。下周六见。</p><span class="inline-src">📎 来源: <a href="https://www.youtube.com/watch?v=v5IJwVnTxzg" target="_blank">Deep Dive on Grok Bot 1.0 — Latent Space</a></span>
-  </div>
-</div>
 <!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
 <hr class="rule-heavy">
 <p class="section-label">◈ Follow Builders · 今日建造者动态</p>
@@ -693,108 +272,107 @@
   「关注建造者，不要关注 influencer。」——
   以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
   每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
-  数据截至今日 UTC 05:10。
+  数据截至今日 UTC 05:08。
 </p>
 
 <div class="podcast-card">
   <p class="pc-label">🎙 今日播客精选</p>
   <p class="pc-show">Latent Space · 2026-12-04</p>
-  <p class="pc-title">Deep Dive on Grok Bot 1.0</p>
-  <p class="pc-summary">在 AI Engineer CODE 大会上，Lauren（@poteto）和 Matt（@mattyp）演示团队里每个人都有自己的机器人以后会怎样：让自己的机器人去 Slack 找同事的机器人，弄清要改什么，再带一个代码合并请求回来。节目还谈到代理为什么越来越以「机器人」的形式出现，以及 Cursor 的新员工上手方式。</p>
-  <a href="https://www.youtube.com/watch?v=v5IJwVnTxzg" target="_blank">▶ 收听完整节目 →</a>
+  <p class="pc-title">Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly</p>
+  <p class="pc-summary">Ode 的 CTO 和资深工程师讲 AI 服务公司怎么做：没有传统销售团队，靠项目口碑在私募圈传开；典型团队是两个工程师加一个兼职产品经理，靠 Claude Code 撑起来；按结果收费常常谈不拢，而按工时收费的公司在代码变便宜后压力更大。他们不做自己的平台，认为模型就是平台。</p>
+  <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank">▶ 收听完整节目 →</a>
 </div>
 
 <div class="builders-grid">
   <div class="builder-card">
     <div class="builder-header">
-      <div class="builder-avatar">CL</div>
-      <div>
-        <div class="builder-name">Claude</div>
-        <div class="builder-handle">@claudeai · Anthropic</div>
-      </div>
-    </div>
-    <p class="builder-tweet">「Claude 现在上了 Apple Watch。在手腕上开始一段语音对话，或者接着最近的对话继续。所有套餐都可用。更新 iPhone 上的 Claude 应用即可开始。」</p>
-    <div class="builder-meta">
-      <span class="builder-likes">❤ 18740</span>
-      <a href="https://x.com/claudeai/status/2128507514912407674" target="_blank">查看推文 →</a>
-    </div>
-  </div>
-  <div class="builder-card">
-    <div class="builder-header">
       <div class="builder-avatar">GR</div>
       <div>
         <div class="builder-name">Guillermo Rauch</div>
-        <div class="builder-handle">@rauchg · CEO, Vercel</div>
+        <div class="builder-handle">@rauchg · CEO @Vercel</div>
       </div>
     </div>
-    <p class="builder-tweet">「我写了一份指南，讲怎样度过这场密码学「末日」，以及它对 ① 网页 ② 数据 ③ 认证 ④ 加密货币的实际影响。我还做了一个开源工具，可以检查你的网站有没有准备好后量子加密。」</p>
+    <p class="builder-tweet">「我写了一份指南，讲怎么度过这次加密「末日」，以及它对 ① 网页 ② 数据 ③ 登录认证 ④ 加密货币的实际影响。还开源了一个工具，检查你的网站后量子准备情况。」</p>
     <div class="builder-meta">
-      <span class="builder-likes">❤ 1602</span>
+      <span class="builder-likes">❤ 1,602</span>
       <a href="https://x.com/rauchg/status/2128588951602811012" target="_blank">查看推文 →</a>
     </div>
   </div>
   <div class="builder-card">
     <div class="builder-header">
-      <div class="builder-avatar">AA</div>
+      <div class="builder-avatar">NK</div>
       <div>
-        <div class="builder-name">Aditya Agarwal</div>
-        <div class="builder-handle">@adityaag · General Partner, SPC</div>
+        <div class="builder-name">Nikunj Kothari</div>
+        <div class="builder-handle">@nikunj · Partner @FPV Ventures</div>
       </div>
     </div>
-    <p class="builder-tweet">「推理会成为有史以来最大的市场。Baseten 2019 年在 SPC 起步，那时 BERT 和 GPT-2 还像玩具演示。祝贺团队。」</p>
+    <p class="builder-tweet">「这种事太常见了。创始人：我们年化收入 x 百万（或 xx 百万）。我：很棒。上个月实际到账多少？我想分清合同额和实际在跑的。创始人：得查一下，不过印象里……报出的数大约是年化收入的五十分之一。」</p>
     <div class="builder-meta">
-      <span class="builder-likes">❤ 63</span>
-      <a href="https://x.com/adityaag/status/2128541316476772715" target="_blank">查看推文 →</a>
+      <span class="builder-likes">❤ 351</span>
+      <a href="https://x.com/nikunj/status/2128534336895111609" target="_blank">查看推文 →</a>
     </div>
   </div>
   <div class="builder-card">
     <div class="builder-header">
-      <div class="builder-avatar">PY</div>
+      <div class="builder-avatar">AL</div>
       <div>
-        <div class="builder-name">Peter Yang</div>
-        <div class="builder-handle">@petergyang · AI 教程与访谈</div>
+        <div class="builder-name">Aaron Levie</div>
+        <div class="builder-handle">@levie · CEO @Box</div>
       </div>
     </div>
-    <p class="builder-tweet">「说我现在大部分网上内容都是通过 AI 对话来看的，一点不夸张。我写了一篇文章讲 AI 怎样冲击媒体，以及创作者能做什么。要点之一：创作者现在要给两种用户做内容——人和 AI 代理，他们的需求根本不同。人想要简短结论……」</p>
+    <p class="builder-tweet">「每家企业都应该假设这件事马上会变得非常重要。是时候迁移到后量子了。」</p>
     <div class="builder-meta">
-      <span class="builder-likes">❤ 17</span>
-      <a href="https://x.com/petergyang/status/2128547882261532843" target="_blank">查看推文 →</a>
+      <span class="builder-likes">❤ 208</span>
+      <a href="https://x.com/levie/status/2128393047834816869" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">AM</div>
+      <div>
+        <div class="builder-name">Amjad Masad</div>
+        <div class="builder-handle">@amasad · CEO @Replit</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「Replit 的用户开始让 Agent 做为期一周的项目，效果很好。AI 现在感觉像真正的队友。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 164</span>
+      <a href="https://x.com/amasad/status/2128602747851116555" target="_blank">查看推文 →</a>
     </div>
   </div>
 </div>
 
-<section class="sources">
-  <div class="sources-label">◈ 来源与说明</div>
-  <p class="sources-note">
-    本期未拿到全书。书的内容依据出版方简介与推荐语、Nautilus 问答（2026-11-25）、Big Biology 第 158 集完整文字稿（2026-12-03）、《American Scholar》Rebecca Boyle 书评（2026-09-08），以及 LRB Close Readings 节目简介（正文无法打开）。美国版上市第四天，未找到大报书评或成体系的反对意见，「评价与批评」中的四点是节目自提的问题。蓝细菌造一口气氧气所需时间采用作者在 Big Biology 访谈中的说法（一亿到十亿年），节目主持人的开场介绍里写的是一亿到八十亿年。AI 与数据中心的联系是节目自己的类比，不是书中内容。本期为 Up Next 空缺时自行选定。
-  </p>
-  <a class="source-link" href="https://theamericanscholar.org/our-energetic-world/" target="_blank"><span class="src-icon">REVIEW</span><span>Our Energetic World — The American Scholar，Rebecca Boyle 书评，2026-09-08</span></a>
-  <a class="source-link" href="https://www.yahoo.com/news/science/articles/heat-made-life-030000760.html" target="_blank"><span class="src-icon">INTERVIEW</span><span>How Heat Made Life — Nautilus 问答（Yahoo 转载），2026-11-25</span></a>
-  <a class="source-link" href="https://www.bigbiology.org/episodes/2026/12/3/ep-158-the-co-creation-with-olivia-judson" target="_blank"><span class="src-icon">INTERVIEW</span><span>Ep 158: The Co-Creation — Big Biology Podcast 文字稿，2026-12-03</span></a>
-  <a class="source-link" href="https://www.lrb.co.uk/podcasts-and-videos/podcasts/close-readings/nature-in-crisis-the-co-creation-how-earth-made-life-and-life-made-earth-by-olivia-judson" target="_blank"><span class="src-icon">PODCAST</span><span>Nature in Crisis: The Co-Creation — LRB Close Readings，2026-11-19（仅节目简介）</span></a>
-  <a class="source-link" href="https://bookshop.org/p/books/the-co-creation-how-earth-made-life-and-life-made-earth-olivia-judson/ad2b4799b89b9753" target="_blank"><span class="src-icon">PUBLISHER</span><span>The Co-Creation — 美国版出版信息、简介与推荐语（含 Kirkus / PW 星级书评摘句）</span></a>
-  <a class="source-link" href="https://www.johnmurraypress.co.uk/titles/olivia-judson/the-co-creation/9780719521805/" target="_blank"><span class="src-icon">PUBLISHER</span><span>The Co-Creation — 英国版（John Murray，2027-01-28）</span></a>
-  <a class="source-link" href="https://en.wikipedia.org/wiki/Olivia_Judson" target="_blank"><span class="src-icon">BIO</span><span>Olivia Judson — Wikipedia</span></a>
-  <a class="source-link" href="https://www.nature.com/articles/s41559-017-0138" target="_blank"><span class="src-icon">PAPER</span><span>The energy expansions of evolution — Nature Ecology &amp; Evolution，2017</span></a>
-</section>
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank"><span class="src-icon">Link</span><span>Inside Ode with Anthropic&#x27;s $1.5B AI Services Bet · Latent Space</span></a>
+  <a class="source-link" href="https://www.businesswire.com/news/home/20260715205134/en/Anthropic-Blackstone-and-Hellman-Friedman-Introduce-Ode-with-Anthropic-an-Enterprise-AI-Services-Firm" target="_blank"><span class="src-icon">Link</span><span>Anthropic, Blackstone, and Hellman &amp; Friedman Introduce Ode with Anthropic · Business Wire</span></a>
+  <a class="source-link" href="https://podcasts.apple.com/us/podcast/why-agi-misses-the-real-manufacturing-problem-with/id1668002688?i=1000805454957" target="_blank"><span class="src-icon">Link</span><span>Why AGI Misses the Real Manufacturing Problem · No Priors</span></a>
+  <a class="source-link" href="https://podcasts.apple.com/us/podcast/coding-is-solved-now-what-do-we-do-simon-willison/id1627920305?i=1000804677225" target="_blank"><span class="src-icon">Link</span><span>Coding is solved—now what do we do? | Simon Willison · Lenny&#x27;s Podcast</span></a>
+  <a class="source-link" href="https://x.com/rauchg/status/2128588951602811012" target="_blank"><span class="src-icon">X</span><span>Guillermo Rauch on X</span></a>
+  <a class="source-link" href="https://x.com/levie/status/2128393047834816869" target="_blank"><span class="src-icon">X</span><span>Aaron Levie on X</span></a>
+  <a class="source-link" href="https://x.com/nikunj/status/2128534336895111609" target="_blank"><span class="src-icon">X</span><span>Nikunj Kothari on X</span></a>
+  <a class="source-link" href="https://x.com/amasad/status/2128602747851116555" target="_blank"><span class="src-icon">X</span><span>Amjad Masad on X</span></a>
+  <a class="source-link" href="https://x.com/swyx/status/2128724609763877013" target="_blank"><span class="src-icon">X</span><span>Swyx on X</span></a>
+  <a class="source-link" href="https://github.com/zarazhangrui/follow-builders" target="_blank"><span class="src-icon">Repo</span><span>follow-builders — 建造者信号抓取项目</span></a>
+</div>
+</div>
 
-<footer class="footer">
-  <span>Daily Builders Digest · 2026-12-05</span>
-  <span>周六书籍介绍 · 第三十一期</span>
-  <span>大雨 × 小苇</span>
-</footer>
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-06 · 周日播客精选</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
 
 <!-- ── PAST EPISODES GRID ── -->
 <hr class="rule-heavy" style="margin-top:56px">
 <p class="section-label">◈ 往期回顾 · 近一个月节目</p>
 <div class="cal-card">
   <div class="cal-head">
-    <span class="cal-range">2026.11.04 — 2026.12.05</span>
+    <span class="cal-range">2026.11.05 — 2026.12.06</span>
     <span class="cal-count">29 期</span>
   </div>
-  <div class="cal-grid"><span class="cal-wd">一</span><span class="cal-wd">二</span><span class="cal-wd">三</span><span class="cal-wd">四</span><span class="cal-wd">五</span><span class="cal-wd">六</span><span class="cal-wd">日</span><span class="cal-day off"><span class="cal-num">11月</span></span><span class="cal-day off"><span class="cal-num">3</span></span><a class="cal-day has-ep" href="/episodes/2026-11-04.html" title="2026-11-04 · Product · 默认值是谁定的" style="--c:#004488"><span class="cal-top"><span class="cal-num">4</span><span class="cal-topic">产品</span></span><span class="cal-theme">默认值是谁定的</span></a><a class="cal-day has-ep" href="/episodes/2026-11-05.html" title="2026-11-05 · Health · 练力量，受伤了也别全停" style="--c:#007744"><span class="cal-top"><span class="cal-num">5</span><span class="cal-topic">健康</span></span><span class="cal-theme">练力量，受伤了也别全停</span></a><a class="cal-day has-ep" href="/episodes/2026-11-06.html" title="2026-11-06 · AI · 找漏洞的模型、放代码的地方、建机房的条件" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">6</span><span class="cal-topic">AI</span></span><span class="cal-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-day has-ep" href="/episodes/2026-11-07.html" title="2026-11-07 · Books · Beautiful Particulars" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">7</span><span class="cal-topic">书</span></span><span class="cal-theme">Beautiful Particulars</span></a><a class="cal-day has-ep" href="/episodes/2026-11-08.html" title="2026-11-08 · Podcasts · 画地图 → 预测 → 指挥下一个实验" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">8</span><span class="cal-topic">播客</span></span><span class="cal-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-day has-ep" href="/episodes/2026-11-09.html" title="2026-11-09 · AI · 代理去攻，代理去守，融资变难" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">9</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-day has-ep" href="/episodes/2026-11-10.html" title="2026-11-10 · Robotics · 数据：人类视频、审查、财报" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">10</span><span class="cal-topic">机器人</span></span><span class="cal-theme">数据：人类视频、审查、财报</span></a><a class="cal-day has-ep" href="/episodes/2026-11-11.html" title="2026-11-11 · Product · 额度也是产品" style="--c:#004488"><span class="cal-top"><span class="cal-num">11</span><span class="cal-topic">产品</span></span><span class="cal-theme">额度也是产品</span></a><a class="cal-day has-ep" href="/episodes/2026-11-12.html" title="2026-11-12 · Health · 数字之外" style="--c:#007744"><span class="cal-top"><span class="cal-num">12</span><span class="cal-topic">健康</span></span><span class="cal-theme">数字之外</span></a><a class="cal-day has-ep" href="/episodes/2026-11-13.html" title="2026-11-13 · AI · 英伟达换 CEO，谷歌换模型名，Anthropic 开始路演" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">13</span><span class="cal-topic">AI</span></span><span class="cal-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-day has-ep" href="/episodes/2026-11-14.html" title="2026-11-14 · Books · Big Math" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">14</span><span class="cal-topic">书</span></span><span class="cal-theme">Big Math</span></a><a class="cal-day has-ep" href="/episodes/2026-11-15.html" title="2026-11-15 · Podcasts · 当买家先去问模型" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">15</span><span class="cal-topic">播客</span></span><span class="cal-theme">当买家先去问模型</span></a><a class="cal-day has-ep" href="/episodes/2026-11-16.html" title="2026-11-16 · AI · 代理开始替你付钱，代理之间开始抢资源，这周看两场考试" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">16</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-day has-ep" href="/episodes/2026-11-17.html" title="2026-11-17 · Robotics · 价值落在哪一层：模型、订阅、按小时付费" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">17</span><span class="cal-topic">机器人</span></span><span class="cal-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-day has-ep" href="/episodes/2026-11-18.html" title="2026-11-18 · Product · 先在小范围上线" style="--c:#004488"><span class="cal-top"><span class="cal-num">18</span><span class="cal-topic">产品</span></span><span class="cal-theme">先在小范围上线</span></a><a class="cal-day has-ep" href="/episodes/2026-11-19.html" title="2026-11-19 · Health · 补剂和证据" style="--c:#007744"><span class="cal-top"><span class="cal-num">19</span><span class="cal-topic">健康</span></span><span class="cal-theme">补剂和证据</span></a><a class="cal-day has-ep" href="/episodes/2026-11-20.html" title="2026-11-20 · AI · Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">20</span><span class="cal-topic">AI</span></span><span class="cal-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><span class="cal-day empty"><span class="cal-num">21</span></span><a class="cal-day has-ep" href="/episodes/2026-11-22.html" title="2026-11-22 · Podcasts · Linear 怎么做到一亿美元年收入" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">22</span><span class="cal-topic">播客</span></span><span class="cal-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-day has-ep" href="/episodes/2026-11-23.html" title="2026-11-23 · AI · 黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">23</span><span class="cal-topic">AI</span></span><span class="cal-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-day has-ep" href="/episodes/2026-11-24.html" title="2026-11-24 · Robotics · 机器人的本事从哪里来" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">24</span><span class="cal-topic">机器人</span></span><span class="cal-theme">机器人的本事从哪里来</span></a><a class="cal-day has-ep" href="/episodes/2026-11-25.html" title="2026-11-25 · Product · 一个开关，拆成几个" style="--c:#004488"><span class="cal-top"><span class="cal-num">25</span><span class="cal-topic">产品</span></span><span class="cal-theme">一个开关，拆成几个</span></a><a class="cal-day has-ep" href="/episodes/2026-11-26.html" title="2026-11-26 · Health · 安静、冷水和尼古丁" style="--c:#007744"><span class="cal-top"><span class="cal-num">26</span><span class="cal-topic">健康</span></span><span class="cal-theme">安静、冷水和尼古丁</span></a><span class="cal-day empty"><span class="cal-num">27</span></span><a class="cal-day has-ep" href="/episodes/2026-11-28.html" title="2026-11-28 · Books · The Telephone" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">28</span><span class="cal-topic">书</span></span><span class="cal-theme">The Telephone</span></a><a class="cal-day has-ep" href="/episodes/2026-11-29.html" title="2026-11-29 · Podcasts · AI 训练数据这门生意" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">29</span><span class="cal-topic">播客</span></span><span class="cal-theme">AI 训练数据这门生意</span></a><a class="cal-day has-ep" href="/episodes/2026-11-30.html" title="2026-11-30 · AI · Claude 被指暗中破坏，Aschenbrenner 的信，中国模型发布变慢，OpenAI 反诉苹果" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">30</span><span class="cal-topic">AI</span></span><span class="cal-theme">Claude 被指暗中破坏，Aschenbrenner 的信，中国模型发布变慢，OpenAI 反诉苹果</span></a><span class="cal-day empty"><span class="cal-num">12月</span></span><a class="cal-day has-ep" href="/episodes/2026-12-02.html" title="2026-12-02 · Product · 规则写在哪里" style="--c:#004488"><span class="cal-top"><span class="cal-num">2</span><span class="cal-topic">产品</span></span><span class="cal-theme">规则写在哪里</span></a><a class="cal-day has-ep" href="/episodes/2026-12-03.html" title="2026-12-03 · Health · 记忆、性别和医疗 AI" style="--c:#007744"><span class="cal-top"><span class="cal-num">3</span><span class="cal-topic">健康</span></span><span class="cal-theme">记忆、性别和医疗 AI</span></a><a class="cal-day has-ep" href="/episodes/2026-12-04.html" title="2026-12-04 · AI · Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">4</span><span class="cal-topic">AI</span></span><span class="cal-theme">Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放</span></a><a class="cal-day has-ep is-today" href="/episodes/2026-12-05.html" title="2026-12-05 · Books · The Co-Creation" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">5</span><span class="cal-topic">书</span></span><span class="cal-theme">The Co-Creation</span></a><span class="cal-day off"><span class="cal-num">6</span></span></div>
-  <div class="cal-legend"><span class="cal-leg"><i style="background:#0066cc"></i>书</span><span class="cal-leg"><i style="background:#dd1111"></i>AI</span><span class="cal-leg"><i style="background:#007744"></i>健康</span><span class="cal-leg"><i style="background:#004488"></i>产品</span><span class="cal-leg"><i style="background:#7700dd"></i>播客</span><span class="cal-leg"><i style="background:#cc5500"></i>机器人</span></div>
-  <div class="cal-list"><a class="cal-row" href="/episodes/2026-12-05.html" style="--c:#0066cc"><span class="cal-row-date">12/5</span><span class="cal-row-theme">The Co-Creation</span></a><a class="cal-row" href="/episodes/2026-12-04.html" style="--c:#dd1111"><span class="cal-row-date">12/4</span><span class="cal-row-theme">Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放</span></a><a class="cal-row" href="/episodes/2026-12-03.html" style="--c:#007744"><span class="cal-row-date">12/3</span><span class="cal-row-theme">记忆、性别和医疗 AI</span></a><a class="cal-row" href="/episodes/2026-12-02.html" style="--c:#004488"><span class="cal-row-date">12/2</span><span class="cal-row-theme">规则写在哪里</span></a><a class="cal-row" href="/episodes/2026-11-30.html" style="--c:#dd1111"><span class="cal-row-date">11/30</span><span class="cal-row-theme">Claude 被指暗中破坏，Aschenbrenner 的信，中国模型发布变慢，OpenAI 反诉苹果</span></a><a class="cal-row" href="/episodes/2026-11-29.html" style="--c:#7700dd"><span class="cal-row-date">11/29</span><span class="cal-row-theme">AI 训练数据这门生意</span></a><a class="cal-row" href="/episodes/2026-11-28.html" style="--c:#0066cc"><span class="cal-row-date">11/28</span><span class="cal-row-theme">The Telephone</span></a><a class="cal-row" href="/episodes/2026-11-26.html" style="--c:#007744"><span class="cal-row-date">11/26</span><span class="cal-row-theme">安静、冷水和尼古丁</span></a><a class="cal-row" href="/episodes/2026-11-25.html" style="--c:#004488"><span class="cal-row-date">11/25</span><span class="cal-row-theme">一个开关，拆成几个</span></a><a class="cal-row" href="/episodes/2026-11-24.html" style="--c:#cc5500"><span class="cal-row-date">11/24</span><span class="cal-row-theme">机器人的本事从哪里来</span></a><a class="cal-row" href="/episodes/2026-11-23.html" style="--c:#dd1111"><span class="cal-row-date">11/23</span><span class="cal-row-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-row" href="/episodes/2026-11-22.html" style="--c:#7700dd"><span class="cal-row-date">11/22</span><span class="cal-row-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-row" href="/episodes/2026-11-20.html" style="--c:#dd1111"><span class="cal-row-date">11/20</span><span class="cal-row-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><a class="cal-row" href="/episodes/2026-11-19.html" style="--c:#007744"><span class="cal-row-date">11/19</span><span class="cal-row-theme">补剂和证据</span></a><a class="cal-row" href="/episodes/2026-11-18.html" style="--c:#004488"><span class="cal-row-date">11/18</span><span class="cal-row-theme">先在小范围上线</span></a><a class="cal-row" href="/episodes/2026-11-17.html" style="--c:#cc5500"><span class="cal-row-date">11/17</span><span class="cal-row-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-row" href="/episodes/2026-11-16.html" style="--c:#dd1111"><span class="cal-row-date">11/16</span><span class="cal-row-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-row" href="/episodes/2026-11-15.html" style="--c:#7700dd"><span class="cal-row-date">11/15</span><span class="cal-row-theme">当买家先去问模型</span></a><a class="cal-row" href="/episodes/2026-11-14.html" style="--c:#0066cc"><span class="cal-row-date">11/14</span><span class="cal-row-theme">Big Math</span></a><a class="cal-row" href="/episodes/2026-11-13.html" style="--c:#dd1111"><span class="cal-row-date">11/13</span><span class="cal-row-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-row" href="/episodes/2026-11-12.html" style="--c:#007744"><span class="cal-row-date">11/12</span><span class="cal-row-theme">数字之外</span></a><a class="cal-row" href="/episodes/2026-11-11.html" style="--c:#004488"><span class="cal-row-date">11/11</span><span class="cal-row-theme">额度也是产品</span></a><a class="cal-row" href="/episodes/2026-11-10.html" style="--c:#cc5500"><span class="cal-row-date">11/10</span><span class="cal-row-theme">数据：人类视频、审查、财报</span></a><a class="cal-row" href="/episodes/2026-11-09.html" style="--c:#dd1111"><span class="cal-row-date">11/9</span><span class="cal-row-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-row" href="/episodes/2026-11-08.html" style="--c:#7700dd"><span class="cal-row-date">11/8</span><span class="cal-row-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-row" href="/episodes/2026-11-07.html" style="--c:#0066cc"><span class="cal-row-date">11/7</span><span class="cal-row-theme">Beautiful Particulars</span></a><a class="cal-row" href="/episodes/2026-11-06.html" style="--c:#dd1111"><span class="cal-row-date">11/6</span><span class="cal-row-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-row" href="/episodes/2026-11-05.html" style="--c:#007744"><span class="cal-row-date">11/5</span><span class="cal-row-theme">练力量，受伤了也别全停</span></a><a class="cal-row" href="/episodes/2026-11-04.html" style="--c:#004488"><span class="cal-row-date">11/4</span><span class="cal-row-theme">默认值是谁定的</span></a></div>
+  <div class="cal-grid"><span class="cal-wd">一</span><span class="cal-wd">二</span><span class="cal-wd">三</span><span class="cal-wd">四</span><span class="cal-wd">五</span><span class="cal-wd">六</span><span class="cal-wd">日</span><span class="cal-day off"><span class="cal-num">11月</span></span><span class="cal-day off"><span class="cal-num">3</span></span><span class="cal-day off"><span class="cal-num">4</span></span><a class="cal-day has-ep" href="/episodes/2026-11-05.html" title="2026-11-05 · Health · 练力量，受伤了也别全停" style="--c:#007744"><span class="cal-top"><span class="cal-num">5</span><span class="cal-topic">健康</span></span><span class="cal-theme">练力量，受伤了也别全停</span></a><a class="cal-day has-ep" href="/episodes/2026-11-06.html" title="2026-11-06 · AI · 找漏洞的模型、放代码的地方、建机房的条件" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">6</span><span class="cal-topic">AI</span></span><span class="cal-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-day has-ep" href="/episodes/2026-11-07.html" title="2026-11-07 · Books · Beautiful Particulars" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">7</span><span class="cal-topic">书</span></span><span class="cal-theme">Beautiful Particulars</span></a><a class="cal-day has-ep" href="/episodes/2026-11-08.html" title="2026-11-08 · Podcasts · 画地图 → 预测 → 指挥下一个实验" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">8</span><span class="cal-topic">播客</span></span><span class="cal-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-day has-ep" href="/episodes/2026-11-09.html" title="2026-11-09 · AI · 代理去攻，代理去守，融资变难" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">9</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-day has-ep" href="/episodes/2026-11-10.html" title="2026-11-10 · Robotics · 数据：人类视频、审查、财报" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">10</span><span class="cal-topic">机器人</span></span><span class="cal-theme">数据：人类视频、审查、财报</span></a><a class="cal-day has-ep" href="/episodes/2026-11-11.html" title="2026-11-11 · Product · 额度也是产品" style="--c:#004488"><span class="cal-top"><span class="cal-num">11</span><span class="cal-topic">产品</span></span><span class="cal-theme">额度也是产品</span></a><a class="cal-day has-ep" href="/episodes/2026-11-12.html" title="2026-11-12 · Health · 数字之外" style="--c:#007744"><span class="cal-top"><span class="cal-num">12</span><span class="cal-topic">健康</span></span><span class="cal-theme">数字之外</span></a><a class="cal-day has-ep" href="/episodes/2026-11-13.html" title="2026-11-13 · AI · 英伟达换 CEO，谷歌换模型名，Anthropic 开始路演" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">13</span><span class="cal-topic">AI</span></span><span class="cal-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-day has-ep" href="/episodes/2026-11-14.html" title="2026-11-14 · Books · Big Math" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">14</span><span class="cal-topic">书</span></span><span class="cal-theme">Big Math</span></a><a class="cal-day has-ep" href="/episodes/2026-11-15.html" title="2026-11-15 · Podcasts · 当买家先去问模型" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">15</span><span class="cal-topic">播客</span></span><span class="cal-theme">当买家先去问模型</span></a><a class="cal-day has-ep" href="/episodes/2026-11-16.html" title="2026-11-16 · AI · 代理开始替你付钱，代理之间开始抢资源，这周看两场考试" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">16</span><span class="cal-topic">AI</span></span><span class="cal-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-day has-ep" href="/episodes/2026-11-17.html" title="2026-11-17 · Robotics · 价值落在哪一层：模型、订阅、按小时付费" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">17</span><span class="cal-topic">机器人</span></span><span class="cal-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-day has-ep" href="/episodes/2026-11-18.html" title="2026-11-18 · Product · 先在小范围上线" style="--c:#004488"><span class="cal-top"><span class="cal-num">18</span><span class="cal-topic">产品</span></span><span class="cal-theme">先在小范围上线</span></a><a class="cal-day has-ep" href="/episodes/2026-11-19.html" title="2026-11-19 · Health · 补剂和证据" style="--c:#007744"><span class="cal-top"><span class="cal-num">19</span><span class="cal-topic">健康</span></span><span class="cal-theme">补剂和证据</span></a><a class="cal-day has-ep" href="/episodes/2026-11-20.html" title="2026-11-20 · AI · Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">20</span><span class="cal-topic">AI</span></span><span class="cal-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><span class="cal-day empty"><span class="cal-num">21</span></span><a class="cal-day has-ep" href="/episodes/2026-11-22.html" title="2026-11-22 · Podcasts · Linear 怎么做到一亿美元年收入" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">22</span><span class="cal-topic">播客</span></span><span class="cal-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-day has-ep" href="/episodes/2026-11-23.html" title="2026-11-23 · AI · 黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">23</span><span class="cal-topic">AI</span></span><span class="cal-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-day has-ep" href="/episodes/2026-11-24.html" title="2026-11-24 · Robotics · 机器人的本事从哪里来" style="--c:#cc5500"><span class="cal-top"><span class="cal-num">24</span><span class="cal-topic">机器人</span></span><span class="cal-theme">机器人的本事从哪里来</span></a><a class="cal-day has-ep" href="/episodes/2026-11-25.html" title="2026-11-25 · Product · 一个开关，拆成几个" style="--c:#004488"><span class="cal-top"><span class="cal-num">25</span><span class="cal-topic">产品</span></span><span class="cal-theme">一个开关，拆成几个</span></a><a class="cal-day has-ep" href="/episodes/2026-11-26.html" title="2026-11-26 · Health · 安静、冷水和尼古丁" style="--c:#007744"><span class="cal-top"><span class="cal-num">26</span><span class="cal-topic">健康</span></span><span class="cal-theme">安静、冷水和尼古丁</span></a><span class="cal-day empty"><span class="cal-num">27</span></span><a class="cal-day has-ep" href="/episodes/2026-11-28.html" title="2026-11-28 · Books · The Telephone" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">28</span><span class="cal-topic">书</span></span><span class="cal-theme">The Telephone</span></a><a class="cal-day has-ep" href="/episodes/2026-11-29.html" title="2026-11-29 · Podcasts · AI 训练数据这门生意" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">29</span><span class="cal-topic">播客</span></span><span class="cal-theme">AI 训练数据这门生意</span></a><a class="cal-day has-ep" href="/episodes/2026-11-30.html" title="2026-11-30 · AI · Claude 被指暗中破坏，Aschenbrenner 的信，中国模型发布变慢，OpenAI 反诉苹果" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">30</span><span class="cal-topic">AI</span></span><span class="cal-theme">Claude 被指暗中破坏，Aschenbrenner 的信，中国模型发布变慢，OpenAI 反诉苹果</span></a><span class="cal-day empty"><span class="cal-num">12月</span></span><a class="cal-day has-ep" href="/episodes/2026-12-02.html" title="2026-12-02 · Product · 规则写在哪里" style="--c:#004488"><span class="cal-top"><span class="cal-num">2</span><span class="cal-topic">产品</span></span><span class="cal-theme">规则写在哪里</span></a><a class="cal-day has-ep" href="/episodes/2026-12-03.html" title="2026-12-03 · Health · 记忆、性别和医疗 AI" style="--c:#007744"><span class="cal-top"><span class="cal-num">3</span><span class="cal-topic">健康</span></span><span class="cal-theme">记忆、性别和医疗 AI</span></a><a class="cal-day has-ep" href="/episodes/2026-12-04.html" title="2026-12-04 · AI · Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放" style="--c:#dd1111"><span class="cal-top"><span class="cal-num">4</span><span class="cal-topic">AI</span></span><span class="cal-theme">Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放</span></a><a class="cal-day has-ep" href="/episodes/2026-12-05.html" title="2026-12-05 · Books · The Co-Creation" style="--c:#0066cc"><span class="cal-top"><span class="cal-num">5</span><span class="cal-topic">书</span></span><span class="cal-theme">The Co-Creation</span></a><a class="cal-day has-ep is-today" href="/episodes/2026-12-06.html" title="2026-12-06 · Podcasts · Anthropic 押注的 AI 服务公司" style="--c:#7700dd"><span class="cal-top"><span class="cal-num">6</span><span class="cal-topic">播客</span></span><span class="cal-theme">Anthropic 押注的 AI 服务公司</span></a></div>
+  <div class="cal-legend"><span class="cal-leg"><i style="background:#7700dd"></i>播客</span><span class="cal-leg"><i style="background:#0066cc"></i>书</span><span class="cal-leg"><i style="background:#dd1111"></i>AI</span><span class="cal-leg"><i style="background:#007744"></i>健康</span><span class="cal-leg"><i style="background:#004488"></i>产品</span><span class="cal-leg"><i style="background:#cc5500"></i>机器人</span></div>
+  <div class="cal-list"><a class="cal-row" href="/episodes/2026-12-06.html" style="--c:#7700dd"><span class="cal-row-date">12/6</span><span class="cal-row-theme">Anthropic 押注的 AI 服务公司</span></a><a class="cal-row" href="/episodes/2026-12-05.html" style="--c:#0066cc"><span class="cal-row-date">12/5</span><span class="cal-row-theme">The Co-Creation</span></a><a class="cal-row" href="/episodes/2026-12-04.html" style="--c:#dd1111"><span class="cal-row-date">12/4</span><span class="cal-row-theme">Anthropic 推迟预训练，黄仁勋听证，Claude 进客户机房，dots 与 Gemini Tasks 扩大开放</span></a><a class="cal-row" href="/episodes/2026-12-03.html" style="--c:#007744"><span class="cal-row-date">12/3</span><span class="cal-row-theme">记忆、性别和医疗 AI</span></a><a class="cal-row" href="/episodes/2026-12-02.html" style="--c:#004488"><span class="cal-row-date">12/2</span><span class="cal-row-theme">规则写在哪里</span></a><a class="cal-row" href="/episodes/2026-11-30.html" style="--c:#dd1111"><span class="cal-row-date">11/30</span><span class="cal-row-theme">Claude 被指暗中破坏，Aschenbrenner 的信，中国模型发布变慢，OpenAI 反诉苹果</span></a><a class="cal-row" href="/episodes/2026-11-29.html" style="--c:#7700dd"><span class="cal-row-date">11/29</span><span class="cal-row-theme">AI 训练数据这门生意</span></a><a class="cal-row" href="/episodes/2026-11-28.html" style="--c:#0066cc"><span class="cal-row-date">11/28</span><span class="cal-row-theme">The Telephone</span></a><a class="cal-row" href="/episodes/2026-11-26.html" style="--c:#007744"><span class="cal-row-date">11/26</span><span class="cal-row-theme">安静、冷水和尼古丁</span></a><a class="cal-row" href="/episodes/2026-11-25.html" style="--c:#004488"><span class="cal-row-date">11/25</span><span class="cal-row-theme">一个开关，拆成几个</span></a><a class="cal-row" href="/episodes/2026-11-24.html" style="--c:#cc5500"><span class="cal-row-date">11/24</span><span class="cal-row-theme">机器人的本事从哪里来</span></a><a class="cal-row" href="/episodes/2026-11-23.html" style="--c:#dd1111"><span class="cal-row-date">11/23</span><span class="cal-row-theme">黎曼猜想有了机器验证的证明，OpenAI 提议给 AI 设上限，你的提示词被人偷看</span></a><a class="cal-row" href="/episodes/2026-11-22.html" style="--c:#7700dd"><span class="cal-row-date">11/22</span><span class="cal-row-theme">Linear 怎么做到一亿美元年收入</span></a><a class="cal-row" href="/episodes/2026-11-20.html" style="--c:#dd1111"><span class="cal-row-date">11/20</span><span class="cal-row-theme">Anthropic 上市第一天，两家对手同一周发新模型，银行说代理出事你自己负责</span></a><a class="cal-row" href="/episodes/2026-11-19.html" style="--c:#007744"><span class="cal-row-date">11/19</span><span class="cal-row-theme">补剂和证据</span></a><a class="cal-row" href="/episodes/2026-11-18.html" style="--c:#004488"><span class="cal-row-date">11/18</span><span class="cal-row-theme">先在小范围上线</span></a><a class="cal-row" href="/episodes/2026-11-17.html" style="--c:#cc5500"><span class="cal-row-date">11/17</span><span class="cal-row-theme">价值落在哪一层：模型、订阅、按小时付费</span></a><a class="cal-row" href="/episodes/2026-11-16.html" style="--c:#dd1111"><span class="cal-row-date">11/16</span><span class="cal-row-theme">代理开始替你付钱，代理之间开始抢资源，这周看两场考试</span></a><a class="cal-row" href="/episodes/2026-11-15.html" style="--c:#7700dd"><span class="cal-row-date">11/15</span><span class="cal-row-theme">当买家先去问模型</span></a><a class="cal-row" href="/episodes/2026-11-14.html" style="--c:#0066cc"><span class="cal-row-date">11/14</span><span class="cal-row-theme">Big Math</span></a><a class="cal-row" href="/episodes/2026-11-13.html" style="--c:#dd1111"><span class="cal-row-date">11/13</span><span class="cal-row-theme">英伟达换 CEO，谷歌换模型名，Anthropic 开始路演</span></a><a class="cal-row" href="/episodes/2026-11-12.html" style="--c:#007744"><span class="cal-row-date">11/12</span><span class="cal-row-theme">数字之外</span></a><a class="cal-row" href="/episodes/2026-11-11.html" style="--c:#004488"><span class="cal-row-date">11/11</span><span class="cal-row-theme">额度也是产品</span></a><a class="cal-row" href="/episodes/2026-11-10.html" style="--c:#cc5500"><span class="cal-row-date">11/10</span><span class="cal-row-theme">数据：人类视频、审查、财报</span></a><a class="cal-row" href="/episodes/2026-11-09.html" style="--c:#dd1111"><span class="cal-row-date">11/9</span><span class="cal-row-theme">代理去攻，代理去守，融资变难</span></a><a class="cal-row" href="/episodes/2026-11-08.html" style="--c:#7700dd"><span class="cal-row-date">11/8</span><span class="cal-row-theme">画地图 → 预测 → 指挥下一个实验</span></a><a class="cal-row" href="/episodes/2026-11-07.html" style="--c:#0066cc"><span class="cal-row-date">11/7</span><span class="cal-row-theme">Beautiful Particulars</span></a><a class="cal-row" href="/episodes/2026-11-06.html" style="--c:#dd1111"><span class="cal-row-date">11/6</span><span class="cal-row-theme">找漏洞的模型、放代码的地方、建机房的条件</span></a><a class="cal-row" href="/episodes/2026-11-05.html" style="--c:#007744"><span class="cal-row-date">11/5</span><span class="cal-row-theme">练力量，受伤了也别全停</span></a></div>
 </div>
 <style>
 .cal-card{background:var(--card);border:1px solid var(--light);padding:20px;margin-bottom:48px;}

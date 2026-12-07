@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-07",
+    "dow": 1,
+    "topic": "AI",
+    "format": "新闻快报",
+    "title": "OpenAI 和 Anthropic：模型找到了加密的弱点 · OpenAI 声称否定四维光滑庞加莱猜想",
+    "html": "episodes/2026-12-07.html",
+    "mp3": "episodes/2026-12-07.mp3",
+    "headlines": [
+      "OpenAI 和 Anthropic：模型找到了加密的弱点",
+      "OpenAI 声称否定四维光滑庞加莱猜想",
+      "ARC-AGI-2 大奖第一次被领走",
+      "YouTube 不再给纯 AI 歌曲分订阅收入"
+    ],
+    "theme": "OpenAI 与 Anthropic 确认加密弱点，四维庞加莱猜想，ARC-AGI-2 大奖，YouTube 调整 AI 音乐分成"
+  },
+  {
     "date": "2026-12-06",
     "dow": 7,
     "topic": "Podcasts",
@@ -400,21 +416,5 @@
       "数据中心上了选票，OpenAI 发了一份承诺"
     ],
     "theme": "找漏洞的模型、放代码的地方、建机房的条件"
-  },
-  {
-    "date": "2026-11-05",
-    "dow": 4,
-    "topic": "Health",
-    "format": "新闻快报",
-    "title": "The Drive #414：年纪越大，越要会挑动作 · Huberman Lab：Robert Greene，注意力和「慢」",
-    "html": "episodes/2026-11-05.html",
-    "mp3": "episodes/2026-11-05.mp3",
-    "headlines": [
-      "The Drive #414：年纪越大，越要会挑动作",
-      "Huberman Lab：Robert Greene，注意力和「慢」",
-      "FoundMyFitness Aliquot #153：常规验血会漏掉什么",
-      "女性健康：两点补充"
-    ],
-    "theme": "练力量，受伤了也别全停"
   }
 ]

@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-08",
+    "dow": 2,
+    "topic": "Robotics",
+    "format": "新闻快报",
+    "title": "Spirit v1.8：一小时数据能换来多少本事 · 微帆：给机器人做一颗专用芯片",
+    "html": "episodes/2026-12-08.html",
+    "mp3": "episodes/2026-12-08.mp3",
+    "headlines": [
+      "Spirit v1.8：一小时数据能换来多少本事",
+      "微帆：给机器人做一颗专用芯片",
+      "珠海航展上的&quot;大圣&quot;，和 12 月 29 号的出口管制",
+      "短消息"
+    ],
+    "theme": "Spirit v1.8 开源，微帆机器人芯片，珠海航展「大圣」与出口管制"
+  },
+  {
     "date": "2026-12-07",
     "dow": 1,
     "topic": "AI",
@@ -401,20 +417,5 @@
     "mp3": "episodes/2026-11-07.mp3",
     "headlines": [],
     "theme": "Beautiful Particulars"
-  },
-  {
-    "date": "2026-11-06",
-    "dow": 5,
-    "topic": "AI",
-    "format": "新闻快报",
-    "title": "GPT-6 Cyber：948 个能用的提权漏洞 · OpenAI 收购 Pierre：代理写的代码放在哪",
-    "html": "episodes/2026-11-06.html",
-    "mp3": "episodes/2026-11-06.mp3",
-    "headlines": [
-      "GPT-6 Cyber：948 个能用的提权漏洞",
-      "OpenAI 收购 Pierre：代理写的代码放在哪",
-      "数据中心上了选票，OpenAI 发了一份承诺"
-    ],
-    "theme": "找漏洞的模型、放代码的地方、建机房的条件"
   }
 ]

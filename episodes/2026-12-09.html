@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-12-09 · 产品星期三">
+<meta property="og:description" content="Canva 发布 Cora · Anything 关掉 app 生成平台 · Pomelli 用相册做宣传片 · ElevenLabs Flows 加视频剪辑">
+<title>Daily Builders Digest · 2026-12-09 · 产品星期三</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<style id="ep-nav-css">
+#ep-nav-bar{position:fixed;bottom:0;left:0;right:0;background:#0c0c0c;border-top:2px solid #dd1111;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;z-index:200;font-family:'JetBrains Mono',monospace;font-size:11px;padding-bottom:max(10px,env(safe-area-inset-bottom,10px));gap:8px;}
+.epnav-home{color:#f2f0ea;text-decoration:none;letter-spacing:.08em;flex-shrink:0;}
+.epnav-home:hover{color:#dd1111;}
+.epnav-center{display:flex;align-items:center;gap:10px;}
+.epnav-btn{color:#666;text-decoration:none;letter-spacing:.06em;transition:color .15s;flex-shrink:0;}
+.epnav-btn:hover{color:#dd1111;}
+.epnav-btn.off{opacity:.25;pointer-events:none;}
+.epnav-sep{color:#333;flex-shrink:0;}
+.epnav-info{color:#555;font-size:10px;letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:420px){.epnav-info{display:none;}}
+</style>
+</head>
+
+<body>
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · 产品星期三</div>
+  <div class="header-title">PRODUCT<br><span>DIGEST</span></div>
+  <div class="header-meta">
+    <span>📅 2026-12-09</span>
+    <span>🧭 产品星期三</span>
+    <span>◇ 不从零开始</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="dot">●</span>Canva · Cora · 12-08 · 一个助手换掉几个 agent</span><span class="ticker-item"><span class="dot">●</span>Cora · 自有模型 · 成本降 90%</span><span class="ticker-item"><span class="dot">●</span>Canva · 模板更显眼 · AI 放在侧边</span><span class="ticker-item"><span class="dot">●</span>Anything · 12-11 关编辑器 · 01-04 停托管</span><span class="ticker-item"><span class="dot">●</span>Anything · 03-04 前导出 · 推荐迁到 Replit</span><span class="ticker-item"><span class="dot">●</span>Pomelli · 12-07 · 宣传视频 / 精彩片段 / 产品演示</span><span class="ticker-item"><span class="dot">●</span>ElevenLabs Flows · 多轨时间线 · Flows Agent</span><span class="ticker-item"><span class="dot">●</span>Latent Space · Multiply Labs · 一个病人的工厂</span><span class="ticker-item"><span class="dot">●</span>Canva · Cora · 12-08 · 一个助手换掉几个 agent</span><span class="ticker-item"><span class="dot">●</span>Cora · 自有模型 · 成本降 90%</span><span class="ticker-item"><span class="dot">●</span>Canva · 模板更显眼 · AI 放在侧边</span><span class="ticker-item"><span class="dot">●</span>Anything · 12-11 关编辑器 · 01-04 停托管</span><span class="ticker-item"><span class="dot">●</span>Anything · 03-04 前导出 · 推荐迁到 Replit</span><span class="ticker-item"><span class="dot">●</span>Pomelli · 12-07 · 宣传视频 / 精彩片段 / 产品演示</span><span class="ticker-item"><span class="dot">●</span>ElevenLabs Flows · 多轨时间线 · Flows Agent</span><span class="ticker-item"><span class="dot">●</span>Latent Space · Multiply Labs · 一个病人的工厂</span>
+  </div>
+</div>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· 产品星期三 · 不从零开始</span>
+  </div>
+  <audio controls src="2026-12-09.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">今日主线 · 不从零开始</div>
+    <div class="feature-show-name">CORA<br>POMELLI<br><span style="color:#dd1111">EXPORT</span></div>
+    <div class="feature-ep-title">Canva 把模板放到前面，AI 放在侧边；<br>Pomelli 从小商家相册里已有的素材开始；<br>Anything 关停，用户带着代码去别处</div>
+    <div class="feature-guest">Canva · Anything · Google Labs · ElevenLabs · 2026-12-06 / 12-08</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      这周几件事都在问：用户从哪里开始。一个空白的输入框，一个模板，还是自己相册里的照片。<strong>给用户一个能直接改的起点，门槛会低很多。</strong>
+    </div>
+    <div class="feature-tags">
+      <span class="tag">Canva Cora</span><span class="tag">Anything</span><span class="tag">Skydive</span><span class="tag">Replit</span><span class="tag">Google Pomelli</span><span class="tag">Pillowfort</span><span class="tag">ElevenLabs Flows</span><span class="tag">Latent Space</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><div class="stat-label">Canva · 12/08</div><div class="stat-value">Cora · 成本降 90%</div></div>
+      <div class="stat-item"><div class="stat-label">Anything · 12/11</div><div class="stat-value">编辑器关闭</div></div>
+      <div class="stat-item"><div class="stat-label">Pomelli · 12/07</div><div class="stat-value">3 种视频格式</div></div>
+      <div class="stat-item"><div class="stat-label">ElevenLabs</div><div class="stat-value">Flows 视频剪辑</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="section-label" style="margin-top:40px;">🎙 今日播报 · 大雨 × 小苇</div>
+<div class="section-label">开场</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">欢迎来到 Daily Builders Digest，今天是二〇二六年十二月九号，星期三，产品日。我是大雨。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我是小苇。上周我们聊的是规则写在哪里。这周呢？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这周四条。第一条，Canva 昨天发布了新的 AI 助手 Cora，把之前分散的几个 AI 功能合成一个。第二条，做 AI 生成 app 的创业公司 Anything 宣布关掉它的 app 生成平台，离它估值一亿美元才一年多。第三条，谷歌实验室的营销工具 Pomelli 加了三种视频格式，用小商家手机里已有的照片和视频做宣传片。第四条短一点，ElevenLabs 的 Flows 加了视频剪辑。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这四条有什么共同点？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">都跟「用户从哪里开始」有关。Canva 把模板放到更显眼的位置，AI 放在旁边；Pomelli 从你相册里已有的东西开始；Anything 是反过来的情况，平台没了，用户只能把东西搬走，换个地方重新开始。</div></div>
+</div>
+<div class="section-label">01 · Canva 发布 Cora：一个助手，换掉几个 agent</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先说 Canva。十二月八号，Canva 发布了 Cora，一个能在整个平台上用的 AI 助手，可以做海报、网站、表格、演示文稿和图表。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/" target="_blank">Canva launches Cora, a new AI assistant, after layoffs and slowing growth — TechCrunch</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">Canva 之前不是已经有 AI 助手了吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有。今年四月 Canva 改过一版，让 AI 助手能调用各种工具，还能从 Slack、Gmail、谷歌日历和 Drive 里取信息。Canva 自己说，那一版让 AI 用量涨了很多，成本也涨得很厉害，后来不得不暂停了一部分 AI 功能的上线。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">所以 Cora 要解决的是成本问题？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">成本是一个。Cora 跑在 Canva 自己的模型上：十月发布的图像生成模型、一个设计编辑模型，还有去年发布的、能理解和生成可编辑设计的模型。Canva 说这样能把成本降低百分之九十。另一个是结构上的变化。以前 Canva 是给平台的不同部分各配一个 agent，现在换成一个助手，在不同工具之间协调。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">背景是什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">背景不太好。十一月 Canva 裁了百分之二十二的员工，还下调了今年的增长预期。竞争也多：ChatGPT、Gemini、Claude 都能做海报和演示，Adobe、Figma、Gamma 也在做类似的事。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我注意到一个细节。你说模板会更显眼，AI 放在旁边？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，这是我觉得这条新闻里最值得做产品的人注意的地方。Canva 说，为了不让 AI 做出来的设计都长得一样，他们把模板放到了更显眼的位置，AI 助手放在侧边。用户也可以用口语说一个粗略的想法。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">一般的做法是把 AI 输入框放在最中间。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。Canva 反过来，让用户从一个模板开始，而不是从一个空白的输入框开始。还有一句话也值得记下来。Canva 负责 AI 产品的 Danny Wu 说，AI 改变了很多产品驱动增长的方式：Canva 能做白板、演示文稿、代码，但很多用户从来没发现。他们希望 Cora 能让用户知道，在 Canva 里什么都能设计。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">也就是说，AI 助手同时也是一个让用户发现功能的入口。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。Canva 说已经有超过八千万人用过它的 AI 功能，付费用户里三个有两个用过。Cora 这周开始推给免费和付费用户，分 Standard、Premium、Ultra 三档，选不同的模型。</div></div>
+</div>
+<div class="section-label">02 · Anything 关掉 app 生成平台</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第二条。十二月六号 TechCrunch 报道，旧金山的 Anything 要关掉它的 AI app 生成平台。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank">Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation — TechCrunch</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">上周我们刚说完 Rocket 关停。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，这是一周内第二家。Anything 是去年九月拿到的融资，一千一百万美元，估值一亿美元。当时它说上线两周年化收入就到了两百万美元。去年十二月还花了两百万美元买下 anything.com 这个域名。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">时间表是怎样的？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">十二月十一号关掉 app 编辑器；明年一月四号停止托管服务，平台上运行的 app 会下线；三月四号之前用户可以导出或迁移项目，之后代码、数据库和其他资源会被永久删除。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">用户怎么迁移？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">两个办法。一是 Anything 推荐迁到它的竞争对手 Replit。二是把代码、数据库、资源和密钥打包成一个 ZIP 文件导出，再把域名转到别的注册商。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">上周说 Rocket 的时候，我们提了一个问题：平台没了，用户能带走什么。Anything 这次的回答看起来比较完整。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">比较完整，而且给了三个月的时间。另外一个细节：Anything 八月还推出了一个做 AI agent 的平台叫 Skydive，现在也要在一月四号关掉现有平台，退还没用完的预付额度。Anything 在邮件里说，公司会换一个方向，不再做 AI app 生成。具体做什么、为什么关，它没说，联合创始人和投资人也没回复 TechCrunch。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这个赛道现在什么情况？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">TechCrunch 文章最后提到，Replit 和另一家叫 Emergent 的平台，最近开始做广告功能，让用户不用离开平台就能建和投谷歌广告。我的理解是，大家都在找让用户一直留下来的理由。只帮人把 app 做出来，可能不够。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">而 Anything 的用户，现在要去 Replit 重新开始。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。不过这次他们带着代码走，不算从零开始。</div></div>
+</div>
+<div class="section-label">03 · Pomelli：从相册里已有的东西开始</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第三条。十二月七号，谷歌实验室的 Pomelli 加了三种视频格式。Pomelli 是一个给小商家用的免费 AI 营销工具。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/" target="_blank">Pomelli features update — Google Blog</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">哪三种？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第一种是宣传视频：拿几张店面、工作现场或者产品的照片，做成一个竖屏、多个场景的视频，配音乐，文字用你品牌的颜色和字体。第二种是精彩片段：你把手机里拍的原始视频给它，它挑出最好的几段拼起来，可以加字幕和音乐。第三种，各家报道说法不一样，谷歌实验室的推文写的是产品上手演示，也有报道说是一张图做成的循环短片。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这个跟其他 AI 视频工具有什么不一样？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">起点不一样。谷歌实验室的负责人 Josh Woodward 在推特上说得很直接：大多数小商家手机里已经有照片和视频了，卡住他们的是剪辑。所以 Pomelli 不是让你写一段提示词，从零生成一个视频，而是从你已经有的素材开始。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那它做出来的东西能直接发吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">报道里说，生成的视频是草稿，用户自己看过再发。目前只有英文，免费，要年满十八岁，只在 Pomelli 已开放的国家能用。能不能直接发到谷歌广告或者 Instagram，文档里没写。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这跟 Canva 把模板放到前面，其实是一个思路。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。空白的输入框对很多人来说是最难的那一步。给用户一个起点，不管是模板还是他自己的照片，门槛会低很多。</div></div>
+</div>
+<div class="section-label">04 · 短消息：ElevenLabs Flows 加了视频剪辑</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">最后一条短消息。做语音 AI 的 ElevenLabs，给它的可视化工作区 Flows 加了视频剪辑。用户可以在里面生成内容，在多轨时间线上排片段，直接导出成片，不用换到别的软件。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/" target="_blank">Everything That Happened in AI Today (Tuesday, December 8, 2026) — The Neuron</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">还有别的吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">还有两个。一个是 Flows Agent，可以按你写的文字说明把片段剪好。另一个是 Voice Design，生成一个角色的声音以后，可以在多个场景里一直用同一个声音。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">跟 Canva 一样，也是把东西收到一个地方。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。这周 Canva、ElevenLabs 都在做同一件事：让用户从头到尾不用离开自己的产品。</div></div>
+</div>
+<div class="section-label">关注建造者</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">最后是关注建造者。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">今天挑四条。第一条是 Vercel 的 CEO Guillermo Rauch，一千多赞：「每三个月，Vercel 新增的部署量，比它头十年加起来还多。」</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这个数字跟 AI 生成 app 有关系吧？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">他没具体说原因，但这一年用 AI 做网站和 app 的人确实多了很多。有意思的是，同一周 Anything 和 Rocket 都在关。做出来的东西越来越多，做工具的公司却不一定都能活下来。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第二条？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第二条是 Ryo Lu，设计过 Cursor、Notion 和 Stripe，两百九十赞：「高信息密度的界面……放在手机上怎么样？ryOS 现在上架 App Store 了。」他另一条推说，可以在 iPhone、iPad 和 iPhone Duo 上用。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">手机上一般都是信息越少越好。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，所以他是故意反着做。第三条是 YC 的 CEO Garry Tan，两百四十多赞，一句话：「AI 意味着，只要你会说话，你就能做东西。」</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这跟 Canva 说「可以用口语说一个粗略的想法」是一样的。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。第四条是 Josh Woodward，谷歌实验室和 Gemini app 的负责人：「大多数创作工具都逼你从零开始。用谷歌实验室的 Pillowfort，你可以从零做，也可以拿一个有趣的例子，点 Remix，把它变成新的东西。Remix 现在在梗图、视频和游戏里很流行，但我们认为以后会扩展到更多地方。」</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这条正好对上今天的主题。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。播客是 Latent Space 十二月七号这一期，嘉宾是 Multiply Labs 的联合创始人兼 CEO Fred Parietti。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.youtube.com/watch?v=Ra9R_egIXLQ" target="_blank">How to Build a Factory for One Patient — Fred Parietti, Multiply Labs — Latent Space</a></span>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">他们做什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">做生产细胞疗法、基因疗法这类药物的机器人。不是做实验，是药已经发现了以后，怎么无菌地、符合 FDA 规定地生产出来，给一个具体的病人用。他说一个批次可能要在两周里做五六千个操作，只要进去一个细菌，这一批就废了。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">跟产品有什么关系？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有两点。第一，他说生产阶段的流程是固定的，所以不用自动化一万种仪器，只要自动化一个领域里最常用的十到二十种。先找到固定的那部分，再自动化。第二，他们发现，只要还有一步靠人手做，那一步就会变成大部分问题的来源，比如装料和卸料带来的污染，所以他们开始用带轮子的人形机器人来做这一步。还有他们的收费方式：不是一次性收钱，而是按批次收费，药卖得越好，他们赚得越多。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">收费和客户的结果绑在一起。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。</div></div>
+</div>
+<div class="section-label">结尾</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">今天的问题留给大家：你的产品里，新用户第一眼看到的是一个空白的输入框，还是一个能直接改的起点？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">我们下周三见。今天是十二月九号，这里是每日快报。</div></div>
+</div>
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 06:29（12 月 8 日抓取）。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">Latent Space · 2026-12-07</p>
+  <p class="pc-title">How to Build a Factory for One Patient — Fred Parietti, Multiply Labs</p>
+  <p class="pc-summary">Multiply Labs 做生产细胞疗法、基因疗法的机器人：药发现以后，怎么无菌、合规地为一个具体病人生产出来。一个批次两周里有五六千个操作，进去一个细菌就全废。他们只自动化一个领域最常用的 10–20 种仪器；发现剩下的人手步骤（装卸料）是大部分污染来源，于是用带轮子的人形机器人补上。收费按批次，药卖得越好他们赚得越多。</p>
+  <a href="https://www.youtube.com/watch?v=Ra9R_egIXLQ" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">GR</div>
+      <div>
+        <div class="builder-name">Guillermo Rauch</div>
+        <div class="builder-handle">@rauchg · Vercel CEO</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「每三个月，Vercel 新增的部署量，比它头十年加起来还多。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 1,078</span>
+      <a href="https://x.com/rauchg/status/2129983256737259716" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">RL</div>
+      <div>
+        <div class="builder-name">Ryo Lu</div>
+        <div class="builder-handle">@ryolu_ · 设计过 Cursor / Notion / Stripe</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「高信息密度的界面……放在手机上怎么样？ryOS 现在上架 App Store 了。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 290</span>
+      <a href="https://x.com/ryolu_/status/2129983077518922230" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">GT</div>
+      <div>
+        <div class="builder-name">Garry Tan</div>
+        <div class="builder-handle">@garrytan · Y Combinator CEO</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「AI 意味着，只要你会说话，你就能做东西。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 249</span>
+      <a href="https://x.com/garrytan/status/2130125584378528197" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">JW</div>
+      <div>
+        <div class="builder-name">Josh Woodward</div>
+        <div class="builder-handle">@joshwoodward · Google Labs / Gemini App VP</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「大多数创作工具都逼你从零开始。用 Google Labs 的 Pillowfort，你可以从零做，也可以拿一个有趣的例子，点 Remix，把它变成新的东西。Remix 现在在梗图、视频和游戏里很流行，但我们认为以后会扩展到更多地方。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 73</span>
+      <a href="https://x.com/joshwoodward/status/2130138895178506438" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/" target="_blank"><span class="src-icon">LINK</span><span>Canva launches Cora, a new AI assistant, after layoffs and slowing growth — TechCrunch</span></a>
+  <a class="source-link" href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank"><span class="src-icon">LINK</span><span>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation — TechCrunch</span></a>
+  <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/" target="_blank"><span class="src-icon">LINK</span><span>Pomelli features update — Google Blog</span></a>
+  <a class="source-link" href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/" target="_blank"><span class="src-icon">LINK</span><span>Everything That Happened in AI Today (Dec 8, 2026) — The Neuron</span></a>
+  <a class="source-link" href="https://www.youtube.com/watch?v=Ra9R_egIXLQ" target="_blank"><span class="src-icon">LINK</span><span>How to Build a Factory for One Patient — Fred Parietti, Multiply Labs — Latent Space</span></a>
+  <a class="source-link" href="https://x.com/joshwoodward/status/2130022205451026576" target="_blank"><span class="src-icon">X</span><span>Josh Woodward · @joshwoodward · Pomelli</span></a>
+  <a class="source-link" href="https://x.com/rauchg/status/2129983256737259716" target="_blank"><span class="src-icon">X</span><span>Guillermo Rauch · @rauchg</span></a>
+  <a class="source-link" href="https://x.com/ryolu_/status/2129983077518922230" target="_blank"><span class="src-icon">X</span><span>Ryo Lu · @ryolu_</span></a>
+  <a class="source-link" href="https://x.com/garrytan/status/2130125584378528197" target="_blank"><span class="src-icon">X</span><span>Garry Tan · @garrytan</span></a>
+  <a class="source-link" href="https://x.com/joshwoodward/status/2130138895178506438" target="_blank"><span class="src-icon">X</span><span>Josh Woodward · @joshwoodward</span></a>
+</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-09 · 产品星期三</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

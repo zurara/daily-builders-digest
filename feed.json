@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "dow": 3,
+    "topic": "Product",
+    "format": "新闻快报",
+    "title": "01 · Canva 发布 Cora：一个助手，换掉几个 agent · 02 · Anything 关掉 app 生成平台",
+    "html": "episodes/2026-12-09.html",
+    "mp3": "episodes/2026-12-09.mp3",
+    "headlines": [
+      "01 · Canva 发布 Cora：一个助手，换掉几个 agent",
+      "02 · Anything 关掉 app 生成平台",
+      "03 · Pomelli：从相册里已有的东西开始",
+      "04 · 短消息：ElevenLabs Flows 加了视频剪辑"
+    ],
+    "theme": "不从零开始"
+  },
+  {
     "date": "2026-12-08",
     "dow": 2,
     "topic": "Robotics",
@@ -406,16 +422,5 @@
     "mp3": "episodes/2026-11-08.mp3",
     "headlines": [],
     "theme": "画地图 → 预测 → 指挥下一个实验"
-  },
-  {
-    "date": "2026-11-07",
-    "dow": 6,
-    "topic": "Books",
-    "format": "新闻快报",
-    "title": "2026-11-07 今日快报",
-    "html": "episodes/2026-11-07.html",
-    "mp3": "episodes/2026-11-07.mp3",
-    "headlines": [],
-    "theme": "Beautiful Particulars"
   }
 ]

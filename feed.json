@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-10",
+    "dow": 4,
+    "topic": "Health",
+    "format": "新闻快报",
+    "title": "Huberman Lab：大脑里管「分心」的那张网 · The Drive：关节炎不只是「磨损」",
+    "html": "episodes/2026-12-10.html",
+    "mp3": "episodes/2026-12-10.mp3",
+    "headlines": [
+      "Huberman Lab：大脑里管「分心」的那张网",
+      "The Drive：关节炎不只是「磨损」",
+      "Huberman Essentials：用「运动零食」练耐力",
+      "今日健康行动"
+    ],
+    "theme": "注意力、关节炎和耐力"
+  },
+  {
     "date": "2026-12-09",
     "dow": 3,
     "topic": "Product",
@@ -411,16 +427,5 @@
       "BioBasicsBench：代理能看懂实验室的原始数据吗"
     ],
     "theme": "代理去攻，代理去守，融资变难"
-  },
-  {
-    "date": "2026-11-08",
-    "dow": 7,
-    "topic": "Podcasts",
-    "format": "新闻快报",
-    "title": "2026-11-08 今日快报",
-    "html": "episodes/2026-11-08.html",
-    "mp3": "episodes/2026-11-08.mp3",
-    "headlines": [],
-    "theme": "画地图 → 预测 → 指挥下一个实验"
   }
 ]

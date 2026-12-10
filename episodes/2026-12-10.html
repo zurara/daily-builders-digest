@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-12-10 · Health 星期四">
+<meta property="og:description" content="Larry Cahill 讲男女怎么记住同一件事 · 月经周期、避孕药和记忆 · Attia × Ronald Razmi：AI 为什么进不了诊室">
+<title>Health 星期四 · 注意力和关节 · 2026-12-10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<style id="ep-nav-css">
+#ep-nav-bar{position:fixed;bottom:0;left:0;right:0;background:#0c0c0c;border-top:2px solid #dd1111;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;z-index:200;font-family:'JetBrains Mono',monospace;font-size:11px;padding-bottom:max(10px,env(safe-area-inset-bottom,10px));gap:8px;}
+.epnav-home{color:#f2f0ea;text-decoration:none;letter-spacing:.08em;flex-shrink:0;}
+.epnav-home:hover{color:#dd1111;}
+.epnav-center{display:flex;align-items:center;gap:10px;}
+.epnav-btn{color:#666;text-decoration:none;letter-spacing:.06em;transition:color .15s;flex-shrink:0;}
+.epnav-btn:hover{color:#dd1111;}
+.epnav-btn.off{opacity:.25;pointer-events:none;}
+.epnav-sep{color:#333;flex-shrink:0;}
+.epnav-info{color:#555;font-size:10px;letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:420px){.epnav-info{display:none;}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · Health 星期四</div>
+  <div class="header-title">HEALTH<br><span>DIGEST</span></div>
+  <div class="header-meta">
+    <span>📅 2026-12-10</span>
+    <span>🧭 Health 星期四</span>
+    <span>◇ 注意力、关节炎和耐力</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="dot">●</span>Vinod Menon × Huberman · 突显网络决定你注意什么</span>
+    <span class="ticker-item"><span class="dot">●</span>默认模式网络：走神、反刍、反思用的是同一张网</span>
+    <span class="ticker-item"><span class="dot">●</span>没有护栏的生成式 AI 会伤害学习（PNAS）</span>
+    <span class="ticker-item"><span class="dot">●</span>David Felson × Attia · 软骨磨损解释不了关节疼</span>
+    <span class="ticker-item"><span class="dot">●</span>类风湿关节炎：女性约为男性 3 倍，越早治越好</span>
+    <span class="ticker-item"><span class="dot">●</span>骨关节炎：50 岁后女性明显更多</span>
+    <span class="ticker-item"><span class="dot">●</span>GLP-1 减轻骨关节炎疼痛，不只靠减重</span>
+    <span class="ticker-item"><span class="dot">●</span>Andy Galpin · 爬楼梯的「运动零食」</span>
+    <span class="ticker-item"><span class="dot">●</span>Vinod Menon × Huberman · 突显网络决定你注意什么</span>
+    <span class="ticker-item"><span class="dot">●</span>默认模式网络：走神、反刍、反思用的是同一张网</span>
+    <span class="ticker-item"><span class="dot">●</span>没有护栏的生成式 AI 会伤害学习（PNAS）</span>
+    <span class="ticker-item"><span class="dot">●</span>David Felson × Attia · 软骨磨损解释不了关节疼</span>
+    <span class="ticker-item"><span class="dot">●</span>类风湿关节炎：女性约为男性 3 倍，越早治越好</span>
+    <span class="ticker-item"><span class="dot">●</span>骨关节炎：50 岁后女性明显更多</span>
+    <span class="ticker-item"><span class="dot">●</span>GLP-1 减轻骨关节炎疼痛，不只靠减重</span>
+    <span class="ticker-item"><span class="dot">●</span>Andy Galpin · 爬楼梯的「运动零食」</span>
+  </div>
+</div>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· Health 星期四 · 注意力、关节炎和耐力</span>
+  </div>
+  <audio controls src="2026-12-10.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">今日主线 · 大脑和关节都要换个看法</div>
+    <div class="feature-show-name">FOCUS<br>&amp;<br><span style="color:#dd1111">JOINTS</span></div>
+    <div class="feature-ep-title">分心不只是意志力问题，<br>关节疼不只是磨损</div>
+    <div class="feature-guest">Huberman Lab · The Peter Attia Drive · 2026-12-03 / 12-07</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      Vinod Menon 在 Huberman Lab 讲突显网络和默认模式网络怎样决定我们注意什么、怎么走神，ADHD 里这两张网络有什么不同，以及冥想、瑜伽休息术、咖啡因和 AI 家教对专注的影响。David Felson 在 The Drive 讲类风湿和骨关节炎的区别、为什么软骨磨损解释不了疼痛、GLP-1 和二甲双胍这些新方向，还有关节炎的性别差异。Huberman Essentials 里 Andy Galpin 讲用「运动零食」练耐力。FoundMyFitness 本周没有新的公开节目。
+    </div>
+    <div class="feature-tags">
+      <span class="tag">注意力</span><span class="tag">突显网络</span><span class="tag">默认模式网络</span><span class="tag">ADHD</span><span class="tag">瑜伽休息术</span><span class="tag">AI 与学习</span><span class="tag">类风湿关节炎</span><span class="tag">骨关节炎</span><span class="tag">绝经</span><span class="tag">GLP-1</span><span class="tag">运动零食</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item">
+        <div class="stat-label">Huberman Lab · 12/07</div>
+        <div class="stat-value">Vinod Menon · 突显网络 · 默认模式网络 · 注意力失误与 ADHD · 冥想与瑜伽 · 社交媒体与新鲜感 · AI 家教 · 咖啡因与尼古丁 · 瑜伽休息术（文字稿为会员内容，本文用公开的简介、目录和引用论文列表）</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">The Peter Attia Drive #418 · 12/07</div>
+        <div class="stat-value">David Felson · 类风湿 vs 骨关节炎 · 血清阴性漏诊 · 生物制剂与 JAK 抑制剂 · 疼痛来自炎症和力学 · 低剂量放疗 · 手部骨关节炎 · GLP-1 与二甲双胍</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">Huberman Essentials · 12/03 ／ FoundMyFitness</div>
+        <div class="stat-value">Andy Galpin · 运动零食 · 间歇 · 长时间耐力 ／ FMF 本周无公开新节目</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="section-label" style="margin-top:40px;">🎙 今日播报 · 大雨 × 小苇</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">健康星期四，早上好。这周有三期新节目，一期讲大脑，一期讲关节，一期讲耐力训练。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">Rhonda Patrick 这周有吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">没有。FoundMyFitness 最近的公开节目是 11 月 10 号那期讲饱和脂肪的，之后只有会员节目。所以这周第三个位置给了 Huberman 的一期短节目，讲怎么练耐力。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那先讲哪个？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先讲 Huberman 周一那期，斯坦福的 Vinod Menon，讲注意力。然后是 Peter Attia 请的风湿科医生 David Felson，讲关节炎。关节炎在女性里更常见，所以后面有一节女性健康聚焦。</div></div>
+  <div class="section-label">一 · Huberman Lab：大脑里管「分心」的那张网</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Huberman Lab，12 月 7 号，两个多小时。嘉宾 Vinod Menon 是斯坦福精神病学和行为科学系的教授，研究的是大脑里负责注意力的几张网络。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">几张网络？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目里主要讲两张。一张叫<strong>突显网络</strong>，salience network，作用是判断眼前哪件事跟你有关、值得注意。另一张叫<strong>默认模式网络</strong>，default mode network，简称 DMN。你走神、想自己的事、回忆过去的时候，它最活跃。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">所以分心就是 DMN 太活跃？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目没有说得这么简单。目录里有一节专门讲 DMN 的三种状态：走神、抑郁时的反复想同一件事、还有正常的反思。同一张网络，可以帮你想清楚问题，也可以让你陷在一个念头里出不来。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那 ADHD 呢？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目里有一节叫「注意力短暂失误、ADHD 和 DMN」。节目页列的论文里，有一篇是 Menon 团队的随机对照试验：<strong>给 ADHD 儿童用哌甲酯，也就是利他林，可以让大脑网络之间不正常的切换变得正常一些。</strong> 还有一篇 2006 年《Nature Neuroscience》的论文，研究的就是人为什么会突然走神几秒。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">节目里有没有讲手机？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有。有一节讲社交媒体的推荐算法、新鲜感和意外感。还有一节讲发短信，提到我们在等别人回复、预判别人要说什么的时候，DMN 也在工作。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">有什么能用的方法？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目目录里列了几个：冥想，区分向外集中注意和向内集中注意；瑜伽；心流和呼吸；还有一个工具叫<strong>瑜伽休息术</strong>，Yoga Nidra，是用来「关掉注意力」、让大脑放松的。另外有一节讲咖啡因和尼古丁对专注的作用，顺带讲了安慰剂效应。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">「关掉注意力」这个说法挺有意思。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。我们一般只想怎么集中，不想怎么放下。Menon 把「停止投入」和睡眠放在一起讲，意思是注意力也需要休息时间。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我看节目页还提到 AI。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">有一节叫「AI 家教和批判性思维」。节目页引用了一篇 PNAS 论文，题目是<strong>「没有护栏的生成式 AI 会伤害学习：来自高中数学的证据」</strong>。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这对我们这些天天用 AI 的人是个提醒。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">是。AI 帮你把答案给了，你的大脑就少做了一次那份工作。</div></div>
+  <div class="source-inline">📎 <a href="https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon" target="_blank">Master Focus, Learning and Creativity | Dr. Vinod Menon — Huberman Lab, 2026-12-07</a></div>
+  <div class="section-label">二 · The Drive：关节炎不只是「磨损」</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">The Peter Attia Drive 第 418 期，12 月 7 号。嘉宾 David Felson，波士顿大学医学和流行病学教授，主持过 Framingham 骨关节炎研究。他发表过一千多篇论文。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">关节炎分哪几种？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目主要讲两种。<strong>骨关节炎</strong>最常见，美国大约 3500 万人有，成年人里大约七分之一，65 岁以上大约三分之一。<strong>类风湿关节炎</strong>少得多，成年人里不到 1%，它是免疫系统攻击自己的关节。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">类风湿这些年治疗变化大吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">很大。Felson 说，抗 TNF 这类生物制剂出现以后，类风湿关节炎的治疗彻底变了。他的原话是：<strong>早治疗比晚治疗效果好，而且现在的药效果好到能逆转一部分损伤，除非关节已经毁掉了。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那难点在哪？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">一个是诊断。有一类病人血液里查不到常见的抗体，叫血清阴性，很容易被漏诊。另一个是选药。生物制剂和 JAK 抑制剂有很多种，彼此直接对比的试验很少，选哪个常常看价格和经验。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">骨关节炎呢？大家都说是关节用久了磨坏的。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这正是 Felson 要反驳的。<strong>软骨磨损本身解释不了疼痛。</strong> 软骨里没有神经。疼痛更多来自滑膜的炎症、骨髓里的病变，还有关节受力不正常。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那治疗也要换思路？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。他说有效的治疗可能要同时处理两件事：<strong>炎症</strong>和<strong>关节的力学问题</strong>。比如激素注射、低剂量放疗，他也讲了放疗的证据目前互相矛盾。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">有没有新药？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">节目后半段讲了两个。一个是 <strong>GLP-1 类药物</strong>，就是司美格鲁肽那一类。有证据显示它减轻骨关节炎疼痛，<strong>不只是因为体重下降</strong>，可能还有别的机制。另一个是<strong>二甲双胍</strong>，可能对疼痛和软骨流失有帮助。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">掰手指会不会得关节炎？节目里有讲吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">目录最后一节确实提到了掰指关节，不过具体结论在会员版的笔记里，公开页面没写，我就不替他说了。</div></div>
+  <div class="source-inline">📎 <a href="https://peterattiamd.com/davidfelson/" target="_blank">#418 Understanding arthritis | David Felson — The Peter Attia Drive, 2026-12-07</a></div>
+<div class="spotlight"><div class="spotlight-label">◈ 女性健康聚焦 · Women's Health Spotlight</div><div class="spotlight-title">为什么关节炎更常找上女性</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这一节单独讲 Felson 那期里跟女性有关的数字。都来自节目页公开的笔记。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">先说类风湿。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text"><strong>类风湿关节炎在女性中大约是男性的三倍</strong>，中年女性尤其多。年轻男性很少得。年纪大了以后男性也多起来，比例会缩小，但老年女性还是更多。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">骨关节炎呢？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这个更有意思。<strong>50 岁以前，男性的骨关节炎更多</strong>，Felson 认为可能跟运动损伤有关。<strong>50 岁以后，女性明显更多。</strong> 他说这个转折可能跟绝经有关，也可能无关，还不确定。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">50 岁正好是很多人绝经的年纪。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，所以这是一个值得注意的时间点。但节目里他说得很谨慎，没有说就是雌激素下降造成的。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">部位上有区别吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">大体一样，但<strong>手部关节在女性里更常受影响</strong>，髋关节男女差不多。节目里还有一节专门讲手部骨关节炎：有遗传因素，有性别差异，会影响手的功能。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那对女性听众，有什么实际意义？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">我从节目里能确定的是三件事。第一，类风湿是越早治越好，如果手指关节早上僵硬、肿、持续很久，不要一直忍着，去看风湿科。第二，血液检查是阴性不代表一定不是类风湿，节目里专门讲了血清阴性容易被漏诊。第三，50 岁前后，如果关节开始疼，这不是「老了就这样」，现在有比止痛药更多的选择。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这些需要医生判断吧。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">是。我们只是说节目里讲了什么，具体怎么治要问医生。</div></div>
+  <div class="source-inline">📎 <a href="https://peterattiamd.com/davidfelson/" target="_blank">#418 Understanding arthritis | David Felson — The Peter Attia Drive, 2026-12-07</a></div>
+</div>
+  <div class="section-label">四 · Huberman Essentials：用「运动零食」练耐力</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第三期是 Huberman 12 月 3 号的短节目，三十多分钟，嘉宾是运动生理学家 Andy Galpin，从以前的长节目里剪出来的。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">「运动零食」是什么？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">exercise snacks。意思是<strong>一天里分几次，每次做一两分钟的高强度活动</strong>，比如快速爬几层楼梯。节目页引用了两篇论文，一篇讲运动零食改善心血管和代谢健康，一篇专门研究<strong>爬楼梯的运动零食能不能提高心肺能力</strong>。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那长时间的有氧还要做吗？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">要。节目把耐力分成几类：短的冲刺和间歇、最大有氧输出、还有长时间的稳定训练。Galpin 的意思是一周里把这几种组合起来，这样代谢更灵活，对长寿也有好处。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">对没时间去健身房的人，运动零食最友好。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，所以今天的行动建议就用它。</div></div>
+  <div class="source-inline">📎 <a href="https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin" target="_blank">Essentials: How to Build Physical Fitness &amp; Endurance | Dr. Andy Galpin — Huberman Lab, 2026-12-03</a></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">FoundMyFitness 那边呢？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">公开节目这周没有。会员节目最近一期是 11 月 24 号，讲怎么训练心理健康。下周有更新我们再讲。</div></div>
+  <div class="section-label">五 · 关注建造者</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">建造者这两天在聊 Claude 接入 QuickBooks、Google 的 Nano Banana 3。跟健康直接相关的没有，我挑了三条跟「注意力」和「工作方式」有关的，正好接上 Menon 那期。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第一条？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">YC 的 Garry Tan。他说他现在对代理最常用的一个词是 <strong>skillify</strong>，意思是让代理把一件事的做法写进自己的技能文件，以后照这个做。他说<strong>上下文学习是最被低估的能力</strong>。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这有点像人把一件事练成习惯，就不用每次都花注意力。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第二条，Peter Yang。他说：<strong>以前是会太多、文档太多、上线太少。现在代理和团队一直在上线，很多领导根本不知道发出去了什么。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">注意力不够用，从个人变成了整个团队的问题。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">第三条，Nan Yu，以前在 Linear 做产品，现在在 OpenAI 做 Codex。他说：<strong>代理越聪明，软件应该越笨。对老牌公司最大的考验，是愿不愿意砍掉老用户喜欢的功能。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">少一点功能，也就少一点让人分心的东西。</div></div>
+  <div class="source-inline">📎 <a href="https://x.com/garrytan/status/2130360804856004849" target="_blank">Garry Tan on X</a><br>📎 <a href="https://x.com/petergyang/status/2130426069107019928" target="_blank">Peter Yang on X</a><br>📎 <a href="https://x.com/thenanyu/status/2130479161462673828" target="_blank">Nan Yu on X</a></div>
+  <div class="section-label">六 · 今日健康行动</div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">今天的行动：<strong>今天找三个时间，各爬一次楼梯，每次一到两分钟，爬到有点喘。</strong></div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">为什么是楼梯？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Galpin 那期引用的研究就是爬楼梯的运动零食。不用换衣服，不用去健身房，开会间隙就能做。还有一个好处：从座位上站起来、离开屏幕，也是给注意力一次休息，这是 Menon 那期讲的。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">膝盖不好的人呢？</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">那就换成快走，或者在原地做一分钟深蹲。如果关节已经在疼，先问医生。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">好，今天就到这里。</div></div>
+  <div class="script-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">健康星期四，我们下周见。</div></div>
+</div>
+
+<div class="insight-box">
+  <div class="insight-label">◈ 今日五条要点</div>
+  <div class="insight-title">FOCUS · JOINTS · ENDURANCE</div>
+  <div class="insight-item"><span class="insight-num">01</span><span>突显网络判断什么值得注意；默认模式网络在走神、反刍和反思时都活跃。注意力也需要「关掉」和休息。</span></div>
+  <div class="insight-item"><span class="insight-num">02</span><span>Menon 引用的 PNAS 研究：没有护栏的生成式 AI 会伤害高中生的数学学习。</span></div>
+  <div class="insight-item"><span class="insight-num">03</span><span>Felson：骨关节炎的疼痛主要来自滑膜炎症、骨髓病变和异常受力，不只是软骨磨损；治疗要同时处理炎症和力学。</span></div>
+  <div class="insight-item"><span class="insight-num">04</span><span>类风湿关节炎在女性中约为男性 3 倍；骨关节炎 50 岁前男性多，50 岁后女性明显更多，手部更常受累。</span></div>
+  <div class="insight-item"><span class="insight-num">05</span><span>GLP-1 类药物减轻骨关节炎疼痛可能不只靠减重；一天几次一两分钟的爬楼梯就是一种「运动零食」。</span></div>
+</div>
+
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 05:10。本期推文主要在聊 Claude 接入 QuickBooks 和 Nano Banana 3；播客源只有一期 Latent Space（Agentic Commerce），与健康无关，播客卡改用本周 Huberman Lab 最新一期。跟健康直接相关的推文没有，挑了三条跟「注意力」和「工作方式」有关的。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">Huberman Lab · 2026-12-07</p>
+  <p class="pc-title">Master Focus, Learning and Creativity | Dr. Vinod Menon</p>
+  <p class="pc-summary">斯坦福的 Vinod Menon 讲大脑里负责注意力的几张网络：突显网络决定什么值得注意，默认模式网络在走神和反思时活跃，ADHD 里两者的切换不一样。节目还讲了冥想、瑜伽休息术、咖啡因，以及没有护栏的 AI 怎样影响学习。</p>
+  <a href="https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">GT</div>
+      <div>
+        <div class="builder-name">Garry Tan</div>
+        <div class="builder-handle">@garrytan · President &amp; CEO @ycombinator</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「我最近对代理最常用的魔法词是 skillify。想让代理把一件事做得更好，它会把做法记进自己的技能文件，以后就照这样做。上下文学习是最被低估的能力。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 272</span>
+      <a href="https://x.com/garrytan/status/2130360804856004849" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">PY</div>
+      <div>
+        <div class="builder-name">Peter Yang</div>
+        <div class="builder-handle">@petergyang · AI 教程与访谈</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「AI 之前：会太多、文档太多、上线太少。AI 之后：代理和团队一直在上线，很多领导根本不知道发出去了什么。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 55</span>
+      <a href="https://x.com/petergyang/status/2130426069107019928" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">NY</div>
+      <div>
+        <div class="builder-name">Nan Yu</div>
+        <div class="builder-handle">@thenanyu · Codex @OpenAI，前 @linear</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「代理越聪明，软件应该越笨。对老牌公司最大的考验，是愿不愿意砍掉老用户喜欢的功能。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 55</span>
+      <a href="https://x.com/thenanyu/status/2130479161462673828" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="disclaimer">
+  ⚠️ 本期内容基于各播客公开的节目页面、章节目录和引用论文列表整理，属于科普性质的转述与讨论，<strong>不构成任何医疗建议、诊断或治疗方案</strong>。Huberman Lab 文字稿为会员内容，本文对 Menon 那期的描述来自节目简介、章节标题和引用论文题目，不是他的原话。The Drive #418 的数字来自节目页公开的笔记预览。关节疼痛、晨僵或任何用药问题，请咨询医生。
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon" target="_blank"><span class="src-icon">Huberman</span><span>Master Focus, Learning and Creativity | Dr. Vinod Menon — Huberman Lab, 2026-12-07</span></a>
+  <a class="source-link" href="https://www.pnas.org/doi/10.1073/pnas.2422633122" target="_blank"><span class="src-icon">PNAS</span><span>Generative AI without guardrails can harm learning: Evidence from high school mathematics</span></a>
+  <a class="source-link" href="https://www.sciencedirect.com/science/article/pii/S1053811922004517" target="_blank"><span class="src-icon">NeuroImage</span><span>Methylphenidate remediates aberrant brain network dynamics in children with ADHD (RCT)</span></a>
+  <a class="source-link" href="https://peterattiamd.com/davidfelson/" target="_blank"><span class="src-icon">The Drive</span><span>#418 ‒ Understanding arthritis | David Felson, M.D., M.P.H. — The Peter Attia Drive, 2026-12-07</span></a>
+  <a class="source-link" href="https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin" target="_blank"><span class="src-icon">Huberman</span><span>Essentials: How to Build Physical Fitness &amp; Endurance | Dr. Andy Galpin — 2026-12-03</span></a>
+  <a class="source-link" href="https://cdnsciencepub.com/doi/10.1139/apnm-2018-0675" target="_blank"><span class="src-icon">APNM</span><span>Do stair climbing exercise "snacks" improve cardiorespiratory fitness?</span></a>
+  <a class="source-link" href="https://www.foundmyfitness.com/episodes" target="_blank"><span class="src-icon">FMF</span><span>FoundMyFitness Episodes（本周无公开新节目）</span></a>
+  <a class="source-link" href="https://x.com/garrytan/status/2130360804856004849" target="_blank"><span class="src-icon">X</span><span>Garry Tan on X</span></a>
+  <a class="source-link" href="https://x.com/petergyang/status/2130426069107019928" target="_blank"><span class="src-icon">X</span><span>Peter Yang on X</span></a>
+  <a class="source-link" href="https://x.com/thenanyu/status/2130479161462673828" target="_blank"><span class="src-icon">X</span><span>Nan Yu on X</span></a>
+</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-10 · Health 星期四</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

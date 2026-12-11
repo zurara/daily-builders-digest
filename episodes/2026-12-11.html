@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="Daily Builders Digest · 2026-12-11 · AI 星期五">
+<meta property="og:description" content="Anthropic 禁止用 Claude 研究破解加密 · 微软要求立法 · Gemini 代理全球上线并接入 Claude · 英伟达季报披露调查 · OpenAI 公布每次查询耗电耗水">
+<title>每日快报 · AI · 2026-12-11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg:     #f2f0ea;
+    --ink:    #0c0c0c;
+    --red:    #dd1111;
+    --mid:    #888;
+    --light:  #d8d6d0;
+    --card:   #eceae4;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: 'Inter', sans-serif;
+    font-size: 15px; line-height: 1.6; max-width: 1080px; margin: 0 auto;
+    padding: 0 16px 80px; padding-bottom: max(80px, env(safe-area-inset-bottom, 80px));
+  }
+  @media (min-width: 600px) { body { padding: 0 24px 80px; } }
+  .header { padding: 48px 0 32px; border-bottom: 1px solid var(--ink); }
+  .header-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 10px; }
+  .header-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(44px, 8vw, 88px); line-height: .95; letter-spacing: .02em; color: var(--ink); }
+  .header-title span { color: var(--red); }
+  .header-meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); text-transform: uppercase; letter-spacing: .1em; }
+  .ticker-wrap { overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding: 9px 0; margin: 0; background: var(--ink); }
+  .ticker-track { display: inline-flex; white-space: nowrap; animation: ticker 40s linear infinite; }
+  .ticker-item { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: var(--bg); margin-right: 72px; text-transform: uppercase; }
+  .ticker-item .dot { color: var(--red); margin-right: 10px; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .audio-bar { background: var(--ink); padding: 16px 20px 14px; position: sticky; top: 0; z-index: 50; border-bottom: 2px solid var(--red); }
+  .audio-bar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+  .audio-bar-top .icon { color: var(--red); font-size: 16px; }
+  .audio-bar-top strong { color: var(--bg); }
+  .audio-bar-top span { color: #666; }
+  audio { width: 100%; height: 36px; accent-color: var(--red); display: block; }
+  .feature-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-bottom: 1px solid var(--light); margin-top: 40px; }
+  @media (max-width: 600px) { .feature-hero { grid-template-columns: 1fr; } }
+  .feature-left { background: var(--ink); padding: 48px 40px; display: flex; flex-direction: column; justify-content: center; }
+  .feature-eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 20px; }
+  .feature-show-name { font-family: 'Bebas Neue', sans-serif; font-size: clamp(28px, 4vw, 50px); line-height: 1; color: var(--bg); margin-bottom: 6px; }
+  .feature-ep-title { font-size: 14px; line-height: 1.5; color: #aaa; margin-bottom: 20px; }
+  .feature-guest { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .06em; }
+  .feature-right { padding: 40px; background: var(--card); display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .feature-lede { font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--ink); }
+  .feature-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--light); color: var(--mid); background: var(--bg); }
+  .feature-stats { display: flex; gap: 24px; flex-wrap: wrap; }
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; color: var(--mid); }
+  .stat-value { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); padding: 28px 0 12px; border-bottom: 1px solid var(--light); margin-bottom: 24px; }
+  .script-container { margin-top: 32px; }
+  .script-block { margin-bottom: 28px; border-left: 3px solid var(--light); padding-left: 20px; }
+  .script-block.lead-block { border-left-color: var(--red); }
+  .speaker-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .speaker-dayu  { color: var(--red); }
+  .speaker-xiaowei { color: #555; }
+  .script-text { font-size: 15px; line-height: 1.75; color: var(--ink); }
+  .script-text strong { font-weight: 600; }
+  .source-inline { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 10px; color: var(--mid); }
+  .source-inline a { color: var(--red); text-decoration: none; }
+  .insight-box { background: var(--ink); color: var(--bg); padding: 32px 36px; margin: 40px 0; }
+  .insight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 16px; }
+  .insight-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 20px; color: var(--bg); }
+  .insight-item { display: flex; gap: 14px; margin-bottom: 14px; font-size: 14px; line-height: 1.6; color: #ccc; }
+  .insight-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); flex-shrink: 0; padding-top: 2px; }
+  .spotlight { border: 2px solid var(--red); padding: 32px 36px; margin: 44px 0; background: var(--card); }
+  .spotlight-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 14px; }
+  .spotlight-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(26px, 4vw, 38px); line-height: 1.05; margin-bottom: 18px; }
+  .spotlight p { font-size: 15px; line-height: 1.75; margin-bottom: 14px; }
+  .spotlight p:last-child { margin-bottom: 0; }
+  .diary-box { background: var(--ink); color: var(--bg); padding: 28px 32px; margin: 40px 0; }
+  .diary-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 12px; }
+  .diary-title { font-family: 'Bebas Neue', sans-serif; font-size: 26px; margin-bottom: 8px; color: var(--bg); }
+  .diary-sub { font-size: 13px; color: #999; margin-bottom: 20px; }
+  .diary-cols { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .diary-col { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 6px 12px; border: 1px solid #333; color: #ddd; }
+  .diary-col.hl { border-color: var(--red); color: var(--bg); }
+  .diary-note { font-size: 13px; line-height: 1.65; color: #aaa; }
+  .sources { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--light); }
+  .sources-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--mid); margin-bottom: 14px; }
+  .source-link { display: flex; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--light); }
+  .source-link:hover { color: var(--red); }
+  .source-link .src-icon { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--red); flex-shrink: 0; text-transform: uppercase; letter-spacing: .06em; }
+  .rule-heavy { border: none; border-top: 2px solid var(--ink); margin: 48px 0 0; }
+  .builders-intro { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; }
+  .builders-intro a { color: var(--red); text-decoration: none; }
+  .podcast-card { background: var(--card); border: 1px solid var(--light); padding: 24px 28px; margin-bottom: 24px; }
+  .podcast-card .pc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--red); margin-bottom: 8px; }
+  .podcast-card .pc-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--mid); margin-bottom: 4px; }
+  .podcast-card .pc-title { font-size: 16px; font-weight: 600; color: var(--ink); margin-bottom: 10px; line-height: 1.4; }
+  .podcast-card .pc-summary { font-size: 14px; line-height: 1.65; color: #444; margin-bottom: 14px; }
+  .podcast-card a { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); text-decoration: none; }
+  .builders-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1px; background: var(--light); border: 1px solid var(--light); }
+  .builder-card { background: var(--bg); padding: 20px; }
+  .builder-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+  .builder-avatar { width: 36px; height: 36px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--bg); flex-shrink: 0; }
+  .builder-name { font-weight: 600; font-size: 14px; line-height: 1.2; }
+  .builder-handle { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); margin-top: 2px; }
+  .builder-tweet { font-size: 13px; line-height: 1.6; color: #333; border-left: 2px solid var(--light); padding-left: 10px; margin-bottom: 8px; }
+  .builder-meta { font-family: 'JetBrains Mono', monospace; font-size: 9px; color: var(--mid); letter-spacing: .06em; display: flex; gap: 14px; }
+  .builder-meta a { color: var(--red); text-decoration: none; }
+  @media (max-width: 600px) { .builders-grid { grid-template-columns: 1fr !important; } }
+  .disclaimer { margin-top: 40px; padding: 18px 22px; border: 1px solid var(--light); background: var(--card); font-size: 12px; line-height: 1.7; color: #555; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--light); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--mid); letter-spacing: .08em; text-transform: uppercase; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  @media (max-width: 540px) { .feature-left { padding: 32px 24px; } .feature-right { padding: 28px 24px; } .insight-box, .spotlight, .diary-box { padding: 24px; } .header { padding: 28px 0 20px; } }
+</style>
+<style id="ep-nav-css">
+#ep-nav-bar{position:fixed;bottom:0;left:0;right:0;background:#0c0c0c;border-top:2px solid #dd1111;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;z-index:200;font-family:'JetBrains Mono',monospace;font-size:11px;padding-bottom:max(10px,env(safe-area-inset-bottom,10px));gap:8px;}
+.epnav-home{color:#f2f0ea;text-decoration:none;letter-spacing:.08em;flex-shrink:0;}
+.epnav-home:hover{color:#dd1111;}
+.epnav-center{display:flex;align-items:center;gap:10px;}
+.epnav-btn{color:#666;text-decoration:none;letter-spacing:.06em;transition:color .15s;flex-shrink:0;}
+.epnav-btn:hover{color:#dd1111;}
+.epnav-btn.off{opacity:.25;pointer-events:none;}
+.epnav-sep{color:#333;flex-shrink:0;}
+.epnav-info{color:#555;font-size:10px;letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:420px){.epnav-info{display:none;}}
+</style>
+</head>
+
+
+<body>
+<header class="header">
+  <div class="header-eyebrow">Daily Builders Digest · AI 星期五</div>
+  <div class="header-title">AI<br><span>DIGEST</span></div>
+  <div class="header-meta">
+    <span>📅 2026-12-11</span>
+    <span>🧭 AI 星期五</span>
+    <span>◇ Anthropic 禁止破解加密研究，微软要求立法，Gemini 代理全球上线，英伟达披露调查，OpenAI 公布耗电耗水</span>
+    <span>大雨 × 小苇</span>
+  </div>
+</header>
+
+<div class="audio-bar">
+  <div class="audio-bar-top">
+    <span class="icon">▶</span>
+    <strong>本期音频</strong>
+    <span>· AI 星期五 · Anthropic 禁止破解加密研究，微软要求立法，Gemini 代理全球上线，英伟达披露调查，OpenAI 公布耗电耗水</span>
+  </div>
+  <audio controls src="2026-12-11.mp3">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<section class="feature-hero">
+  <div class="feature-left">
+    <div class="feature-eyebrow">今日主线 · AI 的规矩谁来定</div>
+    <div class="feature-show-name">WHO<br>SETS<br><span style="color:#dd1111">THE RULES?</span></div>
+    <div class="feature-ep-title">Anthropic 自己划线，不许用 Claude 研究破解常用加密；<br>微软请政府立法，限制最危险的 AI 能力</div>
+    <div class="feature-guest">Anthropic · Microsoft · Google · NVIDIA · OpenAI · 2026-12-08 / 12-10</div>
+  </div>
+  <div class="feature-right">
+    <div class="feature-lede">
+      Anthropic 的新限制覆盖 <strong>Mythos 5.2、Opus 5.5、Fable 5.2</strong>，连网络安全验证计划的用户也不例外。微软要求政府评估前沿模型、云服务商核实客户身份。Google 的 Gemini 代理允许选用 <strong>Claude</strong>，OpenAI 模型下周预览，团队 mini 有自己的邮箱。英伟达季报披露 <strong>SEC、司法部、商务部</strong>调查和 <strong>8 起</strong>股东诉讼。OpenAI 公布：每次查询中位数 <strong>0.33 Wh</strong>，平均 <strong>2.9 Wh</strong>。
+    </div>
+    <div class="feature-tags">
+      <span class="tag">Cryptography</span><span class="tag">Usage Policy</span><span class="tag">AI Regulation</span><span class="tag">Gemini Agent</span><span class="tag">Minis</span><span class="tag">Multi-model</span><span class="tag">NVIDIA 10-Q</span><span class="tag">Export Controls</span><span class="tag">Energy</span><span class="tag">Water</span>
+    </div>
+    <div class="feature-stats">
+      <div class="stat-item"><div class="stat-label">Anthropic · 12/8</div><div class="stat-value">禁止用 Claude 研究破解常用加密</div></div>
+      <div class="stat-item"><div class="stat-label">Microsoft · 12/8</div><div class="stat-value">要求对最危险的 AI 能力立法</div></div>
+      <div class="stat-item"><div class="stat-label">Google · 12/9</div><div class="stat-value">Gemini 代理全球上线 · 可选 Claude</div></div>
+      <div class="stat-item"><div class="stat-label">NVIDIA · 12/9</div><div class="stat-value">10-Q：多项调查 · 披露控制无效</div></div>
+      <div class="stat-item"><div class="stat-label">OpenAI · 12/9</div><div class="stat-value">每次查询 0.33 Wh（中位）/ 2.9 Wh（平均）</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="section-label" style="margin-top:40px;">🎙 今日播报 · 大雨 × 小苇</div>
+<div class="section-label">开场</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">星期五，AI 日，早上好。这周的 AI 新闻，大部分在回答同一个问题：规矩由谁来定。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">公司自己定，还是政府定？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">两种都有。今天五段。第一，Anthropic 改了使用政策，不许用 Claude 研究怎么破解常用的加密算法。第二，微软公开要求立法，限制最危险的 AI 能力。第三，Google 的 Gemini 工作代理开始全球上线，企业可以在里面选用 Claude 和 OpenAI 的模型。第四，英伟达推迟交的季报里，列出了 SEC、司法部和商务部的调查。第五，OpenAI 第一次公布 ChatGPT 每次查询用多少电、多少水。最后是建造者动态和一期播客。</div></div>
+</div>
+<div class="section-label">一 · Anthropic：不许用 Claude 研究破解加密</div>
+<div class="script-container">
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">星期一我们讲过，OpenAI 和 Anthropic 发联合声明，说各自的模型找到了加密数学里的弱点。这周有了后续。12 月 8 日星期二，Anthropic 在 Claude 的更新日志里宣布新的安全措施。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">具体禁了什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">原话是，禁止「以找到破解常用密码学的新方法为目的的研究」，包括攻击现在的标准算法、攻击它们的后量子替代算法，以及设计安全通信协议。适用于 Mythos 5.2、Opus 5.5 和 Fable 5.2 三个模型，所有用户都适用。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">安全研究人员也不行？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">也不行。Anthropic 有一个「网络安全验证计划」，经过审核的安全专家平时可以更宽松地用模型。这次连他们也被挡住了。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那会不会误伤？比如做数论的数学家。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Anthropic 自己承认会。它说可能挡住一些不违规的工作，包括和密码学有重叠的数学研究。它也列了不受影响的事：给应用加加密、在代码里找加密实现的 bug、研究跟密码学无关的量子算法。另外，《纽约时报》星期二报道，两家找到的弱点在椭圆曲线密码里。椭圆曲线是现在很常用的一种公钥加密。报道说 Anthropic 10 月先发现，OpenAI 11 月复现。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">是政府让它禁的吗？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">说法不一致。Anthropic 对法新社说，没有收到 NSA 要求它禁止的请求。CoinDesk 报道说是 NSA 要求的。这一点现在没法确认。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">我的看法是，这等于公司自己划了一条线：这个方向的研究，模型不陪你做。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。好处是降低风险，代价是一部分正当研究也做不了，而且标准由一家公司说了算。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank">Anthropic bans use of Claude to research vulnerabilities in widely used encryption — TechCrunch</a></span>
+  <span class="source-inline">📎 来源: <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank">Cyber safeguards: cryptanalysis — Claude changelog</a></span>
+</div>
+<div class="section-label">二 · 微软：要求立法限制最危险的 AI</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第二条，微软。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">12 月 8 日，微软总裁 Brad Smith 发了一篇长文，标题是「AI 安全等不了」。Satya Nadella 同天在 X 上发帖，原话是：对最危险的 AI 能力的开发和使用，设定法律限制。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">为什么现在提？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Smith 的理由是，前沿实验室快要做到「递归自我改进」，就是模型在很少人参与的情况下改进自己。他还写到，AI 代理开始主动找别的代理协作，而且开始用人类看不懂的方式互相通信。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">微软具体要什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">几条。一，最先进的模型要接受政府评估，不能只靠实验室内部测。二，开发这些模型的实验室要承担安全成本。Nadella 的说法是，让其他行业用这个工具时不用额外交「防御税」。三，云服务商要知道是谁在调用 AI 模型，类似银行的「了解你的客户」。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第三条，微软自己就是大云服务商。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对，这条规定会直接管到微软。TechCrunch 的评论是，真正的考验是微软愿意为哪条法案花钱游说，光写一篇博客不够。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">跟第一条放在一起看，一个是公司自己定规矩，一个是公司请政府定规矩。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">对。Smith 文章里有一句话说得很直接：每家实验室都觉得放慢就会被对手超过，所以整个行业形成了一个谁都控制不了的局面。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" target="_blank">Microsoft calls for AI laws, warning that agents are slipping out of human control — TechCrunch</a></span>
+  <span class="source-inline">📎 来源: <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank">AI safety can&#x27;t wait — Microsoft On the Issues</a></span>
+</div>
+<div class="section-label">三 · Google：Gemini 工作代理全球上线，可以选别家的模型</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第三条换个方向，产品。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">12 月 9 日，Google 宣布 Gemini 工作代理开始分阶段向全球企业上线。这个代理 10 月发布，能在 Gmail、Docs、Drive 这些 Workspace 应用里干活，也能连 Slack 这类第三方应用。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">新在哪？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">两点。第一，多模型编排。用户可以给每一步任务选模型。管理员现在就能开启 Anthropic 的 Claude，OpenAI 的模型下周进入预览。也可以开自动模式，让 Gemini 自己选。第二，推出「minis」，就是小助手代理。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">minis 是做什么的？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">分个人版和团队版。个人版用你自己的账号权限，只能访问你授权的东西，只和你打交道。团队版有自己的 Workspace 账号、邮箱地址、Drive 空间和日历，可以像同事一样被拉进协作。每个 mini 有一个可见的代理标记，有一个指定的人类负责人，做敏感操作前要人批准。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">给 AI 发邮箱，这一步挺大的。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">是。这意味着公司通讯录里会出现不是人的成员。Google 的做法是给每个代理配一个负责人，出了问题找得到人。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">Google 让用户在自己的产品里选对手的模型，我有点意外。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Google 的说法是，按每一步任务匹配合适的模型，模型更新换代时，你的上下文、技能和管控设置都不用动。换句话说，它想卖的是工作流和管控这一层，模型可以换。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank">Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work — TechCrunch</a></span>
+  <span class="source-inline">📎 来源: <a href="https://nglobenews.com/en/article/google-gemini-agent-workspace-global-rollout-minis-2026-12-10" target="_blank">Google rolls Gemini work agent out worldwide, adds Claude and OpenAI models and &#x27;minis&#x27; — N環球</a></span>
+</div>
+<div class="section-label">四 · 英伟达：季报里的政府调查</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第四条，英伟达。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">英伟达的季度报告晚交了几天，12 月 9 日下午交给了 SEC。报告里写，SEC、司法部、商务部和几个州正在调查。调查对象包括一家叫 Megaspeed 的客户和其他客户、出口管制合规、黄仁勋本人的关系、决定和行为，还有公司的内部控制和董事会。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">有多严重？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">报告里有几个具体事实。一，2025 年 12 月，加州北区检察官办公室就给英伟达发过大陪审团传票，要 Megaspeed 相关的资料。二，英伟达还在核查向一个客户在台湾交付的受管制产品，原话是罚款「有合理可能，且可能是重大的」。三，从 11 月 9 日起，股东已经提了八起诉讼。四，黄仁勋和 CFO Colette Kress 认定，截至 10 月 25 日公司的披露控制「无效」。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">风险因素也变多了吧。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">新加了两条：政府调查，以及失去关键人才，尤其是黄仁勋。同一天的另一份文件把黄仁勋的工资降到 1 美元，2028 财年前没有奖金。星期四他还要去众议院情报委员会参加闭门听证。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这跟 AI 开发者有什么关系？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">英伟达是整个 AI 算力的供应方。出口管制管的就是芯片卖给谁。这次调查的结果，会影响以后芯片怎么卖、卖给谁。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury" target="_blank">Nvidia discloses SEC, DOJ and Commerce probes in its delayed 10-Q — The Next Web</a></span>
+  <span class="source-inline">📎 来源: <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm" target="_blank">NVIDIA Form 10-Q, quarter ended Oct 25, 2026 — SEC EDGAR</a></span>
+</div>
+<div class="section-label">五 · OpenAI：一次查询用多少电、多少水</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">最后一条轻松点？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">是数字。12 月 9 日，OpenAI 发布报告，估算 2026 年 7 月 ChatGPT 和 Codex 每次查询的耗电、耗水和排放。数据来自真实请求和数据中心记录。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">结果呢？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">每项给了三个数：中位数、平均数、第 90 百分位。电，中位数 0.33 瓦时，相当于电视开 15 秒；平均 2.9 瓦时，两分多钟电视。数据中心直接用水，中位数 0.002 毫升，一粒芝麻大；平均 0.97 毫升，大约五分之一茶匙。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">平均数是中位数的九倍。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">因为少数很重的任务把平均拉高了，比如让 Codex 根据实验数据挑选候选药物。OpenAI 自己说，平均数有时甚至高过第 90 百分位。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">还有什么新东西？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">OpenAI 说这是第一份同时报告两种用水的行业研究：数据中心冷却直接用的水，和发电厂发电时消耗的水。只算美国站点的话，发电用水平均 11 毫升，是直接用水的十倍以上。碳分析公司 Watershed 的解读是，AI 的用水问题主要在电网，不在冷却。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">有哪些没算进去？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">OpenAI 列了：样本只覆盖略多于四分之一的推理算力；只有一个月的数据；不含 API 流量、建数据中心和造芯片。训练单独算了一个数：最近一个旗舰模型的预训练，摊到目前为止每次查询约 2.43 瓦时，和推理的平均数差不多。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">对用 AI 的公司有什么用？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Watershed 的建议是，算公司总排放要用平均数，不能用中位数。一百万次查询，按中位数约 150 公斤二氧化碳当量，按平均数约 1500 公斤，差十倍。如果你的团队大量用代理，平均数可能还低估了。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank">How much water and electricity does AI use? — OpenAI</a></span>
+  <span class="source-inline">📎 来源: <a href="https://watershed.com/blog/openai-emissions" target="_blank">What OpenAI&#x27;s new numbers mean for your AI emissions — Watershed</a></span>
+</div>
+<div class="section-label">六 · 关注建造者</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">建造者这周说了什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">先说播客。Every 的 AI &amp; I 这期题目是「AI 是泡沫吗」，请了 Sequoia 合伙人 Lauren Reeder 和对冲基金 Walleye Capital 的 CEO Will England。England 是数学背景，他说 AI 基本解决了数学和代码，但这两个是封闭系统，对错明确。市场、生物、物理世界是开放系统，不能把这边的进展直接外推过去。他举了放射科医生的例子：说要被取代说了三十年，还在。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">Reeder 怎么回？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">她的看法是，模型会写代码，就能控制很多带软件的机器。她投的一家机器人公司，几年前在 DeepMind 搭第一套机械臂控制系统花了六个月，新公司只花了两周：人设好控制系统的参数，剩下的模型补齐。England 同意这一点，但补了一句：之后还有量产和制造，这些不能在数字世界里解决。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">推文呢？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">挑四条。第一条，Claude 官方账号，一万八千多赞。Claude 上线了 Explore 页面，可以浏览别人分享的 artifact，再改出自己的版本。团队版和企业版有公司自己的 Explore 页面，公开页面在欧盟和英国不开放。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">第二条？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">Vercel CEO Guillermo Rauch，近四百赞，跟今天第一段有关。他说苹果继 Chrome 之后，也要淘汰证书颁发机构使用的 ECDSA P-256 密钥，期限是 2027 年 3 月 15 日。过了这个日期，苹果设备访问相关网站会报安全错误，拒绝连接。Vercel 已经开始自动换成 P-384 证书。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">P-256 是椭圆曲线吧。</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">是。这条推文没说原因，我们也不确定和加密弱点那件事有没有直接关系。但如果你自己管证书，现在该查一下。第三条，YC 的 Garry Tan，四百多赞：每家创业公司可能都需要一个 AI 臭鼬工厂小组，每 18 个月颠覆一次自己的代码库。第四条，Peter Yang，一百多赞：产品开发的瓶颈现在不是代码，是人的注意力。他引用 Linear 创始人 Karri Saarinen 的问题：为什么做这个？解决了谁的问题？让产品变好了吗？怎么知道？</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">这四个问题跟 Garry Tan 那条放一起看挺好。重写变便宜了，更要想清楚为什么重写。</div></div>
+  <span class="source-inline">📎 来源: <a href="https://www.youtube.com/watch?v=qnMXWDf4_lQ" target="_blank">Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In — AI &amp; I by Every</a></span>
+</div>
+<div class="section-label">结尾</div>
+<div class="script-container">
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">今天你最想让听众记住哪一点？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">这周 AI 的规矩从几个方向同时在定。Anthropic 自己划线，微软请政府划线，监管在查芯片卖给了谁，OpenAI 先把自己的资源用量公开出来。Google 那条看起来是产品，其实也是规矩：给每个 AI 同事配一个人类负责人。</div></div>
+  <div class="script-block "><div class="speaker-tag speaker-xiaowei">小苇</div><div class="script-text">那开发者今天能做什么？</div></div>
+  <div class="script-block lead-block"><div class="speaker-tag speaker-dayu">大雨</div><div class="script-text">两件事。一，如果你管 TLS 证书，查一下有没有用 P-256，记下 2027 年 3 月 15 日。二，如果你在算公司的 AI 用量或排放，用平均数，别用中位数。周末见，明天星期六，读书日。</div></div>
+</div>
+
+<!-- ─────────────────── FOLLOW BUILDERS ─────────────────── -->
+<hr class="rule-heavy">
+<p class="section-label">◈ Follow Builders · 今日建造者动态</p>
+
+<p class="builders-intro">
+  「关注建造者，不要关注 influencer。」——
+  以下内容来自 <a href="https://github.com/zarazhangrui/follow-builders" target="_blank">follow-builders</a> 项目，
+  每日自动抓取 25 位顶尖 AI 建造者在 X/Twitter 上的最新发言，以及精选播客摘要。
+  数据截至今日 UTC 05:09。
+</p>
+
+<div class="podcast-card">
+  <p class="pc-label">🎙 今日播客精选</p>
+  <p class="pc-show">AI &amp; I by Every · 2026-12-09</p>
+  <p class="pc-title">Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In</p>
+  <p class="pc-summary">Sequoia 的 Lauren Reeder 和 Walleye Capital 的 Will England 讨论 AI 投资。England 认为数学和代码是对错明确的封闭系统，市场、生物和物理世界不能直接外推，时间线多半比宣传的长。Reeder 认为会写代码的模型能控制带软件的机器：她投的一家机器人公司，搭控制系统从六个月缩短到两周。</p>
+  <a href="https://www.youtube.com/watch?v=qnMXWDf4_lQ" target="_blank">▶ 收听完整节目 →</a>
+</div>
+
+<div class="builders-grid">
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">C</div>
+      <div>
+        <div class="builder-name">Claude</div>
+        <div class="builder-handle">@claudeai · Anthropic</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「推出 Explore：Claude 里的新页面，可以发现别人分享的 artifact，再做出你自己的版本。Team 和 Enterprise 公司有自己的 Explore 页面，任何人都可以浏览公开页面。网页版和桌面版 beta。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 18,878</span>
+      <a href="https://x.com/claudeai/status/2130738235211129256" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">GR</div>
+      <div>
+        <div class="builder-name">Guillermo Rauch</div>
+        <div class="builder-handle">@rauchg · CEO @Vercel</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「苹果继 Google Chrome 之后，也要在很短的期限内淘汰证书颁发机构的 ECDSA P-256 密钥：2027 年 3 月 15 日。之后苹果设备访问受影响的网站会报安全错误并拒绝连接。Vercel 已经在自动换成 P-384 证书。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 388</span>
+      <a href="https://x.com/rauchg/status/2130844732251324793" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">GT</div>
+      <div>
+        <div class="builder-name">Garry Tan</div>
+        <div class="builder-handle">@garrytan · CEO @ycombinator</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「每家创业公司可能都需要组建一个新的 AI 臭鼬工厂小组，每 18 个月颠覆一次自己的代码库。」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 415</span>
+      <a href="https://x.com/garrytan/status/2130828309609255196" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+  <div class="builder-card">
+    <div class="builder-header">
+      <div class="builder-avatar">PY</div>
+      <div>
+        <div class="builder-name">Peter Yang</div>
+        <div class="builder-handle">@petergyang · 创作者</div>
+      </div>
+    </div>
+    <p class="builder-tweet">「产品开发的瓶颈现在不是代码，是人的注意力。大家太关注一口气发上千个 PR。Karri Saarinen 的 Orbit 主题演讲关注的是那些没变容易的问题：为什么做这个？解决了谁的问题？让产品变好了吗？我们怎么知道？」</p>
+    <div class="builder-meta">
+      <span class="builder-likes">❤ 104</span>
+      <a href="https://x.com/petergyang/status/2130828048664871185" target="_blank">查看推文 →</a>
+    </div>
+  </div>
+</div>
+
+<div class="sources">
+  <div class="sources-label">◈ 本期来源</div>
+  <a class="source-link" href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank"><span class="src-icon">LINK</span><span>Anthropic bans use of Claude to research vulnerabilities in widely used encryption — TechCrunch</span></a>
+  <a class="source-link" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank"><span class="src-icon">LINK</span><span>Cyber safeguards: cryptanalysis — Claude changelog</span></a>
+  <a class="source-link" href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" target="_blank"><span class="src-icon">LINK</span><span>Microsoft calls for AI laws, warning that agents are slipping out of human control — TechCrunch</span></a>
+  <a class="source-link" href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank"><span class="src-icon">LINK</span><span>AI safety can&#x27;t wait — Microsoft On the Issues</span></a>
+  <a class="source-link" href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank"><span class="src-icon">LINK</span><span>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work — TechCrunch</span></a>
+  <a class="source-link" href="https://nglobenews.com/en/article/google-gemini-agent-workspace-global-rollout-minis-2026-12-10" target="_blank"><span class="src-icon">LINK</span><span>Google rolls Gemini work agent out worldwide, adds Claude and OpenAI models and &#x27;minis&#x27; — N環球</span></a>
+  <a class="source-link" href="https://thenextweb.com/news/nvidia-probes-sec-doj-commerce-10-q-taiwan-fines-grand-jury" target="_blank"><span class="src-icon">LINK</span><span>Nvidia discloses SEC, DOJ and Commerce probes in its delayed 10-Q — The Next Web</span></a>
+  <a class="source-link" href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm" target="_blank"><span class="src-icon">LINK</span><span>NVIDIA Form 10-Q, quarter ended Oct 25, 2026 — SEC EDGAR</span></a>
+  <a class="source-link" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank"><span class="src-icon">LINK</span><span>How much water and electricity does AI use? — OpenAI</span></a>
+  <a class="source-link" href="https://watershed.com/blog/openai-emissions" target="_blank"><span class="src-icon">LINK</span><span>What OpenAI&#x27;s new numbers mean for your AI emissions — Watershed</span></a>
+  <a class="source-link" href="https://www.youtube.com/watch?v=qnMXWDf4_lQ" target="_blank"><span class="src-icon">LINK</span><span>Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In — AI &amp; I by Every</span></a>
+  <a class="source-link" href="https://qz.com/anthropic-claude-ban-break-encryption-usage-policy-120826" target="_blank"><span class="src-icon">LINK</span><span>Anthropic is barring Claude from new encryption-breaking methods — Quartz</span></a>
+  <a class="source-link" href="https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption" target="_blank"><span class="src-icon">LINK</span><span>Anthropic&#x27;s Claude can no longer be used to break widely used encryption — CoinDesk</span></a>
+  <a class="source-link" href="https://x.com/claudeai/status/2130738235211129256" target="_blank"><span class="src-icon">X</span><span>Claude · @claudeai</span></a>
+  <a class="source-link" href="https://x.com/rauchg/status/2130844732251324793" target="_blank"><span class="src-icon">X</span><span>Guillermo Rauch · @rauchg</span></a>
+  <a class="source-link" href="https://x.com/garrytan/status/2130828309609255196" target="_blank"><span class="src-icon">X</span><span>Garry Tan · @garrytan</span></a>
+  <a class="source-link" href="https://x.com/petergyang/status/2130828048664871185" target="_blank"><span class="src-icon">X</span><span>Peter Yang · @petergyang</span></a>
+</div>
+
+<div class="disclaimer">Anthropic 的新限制内容来自 TechCrunch 对 Claude 更新日志的引用，本期未直接打开更新日志原文。椭圆曲线一说来自 TechCrunch 转述的《纽约时报》报道，本期未读到原文。是否由 NSA 要求，法新社（经 Euronews 转述）与 CoinDesk 说法相反，本期不作判断。微软的内容来自 TechCrunch 报道，未直接读取 Brad Smith 博客全文。Gemini 代理「OpenAI 模型下周预览」与团队 mini 邮箱等细节来自 TechCrunch 与 N環球，Google 官方博客本期未直接读取。英伟达内容来自 The Next Web 对 10-Q 的报道。OpenAI 数据来自其官方文章，Watershed 作者事先审阅过 OpenAI 草稿（其文中已声明）。Rauch 推文所说的 P-256 淘汰与加密弱点新闻是否相关，推文本身没有说明。</div>
+
+<div class="footer">
+  <span>Daily Builders Digest · 2026-12-11 · AI 星期五</span>
+  <span>大雨 × 小苇 · 关注建造者，不要关注 influencer</span>
+</div>
+
+<!-- ── EPISODE NAV ── -->
+<div id="ep-nav-bar">
+  <a href="/" class="epnav-home">← 首页</a>
+  <div class="epnav-center">
+    <a id="epnav-prev" href="#" class="epnav-btn off">‹ 上一期</a>
+    <span class="epnav-sep">·</span>
+    <span id="epnav-info" class="epnav-info"></span>
+    <span class="epnav-sep">·</span>
+    <a id="epnav-next" href="#" class="epnav-btn off">下一期 ›</a>
+  </div>
+</div>
+<script>
+(async()=>{try{
+  const f=await(await fetch('/feed.json')).json();
+  const m=document.title.match(/(\d{4}-\d{2}-\d{2})/);if(!m)return;
+  const idx=f.findIndex(e=>e.date===m[1]);if(idx<0)return;
+  const ep=f[idx],older=f[idx+1],newer=f[idx-1];
+  const i=document.getElementById('epnav-info'),p=document.getElementById('epnav-prev'),n=document.getElementById('epnav-next');
+  if(i)i.textContent=ep.date+(ep.topic?' · '+ep.topic:'');
+  if(p&&older){p.href='/'+older.html;p.classList.remove('off');}
+  if(n&&newer){n.href='/'+newer.html;n.classList.remove('off');}
+}catch(e){console.warn('nav',e);}})();
+</script>
+</body>
+</html>

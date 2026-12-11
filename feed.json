@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-11",
+    "dow": 5,
+    "topic": "AI",
+    "format": "新闻快报",
+    "title": "Anthropic：不许用 Claude 研究破解加密 · 微软：要求立法限制最危险的 AI",
+    "html": "episodes/2026-12-11.html",
+    "mp3": "episodes/2026-12-11.mp3",
+    "headlines": [
+      "Anthropic：不许用 Claude 研究破解加密",
+      "微软：要求立法限制最危险的 AI",
+      "Google：Gemini 工作代理全球上线，可以选别家的模型",
+      "英伟达：季报里的政府调查",
+      "OpenAI：一次查询用多少电、多少水"
+    ],
+    "theme": "Anthropic 禁止破解加密研究，微软要求立法，Gemini 代理全球上线，英伟达披露调查，OpenAI 公布耗电耗水"
+  },
+  {
     "date": "2026-12-10",
     "dow": 4,
     "topic": "Health",
@@ -412,20 +429,5 @@
       "两条短消息"
     ],
     "theme": "数据：人类视频、审查、财报"
-  },
-  {
-    "date": "2026-11-09",
-    "dow": 1,
-    "topic": "AI",
-    "format": "新闻快报",
-    "title": "安全：代理去攻，代理去守 · 钱：OpenAI 估值降了一档，Anthropic 上市时间不确定",
-    "html": "episodes/2026-11-09.html",
-    "mp3": "episodes/2026-11-09.mp3",
-    "headlines": [
-      "安全：代理去攻，代理去守",
-      "钱：OpenAI 估值降了一档，Anthropic 上市时间不确定",
-      "BioBasicsBench：代理能看懂实验室的原始数据吗"
-    ],
-    "theme": "代理去攻，代理去守，融资变难"
   }
 ]
